@@ -13,8 +13,9 @@ canciv is a Canadian port of **[usaciv](https://karpathy.ai/usaciv)** by **Andre
 art, UI and pipeline architecture are his; this fork swaps the geography and data for Canadian ones and adds a few
 Canadian views. All credit for the original design goes to usaciv.
 
-**Trailer:** [docs/img/canciv_trailer_720p.mp4](docs/img/canciv_trailer_720p.mp4) (30 s, 720p, muted; made in-browser
-with `web/dev/trailer.html`).
+**Trailer** (30 s, sound on 🔊; rendered in-browser with `web/dev/trailer.html`):
+
+https://github.com/user-attachments/assets/a9eae832-5c32-409c-aa7d-d36e6aa504b3
 
 <table>
   <tr>
