@@ -1,0 +1,301 @@
+{
+ "type": "FeatureCollection",
+ "name": "ca_plays",
+ "description": "APPROXIMATE hand-drawn outlines of major Canadian oil/gas plays, for a 25 km hex map only. Not survey-grade. Authored for canciv, 2026-11.",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Montney",
+    "basin": "Western Canada Sedimentary Basin",
+    "pruids": "59,48",
+    "type": "tight gas / liquids (siltstone)",
+    "age": "Triassic",
+    "approximate": true,
+    "source": "Hand-digitised coarse outline (≈±50 km) after BC Energy Regulator Montney play atlas (PDF); CER 'Energy Futures' / Montney assessment (2013) figures"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -123.0,
+       56.6
+      ],
+      [
+       -121.5,
+       57.3
+      ],
+      [
+       -119.5,
+       56.5
+      ],
+      [
+       -118.0,
+       55.6
+      ],
+      [
+       -116.8,
+       54.8
+      ],
+      [
+       -117.8,
+       54.4
+      ],
+      [
+       -120.5,
+       55.2
+      ],
+      [
+       -123.0,
+       56.1
+      ],
+      [
+       -123.0,
+       56.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Duvernay",
+    "basin": "Western Canada Sedimentary Basin",
+    "pruids": "48",
+    "type": "shale oil / gas (liquids-rich)",
+    "age": "Devonian",
+    "approximate": true,
+    "source": "Hand-digitised coarse outline (≈±50 km) after AER/AGS Duvernay resource assessment maps (ER/AGS Open File 2016); CER market snapshots"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -118.5,
+       55.0
+      ],
+      [
+       -116.0,
+       55.0
+      ],
+      [
+       -113.5,
+       53.5
+      ],
+      [
+       -112.0,
+       52.0
+      ],
+      [
+       -113.0,
+       51.4
+      ],
+      [
+       -115.5,
+       52.3
+      ],
+      [
+       -118.5,
+       54.2
+      ],
+      [
+       -118.5,
+       55.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Bakken (Saskatchewan)",
+    "basin": "Williston Basin",
+    "pruids": "47",
+    "type": "tight oil",
+    "age": "Devonian–Mississippian",
+    "approximate": true,
+    "source": "Hand-digitised coarse outline (≈±50 km) after Saskatchewan Ministry of Energy and Resources Bakken maps; NRCan/CER tight-oil overview"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -104.6,
+       49.0
+      ],
+      [
+       -101.4,
+       49.0
+      ],
+      [
+       -101.4,
+       49.6
+      ],
+      [
+       -102.6,
+       50.0
+      ],
+      [
+       -104.6,
+       49.8
+      ],
+      [
+       -104.6,
+       49.0
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Cardium",
+    "basin": "Western Canada Sedimentary Basin",
+    "pruids": "48",
+    "type": "tight oil (sandstone)",
+    "age": "Cretaceous",
+    "approximate": true,
+    "source": "Hand-digitised coarse outline (≈±50 km) after AER ST98 / CER tight-oil maps (Pembina–Willesden Green trend)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -118.3,
+       54.4
+      ],
+      [
+       -117.5,
+       55.0
+      ],
+      [
+       -115.5,
+       54.0
+      ],
+      [
+       -114.0,
+       52.0
+      ],
+      [
+       -114.3,
+       51.3
+      ],
+      [
+       -115.3,
+       51.5
+      ],
+      [
+       -116.8,
+       53.0
+      ],
+      [
+       -118.3,
+       54.4
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Horn River",
+    "basin": "Horn River Basin",
+    "pruids": "59",
+    "type": "shale gas",
+    "age": "Devonian",
+    "approximate": true,
+    "source": "Hand-digitised coarse outline (≈±50 km) after BC Energy Regulator / NEB (2011) Horn River Basin shale gas assessment map"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -123.6,
+       58.6
+      ],
+      [
+       -121.6,
+       58.6
+      ],
+      [
+       -121.0,
+       59.3
+      ],
+      [
+       -121.2,
+       60.0
+      ],
+      [
+       -123.3,
+       60.0
+      ],
+      [
+       -123.9,
+       59.3
+      ],
+      [
+       -123.6,
+       58.6
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "Utica (Quebec)",
+    "basin": "St. Lawrence Lowlands",
+    "pruids": "24",
+    "type": "shale gas (no production; moratorium)",
+    "age": "Ordovician",
+    "approximate": true,
+    "source": "Hand-digitised coarse outline (≈±50 km) after NRCan/GSC St. Lawrence Lowlands Utica maps; Quebec BAPE 2014 shale gas report"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -73.6,
+       45.5
+      ],
+      [
+       -72.8,
+       46.2
+      ],
+      [
+       -71.6,
+       46.75
+      ],
+      [
+       -71.2,
+       46.6
+      ],
+      [
+       -72.2,
+       45.95
+      ],
+      [
+       -73.1,
+       45.3
+      ],
+      [
+       -73.6,
+       45.5
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

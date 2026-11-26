@@ -1,0 +1,33 @@
+name,dnd_name,branch,pruid,qid,lat,lon,coord_source,note
+19 Wing Comox,19 WING COMOX,air_force,59,Q1836424,49.7108,-124.887,wikidata,
+CFB Esquimalt,CFB ESQUIMALT,navy,59,Q1023450,48.43111,-123.43167,wikidata,
+CFB Edmonton,CFB EDMONTON,army,48,Q652085,53.66917,-113.47556,wikidata,
+CFB Wainwright,CFB WAINWRIGHT,army,48,Q1836901,52.8242,-110.887,wikidata,
+CFB Suffield,CFB SUFFIELD,army,48,Q1023455,50.2733,-111.175,wikidata,
+4 Wing Cold Lake,4 WING COLD LAKE,air_force,48,Q1032108,54.405,-110.279,wikidata,
+15 Wing Moose Jaw,15 WING MOOSE JAW,air_force,47,Q1837933,50.33028,-105.55917,wikidata,
+CFB Shilo,CFB SHILO,army,46,Q1023452,49.8,-99.6333,wikidata,
+17 Wing Winnipeg,17 WING WINNIPEG,air_force,46,Q1836849,49.88889,-97.23472,wikidata,
+22 Wing North Bay,22 WING NORTH BAY,air_force,35,Q1032128,46.3571,-79.4151,wikidata,
+16 Wing Borden,16 WING BORDEN,air_force,35,Q1032107,44.27167,-79.9125,wikidata,
+1 Wing Kingston,1 WING KINGSTON,air_force,35,Q1032129,44.2399,-76.4481,wikidata,shares the CFB Kingston item/coordinates
+CFB Kingston,CFB KINGSTON,army,35,Q1032129,44.2399,-76.4481,wikidata,
+CFB Petawawa,CFB PETAWAWA,army,35,Q922628,45.91,-77.29,wikidata,Garrison Petawawa
+CFB Toronto,CFB TORONTO,army,35,Q5010460,43.7439,-79.4656,wikidata,Downsview
+8 Wing Trenton,,air_force,35,Q1032133,44.11889,-77.52806,wikidata,not on the DND footprint list (largest RCAF base) – added
+CFB Montreal,CFB MONTREAL,army,24,Q386030,45.576,-73.523,wikidata,Longue-Pointe
+CFB Saint-Jean,CFB SAINT-JEAN,army,24,Q22530711,45.30056,-73.28583,wikidata,Saint-Jean Garrison
+CFB Valcartier,CFB VALCARTIER,army,24,Q1023457,46.89306,-71.49306,wikidata,
+3 Wing Bagotville,2/3 WING BAGOTVILLE,air_force,24,Q1032113,48.3306,-70.9969,wikidata,DND counts 2 Wing and 3 Wing as two bases
+CFB Gagetown,CFB GAGETOWN,army,13,Q1023449,45.83778,-66.43667,wikidata,
+CFB Halifax,CFB HALIFAX,navy,12,Q1023453,44.65656,-63.57908,wikidata,
+12 Wing Shearwater,12 WING SHEARWATER,air_force,12,Q1032134,44.6372,-63.5022,wikidata,Shearwater Heliport item
+14 Wing Greenwood,14 WING GREENWOOD,air_force,12,Q1032127,44.9844,-64.9169,wikidata,
+5 Wing Goose Bay,5 WING GOOSE BAY,air_force,10,Q1032124,53.31917,-60.42583,wikidata,
+9 Wing Gander,9 WING GANDER,air_force,10,Q1836818,48.93694,-54.56806,wikidata,
+HMCS Cabot,HMCS CABOT,navy,10,Q60749102,47.57,-52.70,approximate,Naval Reserve Division in St. John's; Wikidata has no P625 – coordinate is the city (approx.)
+Inuvik FOL,INUVIK FOL,air_force,61,Q3016543,68.3039,-133.483,wikidata,forward operating location at Inuvik airport
+Yellowknife FOL,YELLOWKNIFE FOL,air_force,61,Q2724008,62.46306,-114.44028,wikidata,forward operating location at Yellowknife airport
+CFS Alert,CFS ALERT/FOLS,air_force,62,Q5010821,82.49917,-62.34583,wikidata,
+Iqaluit FOL,IQUALUIT,air_force,62,Q2415100,63.7567,-68.5561,wikidata,forward operating location at Iqaluit airport
+Nanisivik Naval Facility,NANISIVIK NAVAL FACILITY,navy,62,Q14875818,73.0689,-84.5492,wikidata,

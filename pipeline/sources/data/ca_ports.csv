@@ -1,0 +1,24 @@
+# TRANSCRIBED (not machine-downloaded): Transport Canada site tdih-cdit.tc.canada.ca was unreachable (timeouts / 403 / 502) when this file was authored, 2026-11-25.
+# Tonnage, millions of tonnes, all cargo handled (domestic + international) by each of the 17 Canada Port Authorities.
+# t2022: Transport Canada, Transportation in Canada Statistical Addendum 2022, Table M17 "Cargo Tonnage Handled by Canada Port Authorities (CPAs), 2013-2022" (2022 preliminary), PDF copy https://dv7.openplus.ca/sites/default/files/addendum-2022/en/M17-en.pdf (row order as printed; total 339.7).
+# t2023, t2024: Table M17 of the 2024 addendum (https://tdih-cdit.tc.canada.ca/en/addendum-tables-2024/M17; 2024 preliminary) as quoted at https://shipowners.ca/canada-international-trade-by-sea (top 9 ports only); cross-checked: Vancouver 158,380,817 t (Port of Vancouver 2024 statistics overview), Montreal 35.41 Mt (Port of Montreal annual report 2024).
+# lat/lon: approximate main harbour position, hand-placed (WGS84), not from an official dataset.
+# Hamilton-Oshawa: CPAs amalgamated 2019 (HOPA); figures combined; placed at Hamilton harbour.
+cpa,name,province,lat,lon,t2022,t2023,t2024
+vancouver_fraser,Vancouver Fraser Port Authority,59,49.290,-123.100,141.4,150.4,158.4
+montreal,Montreal Port Authority,24,45.550,-73.530,36.0,35.3,35.4
+sept_iles,Sept-Îles Port Authority,24,50.180,-66.380,33.4,36.6,38.5
+quebec,Québec Port Authority,24,46.820,-71.200,27.7,27.8,26.5
+saint_john,Saint John Port Authority,13,45.260,-66.070,27.5,27.9,29.6
+prince_rupert,Prince Rupert Port Authority,59,54.300,-130.350,24.6,23.5,23.1
+hamilton_oshawa,Hamilton-Oshawa Port Authority,35,43.275,-79.840,10.4,11.3,11.3
+halifax,Halifax Port Authority,12,44.640,-63.560,9.7,9.9,9.6
+thunder_bay,Thunder Bay Port Authority,35,48.430,-89.210,8.2,9.6,10.5
+windsor,Windsor Port Authority,35,42.300,-83.070,5.6,,
+trois_rivieres,Trois-Rivières Port Authority,24,46.340,-72.540,4.3,,
+nanaimo,Nanaimo Port Authority,59,49.170,-123.930,4.1,,
+toronto,Toronto Port Authority (PortsToronto),35,43.640,-79.350,2.3,,
+belledune,Belledune Port Authority,13,47.920,-65.850,1.9,,
+st_johns,St. John's Port Authority,10,47.560,-52.710,1.4,,
+saguenay,Saguenay Port Authority,24,48.330,-70.870,0.6,,
+port_alberni,Port Alberni Port Authority,59,49.230,-124.820,0.6,,

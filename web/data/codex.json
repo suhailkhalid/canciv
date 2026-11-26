@@ -1,0 +1,3150 @@
+{
+ "version": 1,
+ "as_of": "2026-11-26",
+ "language": "en-CA",
+ "note": "canciv Civics codex: plain-English, non-partisan explainers. Each entry ≤120 words (summary+body). Mechanic definitions reference SimGrammar (CC BY 4.0).",
+ "categories": [
+  {
+   "id": "lawmaking",
+   "name": "How laws are made"
+  },
+  {
+   "id": "public-finance",
+   "name": "Public money"
+  },
+  {
+   "id": "municipal",
+   "name": "Cities and towns"
+  },
+  {
+   "id": "who-controls",
+   "name": "Who controls what"
+  },
+  {
+   "id": "data-literacy",
+   "name": "Reading the numbers"
+  },
+  {
+   "id": "mechanics",
+   "name": "Game mechanics"
+  }
+ ],
+ "entries": [
+  {
+   "id": "bill-to-law",
+   "title": "How a federal bill becomes law",
+   "category": "lawmaking",
+   "summary": "A bill passes three readings and a committee in each chamber, gets Royal Assent, and then must come into force.",
+   "body": "Federal bills start in the House of Commons (C-numbers) or the Senate (S-numbers). Each chamber holds first reading (introduction), second reading (debate on the principle), committee study, report stage and third reading. Royal Assent makes the bill an Act. Many Acts then wait for a coming-into-force date or an Order in Council, and regulations fill in the details. In canciv, most levers are plans or programs rather than bills.",
+   "related": [
+    "first-reading",
+    "second-reading",
+    "committee-stage",
+    "third-reading",
+    "senate",
+    "royal-assent",
+    "coming-into-force"
+   ],
+   "links": [
+    {
+     "label": "House of Commons: the legislative process",
+     "url": "https://www.ourcommons.ca/procedure/our-procedure/LegislativeProcess/c_g_legislativeprocess-e.html"
+    },
+    {
+     "label": "LEGISinfo: federal bills",
+     "url": "https://www.parl.ca/legisinfo/en/bills"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Open any lever's legal-status chip.",
+   "terms": [
+    "bill",
+    "Act"
+   ]
+  },
+  {
+   "id": "first-reading",
+   "title": "First reading",
+   "category": "lawmaking",
+   "summary": "The bill is formally introduced and printed, with no debate.",
+   "body": "First reading is a formality: the sponsor tables the bill, it gets a number, and the text becomes public. Nothing about its merit is decided yet. Watching first readings is a good early-warning signal that a policy may change, but plenty of bills never get further.",
+   "related": [
+    "bill-to-law",
+    "second-reading",
+    "order-paper"
+   ],
+   "links": [
+    {
+     "label": "House of Commons: the legislative process",
+     "url": "https://www.ourcommons.ca/procedure/our-procedure/LegislativeProcess/c_g_legislativeprocess-e.html"
+    },
+    {
+     "label": "LEGISinfo: federal bills",
+     "url": "https://www.parl.ca/legisinfo/en/bills"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read 'How a federal bill becomes law'."
+  },
+  {
+   "id": "second-reading",
+   "title": "Second reading",
+   "category": "lawmaking",
+   "summary": "Members debate and vote on the bill's main idea.",
+   "body": "At second reading, the chamber debates the principle of the bill, not its clauses. If the vote passes, the bill goes to committee. In a majority Parliament, government bills usually pass this stage; in a minority, the outcome depends on other parties.",
+   "related": [
+    "first-reading",
+    "committee-stage",
+    "confidence-vote"
+   ],
+   "links": [
+    {
+     "label": "House of Commons: the legislative process",
+     "url": "https://www.ourcommons.ca/procedure/our-procedure/LegislativeProcess/c_g_legislativeprocess-e.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read 'First reading'."
+  },
+  {
+   "id": "committee-stage",
+   "title": "Committee stage and report stage",
+   "category": "lawmaking",
+   "summary": "A committee hears witnesses and studies the bill clause by clause; the whole House then reviews any changes.",
+   "body": "Committees invite experts, officials and the public to testify, then vote on each clause and possible amendments. At report stage, the full House considers the committee's version and can amend it again. Committee transcripts are a useful source for how a policy is expected to work.",
+   "related": [
+    "second-reading",
+    "third-reading"
+   ],
+   "links": [
+    {
+     "label": "House of Commons: the legislative process",
+     "url": "https://www.ourcommons.ca/procedure/our-procedure/LegislativeProcess/c_g_legislativeprocess-e.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read 'Second reading'."
+  },
+  {
+   "id": "third-reading",
+   "title": "Third reading",
+   "category": "lawmaking",
+   "summary": "The final debate and vote in a chamber.",
+   "body": "If third reading passes in the House of Commons, the bill goes to the Senate (or the reverse for S-bills). In provincial legislatures, passing third reading leads straight to Royal Assent because there is no upper house.",
+   "related": [
+    "committee-stage",
+    "senate",
+    "royal-assent"
+   ],
+   "links": [
+    {
+     "label": "House of Commons: the legislative process",
+     "url": "https://www.ourcommons.ca/procedure/our-procedure/LegislativeProcess/c_g_legislativeprocess-e.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read 'Committee stage'."
+  },
+  {
+   "id": "senate",
+   "title": "The Senate",
+   "category": "lawmaking",
+   "summary": "Canada's appointed upper house reviews federal bills using the same stages.",
+   "body": "Senators are appointed on the Prime Minister's advice. The Senate can amend, delay or, rarely, defeat bills; amended bills go back to the House. Its studies often surface technical problems. No province has a senate today.",
+   "related": [
+    "bill-to-law",
+    "provincial-lawmaking",
+    "royal-assent"
+   ],
+   "links": [
+    {
+     "label": "Senate of Canada: about",
+     "url": "https://sencanada.ca/en/about/"
+    },
+    {
+     "label": "House of Commons: the legislative process",
+     "url": "https://www.ourcommons.ca/procedure/our-procedure/LegislativeProcess/c_g_legislativeprocess-e.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read 'Third reading'."
+  },
+  {
+   "id": "royal-assent",
+   "title": "Royal Assent",
+   "category": "lawmaking",
+   "summary": "Formal approval by the Governor General (or a Lieutenant Governor) that turns a bill into an Act.",
+   "body": "Royal Assent is the last legislative step. It does not always mean the law applies yet: many Acts, or parts of them, come into force later. canciv shows Royal Assent and in-force dates separately for this reason.",
+   "related": [
+    "coming-into-force",
+    "bill-to-law",
+    "order-in-council"
+   ],
+   "links": [
+    {
+     "label": "LEGISinfo: federal bills",
+     "url": "https://www.parl.ca/legisinfo/en/bills"
+    },
+    {
+     "label": "Justice Laws website",
+     "url": "https://laws-lois.justice.gc.ca/eng/"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Read 'How a federal bill becomes law'.",
+   "terms": [
+    "Royal Assent"
+   ]
+  },
+  {
+   "id": "coming-into-force",
+   "title": "Coming into force and proclamation",
+   "category": "lawmaking",
+   "summary": "The date an Act actually starts to apply. Royal Assent and coming into force are different steps.",
+   "body": "An Act can come into force on Royal Assent, on a date written in the Act, or on a date chosen later by cabinet through an Order in Council (called proclamation). Parts of one Act can start at different times. Effects on the real world, such as housing starts, often lag by years after that.",
+   "related": [
+    "royal-assent",
+    "order-in-council",
+    "regulation"
+   ],
+   "links": [
+    {
+     "label": "Justice Laws website",
+     "url": "https://laws-lois.justice.gc.ca/eng/"
+    },
+    {
+     "label": "Orders in Council database",
+     "url": "https://orders-in-council.canada.ca/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read 'Royal Assent'.",
+   "terms": [
+    "in force"
+   ]
+  },
+  {
+   "id": "regulation",
+   "title": "Regulations",
+   "category": "lawmaking",
+   "summary": "Detailed rules made by cabinet or a minister under an Act, without a new vote in the legislature.",
+   "body": "Acts often set the framework and leave the numbers to regulations: rates, eligibility, which cities are covered. Federal regulations are labelled SOR/ and published in the Canada Gazette (proposed in Part I, final in Part II). Ontario regulations are labelled O. Reg. and published on e-Laws.",
+   "related": [
+    "order-in-council",
+    "canada-gazette",
+    "coming-into-force"
+   ],
+   "links": [
+    {
+     "label": "Canada Gazette",
+     "url": "https://gazette.gc.ca/accueil-home-eng.html"
+    },
+    {
+     "label": "Ontario e-Laws",
+     "url": "https://www.ontario.ca/laws"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read 'Coming into force'.",
+   "terms": [
+    "regulation"
+   ]
+  },
+  {
+   "id": "order-in-council",
+   "title": "Order in Council (OIC)",
+   "category": "lawmaking",
+   "summary": "A cabinet decision with legal force, issued formally by the Governor General or a Lieutenant Governor.",
+   "body": "Orders in Council make appointments, approve regulations, set some rates and bring Acts into force. They do not need a vote in the legislature, so they can change policy quickly within the limits an Act allows. Federal OICs are searchable online.",
+   "related": [
+    "regulation",
+    "coming-into-force"
+   ],
+   "links": [
+    {
+     "label": "Privy Council Office: Orders in Council",
+     "url": "https://www.canada.ca/en/privy-council/services/orders-in-council.html"
+    },
+    {
+     "label": "Orders in Council database",
+     "url": "https://orders-in-council.canada.ca/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read 'Regulations'.",
+   "terms": [
+    "OIC"
+   ]
+  },
+  {
+   "id": "canada-gazette",
+   "title": "Canada Gazette",
+   "category": "lawmaking",
+   "summary": "The federal government's official newspaper for regulations, notices and new Acts.",
+   "body": "Part I publishes proposed regulations and notices, often with a comment period. Part II publishes final regulations. Part III publishes new Acts. It is the place to check when a rule officially changed.",
+   "related": [
+    "regulation",
+    "order-in-council"
+   ],
+   "links": [
+    {
+     "label": "Canada Gazette",
+     "url": "https://gazette.gc.ca/accueil-home-eng.html"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Read 'Regulations'."
+  },
+  {
+   "id": "order-paper",
+   "title": "Order Paper, prorogation and dissolution",
+   "category": "lawmaking",
+   "summary": "Unfinished bills die when a session is prorogued or Parliament is dissolved for an election.",
+   "body": "The Order Paper lists pending business. Prorogation ends a session without an election; dissolution ends a Parliament. In both cases, bills not yet passed die unless reinstated later. This is why a bill's stage alone does not guarantee it will become law.",
+   "related": [
+    "bill-to-law",
+    "confidence-vote"
+   ],
+   "links": [
+    {
+     "label": "House of Commons: the legislative process",
+     "url": "https://www.ourcommons.ca/procedure/our-procedure/LegislativeProcess/c_g_legislativeprocess-e.html"
+    },
+    {
+     "label": "LEGISinfo: federal bills",
+     "url": "https://www.parl.ca/legisinfo/en/bills"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Read 'First reading'."
+  },
+  {
+   "id": "confidence-vote",
+   "title": "Confidence votes and minority governments",
+   "category": "lawmaking",
+   "summary": "If a government loses a confidence vote, it normally resigns or an election is called.",
+   "body": "Budgets and some other key votes are matters of confidence. In a majority Parliament, the governing party can usually pass its bills; in a minority, it needs support from at least one other party. That changes how likely a bill is to pass and how fast.",
+   "related": [
+    "order-paper",
+    "budget"
+   ],
+   "links": [
+    {
+     "label": "House of Commons: the legislative process",
+     "url": "https://www.ourcommons.ca/procedure/our-procedure/LegislativeProcess/c_g_legislativeprocess-e.html"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Read 'Order Paper'."
+  },
+  {
+   "id": "government-vs-private-bill",
+   "title": "Government bills vs private members' bills",
+   "category": "lawmaking",
+   "summary": "Bills from ministers usually pass; bills from other MPs rarely do.",
+   "body": "A government bill is introduced by a cabinet minister and gets priority in the schedule. A private member's bill comes from any MP who is not a minister, gets limited debate time, and seldom becomes law, though some do.",
+   "related": [
+    "bill-to-law"
+   ],
+   "links": [
+    {
+     "label": "LEGISinfo: federal bills",
+     "url": "https://www.parl.ca/legisinfo/en/bills"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Read 'How a federal bill becomes law'."
+  },
+  {
+   "id": "provincial-lawmaking",
+   "title": "Provincial lawmaking",
+   "category": "lawmaking",
+   "summary": "Provinces follow similar readings and committee steps, but with one chamber and no Senate.",
+   "body": "Every province has a single elected legislature. After third reading, a bill gets Royal Assent from the Lieutenant Governor. Bill numbering is simpler than federal C- and S-numbers and restarts each session. Provinces also govern through regulations and orders in council, and they create municipalities and set their powers.",
+   "related": [
+    "bill-to-law",
+    "provincial-naming",
+    "royal-assent"
+   ],
+   "links": [
+    {
+     "label": "Ontario Legislature: how a bill becomes law",
+     "url": "https://ola.org/en/legislative-business/bills/how-ontario-bill-becomes-law"
+    },
+    {
+     "label": "BC Legislature: bills and legislation",
+     "url": "https://www.leg.bc.ca/parliamentary-business/bills-and-legislation"
+    },
+    {
+     "label": "Legislative Assembly of Alberta: bills",
+     "url": "https://www.assembly.ab.ca/assembly-business/bills"
+    },
+    {
+     "label": "Assemblée nationale du Québec: bills",
+     "url": "https://www.assnat.qc.ca/en/travaux-parlementaires/projets-loi/index.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read 'The Senate'."
+  },
+  {
+   "id": "provincial-naming",
+   "title": "Legislature names: Ontario, BC, Alberta, Quebec",
+   "category": "lawmaking",
+   "summary": "Provinces use different names for their legislatures and members.",
+   "body": "Ontario: Legislative Assembly; members are MPPs; regulations are O. Reg. BC: Legislative Assembly; members are MLAs. Alberta: Legislative Assembly; members are MLAs. Quebec: Assemblée nationale; members are MNAs (députés), and bills are 'projets de loi'. In all four, bills are numbered (Bill 23, projet de loi 31) and numbers restart each session, so always check the session too.",
+   "related": [
+    "provincial-lawmaking"
+   ],
+   "links": [
+    {
+     "label": "Ontario Legislature: how a bill becomes law",
+     "url": "https://ola.org/en/legislative-business/bills/how-ontario-bill-becomes-law"
+    },
+    {
+     "label": "BC Legislature: bills and legislation",
+     "url": "https://www.leg.bc.ca/parliamentary-business/bills-and-legislation"
+    },
+    {
+     "label": "Legislative Assembly of Alberta: bills",
+     "url": "https://www.assembly.ab.ca/assembly-business/bills"
+    },
+    {
+     "label": "Assemblée nationale du Québec: bills",
+     "url": "https://www.assnat.qc.ca/en/travaux-parlementaires/projets-loi/index.html"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Read 'Provincial lawmaking'."
+  },
+  {
+   "id": "bylaw",
+   "title": "Municipal by-laws",
+   "category": "municipal",
+   "summary": "Cities and towns pass by-laws, not bills, by a vote of council.",
+   "body": "A by-law is a local law: zoning, development charges, property tax rates, parking. Councils can only act within powers given by provincial law, such as Ontario's Municipal Act or BC's Local Government Act and Vancouver Charter. A province can change those powers, or override local decisions, at any time.",
+   "related": [
+    "official-plan",
+    "zoning",
+    "development-charges",
+    "strong-mayor"
+   ],
+   "links": [
+    {
+     "label": "Ontario municipal councillor's guide",
+     "url": "https://www.ontario.ca/document/ontario-municipal-councillors-guide/"
+    },
+    {
+     "label": "BC: local government bylaws",
+     "url": "https://www2.gov.bc.ca/gov/content/governments/local-governments/governance-powers/bylaws"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Switch to the Mayor role.",
+   "terms": [
+    "by-law"
+   ]
+  },
+  {
+   "id": "official-plan",
+   "title": "Official Plan",
+   "category": "municipal",
+   "summary": "A municipality's long-range land-use policy: where homes, jobs, parks and transit should go.",
+   "body": "Ontario municipalities must have an Official Plan that follows provincial policy (the Provincial Planning Statement). Changes need an Official Plan Amendment (OPA). In BC the equivalent is an Official Community Plan. Zoning by-laws then turn the plan into lot-by-lot rules.",
+   "related": [
+    "zoning",
+    "bylaw",
+    "mtsa-toa"
+   ],
+   "links": [
+    {
+     "label": "Ontario: citizen's guide to land-use planning",
+     "url": "https://www.ontario.ca/document/citizens-guide-land-use-planning"
+    },
+    {
+     "label": "Ontario: Provincial Planning Statement, 2024",
+     "url": "https://www.ontario.ca/page/provincial-planning-statement-2024"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read 'Municipal by-laws'.",
+   "terms": [
+    "Official Plan",
+    "OPA"
+   ]
+  },
+  {
+   "id": "zoning",
+   "title": "Zoning",
+   "category": "municipal",
+   "summary": "By-law rules on what can be built on each lot: use, height and density.",
+   "body": "Zoning decides whether a lot allows a house, a fourplex or a tower. 'As-of-right' means a project meeting the rules needs no rezoning vote, which saves time. Provinces have increasingly required minimum densities, for example several units per lot or towers near transit. In canciv, the Mayor's approvals and density levers stand in for zoning choices.",
+   "related": [
+    "official-plan",
+    "mtsa-toa",
+    "mech-zoning",
+    "lever-m3"
+   ],
+   "links": [
+    {
+     "label": "Ontario: citizen's guide to land-use planning",
+     "url": "https://www.ontario.ca/document/citizens-guide-land-use-planning"
+    },
+    {
+     "label": "BC: transit-oriented areas",
+     "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/local-governments-and-housing/housing-initiatives/transit-oriented-areas"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Move the Mayor's density lever.",
+   "terms": [
+    "zoning",
+    "as-of-right"
+   ]
+  },
+  {
+   "id": "mtsa-toa",
+   "title": "MTSA and TOA: density near transit",
+   "category": "municipal",
+   "summary": "Provincially required density zones around major transit stations.",
+   "body": "Ontario's Major Transit Station Areas (MTSAs) set minimum people-and-jobs densities around higher-order transit stops, delineated in Official Plans. BC's Transit-Oriented Areas (TOAs, under Bill 47, 2023) require municipalities to allow set heights and densities near rapid transit and bus exchanges. Both are provincial mandates; cities decide the details within them.",
+   "related": [
+    "zoning",
+    "official-plan",
+    "lever-m4"
+   ],
+   "links": [
+    {
+     "label": "Ontario: Provincial Planning Statement, 2024",
+     "url": "https://www.ontario.ca/page/provincial-planning-statement-2024"
+    },
+    {
+     "label": "BC: transit-oriented areas",
+     "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/local-governments-and-housing/housing-initiatives/transit-oriented-areas"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Open the Mayor's MTSA lever.",
+   "terms": [
+    "MTSA",
+    "TOA",
+    "As-of-right density near transit (MTSA)"
+   ]
+  },
+  {
+   "id": "development-charges",
+   "title": "Development charges",
+   "category": "municipal",
+   "summary": "One-time fees on new construction that pay for growth-related infrastructure.",
+   "body": "Development charges (DCs) fund pipes, roads, transit and parks needed by new homes. Rates are set in a by-law and differ by unit type, and in two-tier areas the region and school boards charge too. Names vary: BC uses DCCs and ACCs, Vancouver DCLs, Alberta off-site levies. Lower DCs can help housing costs but shift the bill to existing taxpayers or delay infrastructure.",
+   "related": [
+    "lever-m1",
+    "ind-m-dc",
+    "bylaw",
+    "two-tier"
+   ],
+   "links": [
+    {
+     "label": "Ontario: development charges, community benefits and parkland",
+     "url": "https://www.ontario.ca/page/municipal-development-and-community-benefits-charges-and-parklands"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Open the Mayor's development-charge lever.",
+   "terms": [
+    "DC",
+    "development charge",
+    "Development-charge multiplier"
+   ]
+  },
+  {
+   "id": "strong-mayor",
+   "title": "Strong-mayor powers",
+   "category": "municipal",
+   "summary": "Ontario powers letting some mayors propose budgets, veto some by-laws and direct senior staff.",
+   "body": "Introduced in 2022–23 and extended to many more municipalities in 2025, these powers let a mayor table the budget, hire senior staff, and pass certain by-laws tied to provincial priorities such as housing with one-third of council's support. Council can still override some decisions with a two-thirds vote. canciv's Mayor role assumes these powers where they apply.",
+   "related": [
+    "bylaw",
+    "municipal-budget"
+   ],
+   "links": [
+    {
+     "label": "Ontario councillor's guide: strong-mayor powers",
+     "url": "https://www.ontario.ca/document/ontario-municipal-councillors-guide/10-strong-mayor-powers-and-duties"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Start the Mayor role.",
+   "terms": [
+    "strong mayor"
+   ]
+  },
+  {
+   "id": "two-tier",
+   "title": "Upper- and lower-tier municipalities",
+   "category": "municipal",
+   "summary": "Some regions split local services between a regional (upper) tier and a city or town (lower) tier.",
+   "body": "In Ontario, for example, Halton Region handles water, wastewater and police while the Town of Oakville handles local roads, parks and planning. Both tiers can levy property tax and development charges, so a household's bill and a builder's fees combine both.",
+   "related": [
+    "development-charges",
+    "property-tax",
+    "bylaw"
+   ],
+   "links": [
+    {
+     "label": "Ontario municipal councillor's guide",
+     "url": "https://www.ontario.ca/document/ontario-municipal-councillors-guide/"
+    },
+    {
+     "label": "Town of Oakville",
+     "url": "https://www.oakville.ca/"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Read 'Development charges'."
+  },
+  {
+   "id": "mzo",
+   "title": "Minister's Zoning Order (MZO)",
+   "category": "municipal",
+   "summary": "An Ontario minister can zone land directly, overriding local planning.",
+   "body": "An MZO lets the province set zoning without a municipal process or most appeals. It is fast but controversial. Other provinces have similar overrides. It shows that municipal powers are delegated by the province and can be taken back.",
+   "related": [
+    "zoning",
+    "bylaw"
+   ],
+   "links": [
+    {
+     "label": "Ontario: citizen's guide to land-use planning",
+     "url": "https://www.ontario.ca/document/citizens-guide-land-use-planning"
+    }
+   ],
+   "level": 4,
+   "unlock_hint": "Read 'Zoning'."
+  },
+  {
+   "id": "notwithstanding",
+   "title": "The notwithstanding clause (section 33)",
+   "category": "lawmaking",
+   "summary": "Lets Parliament or a legislature make a law apply despite certain Charter rights, for up to five years.",
+   "body": "Section 33 of the Charter covers fundamental freedoms (s.2) and legal and equality rights (ss.7–15). It cannot override democratic, mobility or language rights. A declaration expires after five years unless renewed. Provinces have used it more than Ottawa, which has never used it. Courts and voters remain the main checks.",
+   "related": [
+    "provincial-lawmaking",
+    "who-justice"
+   ],
+   "links": [
+    {
+     "label": "Charterpedia: section 33",
+     "url": "https://www.justice.gc.ca/eng/csj-sjc/rfc-dlc/ccrf-ccdl/check/art33.html"
+    },
+    {
+     "label": "Constitution Acts, 1867 to 1982",
+     "url": "https://laws-lois.justice.gc.ca/eng/const/page-1.html"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Read 'Provincial lawmaking'.",
+   "terms": [
+    "notwithstanding clause",
+    "s.33"
+   ]
+  },
+  {
+   "id": "budget",
+   "title": "Budgets and fiscal updates",
+   "category": "public-finance",
+   "summary": "A government's annual plan for taxes, spending and the deficit.",
+   "body": "The federal budget, and a mid-year Fall Economic Statement, set out new measures and the fiscal outlook. Budgets are confidence votes. Many measures still need a Budget Implementation Act to become law, and spending needs Parliament's approval through the Estimates. canciv's 'Budget balance' indicator compares against the latest budget and PBO outlook.",
+   "related": [
+    "estimates",
+    "budget-implementation-act",
+    "ind-deficit",
+    "pbo"
+   ],
+   "links": [
+    {
+     "label": "Federal budget",
+     "url": "https://www.budget.canada.ca/"
+    },
+    {
+     "label": "Finance Canada: Fiscal Reference Tables",
+     "url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables.html"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Watch the 'Budget balance' row.",
+   "terms": [
+    "Budget",
+    "Fall Economic Statement"
+   ]
+  },
+  {
+   "id": "budget-implementation-act",
+   "title": "Budget Implementation Act",
+   "category": "public-finance",
+   "summary": "An omnibus bill that turns budget measures into law.",
+   "body": "Tax changes and new legal authorities announced in a budget usually wait for a Budget Implementation Act. Because one bill covers many unrelated measures, it is worth checking which parts are in force and when.",
+   "related": [
+    "budget",
+    "bill-to-law",
+    "coming-into-force"
+   ],
+   "links": [
+    {
+     "label": "LEGISinfo: federal bills",
+     "url": "https://www.parl.ca/legisinfo/en/bills"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Read 'Budgets'."
+  },
+  {
+   "id": "estimates",
+   "title": "Main and Supplementary Estimates",
+   "category": "public-finance",
+   "summary": "The detailed spending requests that Parliament approves through supply (appropriation) bills.",
+   "body": "Main Estimates list what each department plans to spend in the fiscal year; Supplementary Estimates add money later. Parliament approves them through appropriation acts. The budget is the plan; the Estimates are the legal authority to spend. The PBO publishes plain-language reviews.",
+   "related": [
+    "budget",
+    "pbo"
+   ],
+   "links": [
+    {
+     "label": "TBS: Government Expenditure Plan and Main Estimates",
+     "url": "https://www.canada.ca/en/treasury-board-secretariat/services/planned-government-spending/government-expenditure-plan-main-estimates.html"
+    },
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Read 'Budgets'.",
+   "terms": [
+    "Estimates"
+   ]
+  },
+  {
+   "id": "municipal-budget",
+   "title": "Municipal budgets, property tax and BIAs",
+   "category": "municipal",
+   "summary": "Cities must balance their operating budgets and fund most services through property tax.",
+   "body": "Ontario municipalities cannot run operating deficits; they borrow only for capital. Council (or a strong mayor) sets a levy, and each property's tax depends on its assessed value (by MPAC in Ontario) times the tax rate. Business Improvement Areas (BIAs) add a levy on local businesses to fund street-level improvements in a defined district.",
+   "related": [
+    "property-tax",
+    "strong-mayor",
+    "lever-m5"
+   ],
+   "links": [
+    {
+     "label": "Ontario municipal councillor's guide",
+     "url": "https://www.ontario.ca/document/ontario-municipal-councillors-guide/"
+    },
+    {
+     "label": "Ontario: Business Improvement Area handbook",
+     "url": "https://www.ontario.ca/document/business-improvement-area-handbook"
+    },
+    {
+     "label": "MPAC: property assessment in Ontario",
+     "url": "https://www.mpac.ca/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Open the Mayor's budget levers.",
+   "terms": [
+    "BIA",
+    "levy"
+   ]
+  },
+  {
+   "id": "property-tax",
+   "title": "Property tax",
+   "category": "municipal",
+   "summary": "The main source of municipal revenue: assessed value times the tax rate.",
+   "body": "A rise in assessed value does not by itself raise total taxes; the levy needed to fund the budget does. Councils set rates for each property class. canciv's 'Residential tax-rate change' lever and 'Average residential tax bill' indicator model this.",
+   "related": [
+    "municipal-budget",
+    "lever-m2",
+    "ind-m-tax"
+   ],
+   "links": [
+    {
+     "label": "MPAC: property assessment in Ontario",
+     "url": "https://www.mpac.ca/"
+    },
+    {
+     "label": "Ontario municipal councillor's guide",
+     "url": "https://www.ontario.ca/document/ontario-municipal-councillors-guide/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Move the tax-rate lever.",
+   "terms": [
+    "property tax"
+   ]
+  },
+  {
+   "id": "levels-plan",
+   "title": "Immigration Levels Plan",
+   "category": "who-controls",
+   "summary": "Ottawa's annual multi-year target for permanent resident admissions, and recently temporary residents too.",
+   "body": "Tabled each fall, the plan sets targets and ranges for economic, family and refugee admissions over three years. Since 2024 it also targets temporary residents. It is a plan, not a law, so actual admissions can differ. Quebec sets its own permanent immigration numbers under the Canada–Québec Accord.",
+   "related": [
+    "lever-l1",
+    "lever-l2",
+    "qc-accord",
+    "who-immigration"
+   ],
+   "links": [
+    {
+     "label": "IRCC: Immigration Levels Plan 2026–2028",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2026-2028.html"
+    },
+    {
+     "label": "Immigration, Refugees and Citizenship Canada",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship.html"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Open the 'PR admissions' lever.",
+   "terms": [
+    "Levels Plan"
+   ]
+  },
+  {
+   "id": "transfers",
+   "title": "Federal transfers: CHT, CST and equalization",
+   "category": "public-finance",
+   "summary": "Ottawa sends provinces large annual transfers for health, social programs and fiscal fairness.",
+   "body": "The Canada Health Transfer (CHT) supports health care and grows with an escalator (at least 5% a year to 2027–28). The Canada Social Transfer (CST) supports post-secondary education, social assistance and child programs. Equalization goes to provinces with less ability to raise revenue. Bilateral agreements add targeted money with conditions.",
+   "related": [
+    "lever-l7",
+    "who-health",
+    "bilateral-agreement"
+   ],
+   "links": [
+    {
+     "label": "Finance Canada: federal transfers",
+     "url": "https://www.canada.ca/en/department-finance/programs/federal-transfers.html"
+    },
+    {
+     "label": "Finance Canada: major federal transfers",
+     "url": "https://www.canada.ca/en/department-finance/programs/federal-transfers/major-federal-transfers.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Open the 'CHT escalator' lever.",
+   "terms": [
+    "CHT",
+    "CST",
+    "equalization"
+   ]
+  },
+  {
+   "id": "bilateral-agreement",
+   "title": "Bilateral agreements and conditional funding",
+   "category": "public-finance",
+   "summary": "Deals between Ottawa and one province, or directly with cities, that trade money for commitments.",
+   "body": "Examples include health, child-care and housing agreements, and the Housing Accelerator Fund (HAF), which pays cities that reform zoning. Funding can be withheld if conditions are not met. Some provinces require approval before cities sign federal deals.",
+   "related": [
+    "transfers",
+    "who-housing",
+    "zoning"
+   ],
+   "links": [
+    {
+     "label": "Housing, Infrastructure and Communities Canada",
+     "url": "https://www.infrastructure.gc.ca/"
+    },
+    {
+     "label": "Finance Canada: major federal transfers",
+     "url": "https://www.canada.ca/en/department-finance/programs/federal-transfers/major-federal-transfers.html"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Read 'Federal transfers'.",
+   "terms": [
+    "HAF"
+   ]
+  },
+  {
+   "id": "pbo",
+   "title": "PBO, FAO and Auditors General",
+   "category": "public-finance",
+   "summary": "Independent officers who cost policies, project budgets and audit results.",
+   "body": "The Parliamentary Budget Officer (PBO) gives MPs independent fiscal and economic analysis and costs proposals. Ontario's Financial Accountability Office (FAO) does the same for the legislature. Auditors General check whether programs did what they promised. canciv uses PBO and FAO numbers as reality checks and some baselines.",
+   "related": [
+    "budget",
+    "estimates",
+    "forecast-official"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    },
+    {
+     "label": "Financial Accountability Office of Ontario",
+     "url": "https://www.fao-on.org/en/"
+    },
+    {
+     "label": "Office of the Auditor General of Canada",
+     "url": "https://www.oag-bvg.gc.ca/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Hover a baseline label citing PBO.",
+   "terms": [
+    "PBO",
+    "FAO",
+    "Auditor General"
+   ]
+  },
+  {
+   "id": "division-of-powers",
+   "title": "Who controls what: the division of powers",
+   "category": "who-controls",
+   "summary": "The Constitution splits powers between Ottawa and the provinces; municipalities get theirs from provinces.",
+   "body": "Sections 91 and 92 of the Constitution Act, 1867 list federal powers (trade, currency, defence, criminal law, immigration shared) and provincial ones (hospitals, education, property, municipalities). Municipalities are not in the Constitution, so provinces can create, merge or override them. Many real files, such as housing, health and transit, are shared through money and agreements.",
+   "related": [
+    "who-housing",
+    "who-immigration",
+    "who-health",
+    "who-trade",
+    "who-justice",
+    "who-transit",
+    "who-education"
+   ],
+   "links": [
+    {
+     "label": "Constitution Acts, 1867 to 1982",
+     "url": "https://laws-lois.justice.gc.ca/eng/const/page-1.html"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Look at any lever's 'who controls' badge.",
+   "terms": [
+    "Federal",
+    "Provincial",
+    "Municipal",
+    "Shared"
+   ]
+  },
+  {
+   "id": "who-housing",
+   "title": "Who controls housing?",
+   "category": "who-controls",
+   "summary": "Shared. Cities zone and approve, provinces set the rules, Ottawa mainly provides money and financing.",
+   "body": "Municipal: zoning, permits, development charges, property tax. Provincial: planning law, building code, rent rules, housing targets, power to override cities. Federal: mortgage rules, CMHC insurance and data, GST, programs such as Build Canada Homes and the Housing Accelerator Fund, and immigration, which drives demand. Interest rates are set by the Bank of Canada, independently.",
+   "related": [
+    "zoning",
+    "development-charges",
+    "lever-l3",
+    "lever-l4",
+    "bilateral-agreement"
+   ],
+   "links": [
+    {
+     "label": "Canada Mortgage and Housing Corporation",
+     "url": "https://www.cmhc-schl.gc.ca/"
+    },
+    {
+     "label": "Housing, Infrastructure and Communities Canada",
+     "url": "https://www.infrastructure.gc.ca/"
+    },
+    {
+     "label": "Ontario: citizen's guide to land-use planning",
+     "url": "https://www.ontario.ca/document/citizens-guide-land-use-planning"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Compare PM and Mayor housing levers.",
+   "terms": [
+    "housing"
+   ]
+  },
+  {
+   "id": "who-immigration",
+   "title": "Who controls immigration?",
+   "category": "who-controls",
+   "summary": "Shared, with Ottawa in charge. Provinces nominate some immigrants; Quebec selects most of its own.",
+   "body": "The Constitution makes immigration a shared power, but federal law prevails. IRCC sets the Levels Plan, admits permanent and temporary residents, and handles citizenship and refugees. Provinces run Provincial Nominee Programs within federal allocations. Quebec has extra powers under the Canada–Québec Accord.",
+   "related": [
+    "levels-plan",
+    "qc-accord",
+    "lever-l1",
+    "lever-l2"
+   ],
+   "links": [
+    {
+     "label": "Immigration, Refugees and Citizenship Canada",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship.html"
+    },
+    {
+     "label": "IRCC: Immigration Levels Plan 2026–2028",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2026-2028.html"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Open the 'PR admissions' lever.",
+   "terms": [
+    "immigration"
+   ]
+  },
+  {
+   "id": "qc-accord",
+   "title": "The Canada–Québec Accord",
+   "category": "who-controls",
+   "summary": "A 1991 agreement giving Quebec the power to select most of its economic immigrants and run integration.",
+   "body": "Quebec sets its own permanent immigration levels and selects economic immigrants, while Ottawa handles admissibility (health, security), family class and refugee decisions. Quebec runs settlement and French-language integration with federal compensation, and must consent to some temporary residents. So national immigration levers do not fall on Quebec in proportion to its population.",
+   "related": [
+    "who-immigration",
+    "levels-plan",
+    "lever-l1"
+   ],
+   "links": [
+    {
+     "label": "IRCC: the Canada–Québec Accord made easy",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/agreements/federal-provincial-territorial/quebec/canada-quebec-accord-made-easy.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Look at Quebec under the PR lever.",
+   "terms": [
+    "Canada–Québec Accord",
+    "Quebec"
+   ]
+  },
+  {
+   "id": "who-health",
+   "title": "Who controls health care?",
+   "category": "who-controls",
+   "summary": "Mostly provincial. Provinces run hospitals and pay doctors; Ottawa funds and sets national conditions.",
+   "body": "Provinces and territories plan, deliver and pay for most care. The Canada Health Act sets conditions (such as public administration and universality) for full Canada Health Transfer payments. Ottawa regulates drugs, funds care for some groups, and adds targeted bilateral funding.",
+   "related": [
+    "transfers",
+    "lever-l7",
+    "ind-health"
+   ],
+   "links": [
+    {
+     "label": "Health Canada: Canada's health care system",
+     "url": "https://www.canada.ca/en/health-canada/services/canada-health-care-system.html"
+    },
+    {
+     "label": "Finance Canada: major federal transfers",
+     "url": "https://www.canada.ca/en/department-finance/programs/federal-transfers/major-federal-transfers.html"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Open the 'CHT escalator' lever.",
+   "terms": [
+    "health"
+   ]
+  },
+  {
+   "id": "who-trade",
+   "title": "Who controls trade?",
+   "category": "who-controls",
+   "summary": "International trade and tariffs are federal; provinces regulate much of internal commerce.",
+   "body": "Ottawa negotiates trade agreements such as CUSMA and sets tariffs and counter-tariffs. Provinces license professions, regulate many goods and services and buy for their own needs, which creates internal trade barriers. The Canadian Free Trade Agreement and recent mutual-recognition laws aim to reduce them.",
+   "related": [
+    "lever-l5",
+    "mech-trade-routes"
+   ],
+   "links": [
+    {
+     "label": "Global Affairs: CUSMA",
+     "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/index.aspx?lang=eng"
+    },
+    {
+     "label": "Canadian Free Trade Agreement",
+     "url": "https://www.cfta-alec.ca/"
+    },
+    {
+     "label": "Finance Canada: response to US tariffs",
+     "url": "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-response-us-tariffs.html"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Open the 'Counter-tariff stance' lever.",
+   "terms": [
+    "trade",
+    "tariff",
+    "CUSMA"
+   ]
+  },
+  {
+   "id": "who-justice",
+   "title": "Who controls policing and justice?",
+   "category": "who-controls",
+   "summary": "Criminal law is federal; policing, prosecutions and most courts are provincial, often delivered locally.",
+   "body": "Parliament writes the Criminal Code. Provinces administer justice, run most prosecutions and courts, and decide policing: some have provincial forces (Ontario, Quebec), many contract the RCMP, and cities often run their own police services, funded by property tax. Federal prisons hold sentences of two years or more.",
+   "related": [
+    "ind-csi",
+    "mech-crime-policing",
+    "notwithstanding"
+   ],
+   "links": [
+    {
+     "label": "Public Safety Canada: policing",
+     "url": "https://www.publicsafety.gc.ca/cnt/cntrng-crm/plcng/index-en.aspx"
+    },
+    {
+     "label": "Justice Canada: Canada's court system",
+     "url": "https://www.justice.gc.ca/eng/csj-sjc/just/07.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read about the 'Crime Severity Index'.",
+   "terms": [
+    "policing",
+    "justice"
+   ]
+  },
+  {
+   "id": "who-transit",
+   "title": "Who controls transit?",
+   "category": "who-controls",
+   "summary": "Mostly municipal and provincial operation, with large federal capital funding.",
+   "body": "Cities or regional agencies run buses and subways, provinces often build and own regional rail and set planning rules around stations (MTSA, TOA), and Ottawa co-funds major capital projects. Fares and operating costs fall mainly on cities and provinces.",
+   "related": [
+    "mtsa-toa",
+    "lever-m4"
+   ],
+   "links": [
+    {
+     "label": "Housing, Infrastructure and Communities Canada",
+     "url": "https://www.infrastructure.gc.ca/"
+    },
+    {
+     "label": "BC: transit-oriented areas",
+     "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/local-governments-and-housing/housing-initiatives/transit-oriented-areas"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read 'MTSA and TOA'.",
+   "terms": [
+    "transit"
+   ]
+  },
+  {
+   "id": "who-education",
+   "title": "Who controls education?",
+   "category": "who-controls",
+   "summary": "Provincial. There is no federal education department.",
+   "body": "Provinces set curriculum, fund schools and colleges, and oversee school boards and universities. Ottawa helps through the Canada Social Transfer, student loans and research funding, and runs schools for some First Nations. International student permits are federal, which links education to immigration.",
+   "related": [
+    "transfers",
+    "who-immigration"
+   ],
+   "links": [
+    {
+     "label": "CMEC: education in Canada",
+     "url": "https://www.cmec.ca/299/Education-in-Canada-An-Overview/index.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Read 'Federal transfers'.",
+   "terms": [
+    "education"
+   ]
+  },
+  {
+   "id": "who-defence",
+   "title": "Who controls defence?",
+   "category": "who-controls",
+   "summary": "Federal only.",
+   "body": "National Defence and the Canadian Armed Forces are federal. Spending targets, such as NATO's share-of-GDP goals, are set by the federal government and flow through the federal budget. Bases and contracts affect regional economies.",
+   "related": [
+    "lever-l6",
+    "budget"
+   ],
+   "links": [
+    {
+     "label": "National Defence",
+     "url": "https://www.canada.ca/en/department-national-defence.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Open the 'Defence % of GDP' lever.",
+   "terms": [
+    "defence"
+   ]
+  },
+  {
+   "id": "observed",
+   "title": "Observed data",
+   "category": "data-literacy",
+   "summary": "A measured value from an official source, such as a census count or a survey estimate.",
+   "body": "Observed values come from agencies like Statistics Canada or CMHC, with a source link and a date. They can still be revised and have sampling error, but they are the best record of what happened. canciv's Atlas shows observed data by default and never fills missing values with guesses.",
+   "related": [
+    "forecast-official",
+    "model-estimate",
+    "census-vs-estimates"
+   ],
+   "links": [
+    {
+     "label": "Statistics Canada: Census of Population",
+     "url": "https://www.statcan.gc.ca/en/census"
+    },
+    {
+     "label": "StatCan table 17-10-0009: population estimates",
+     "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Hover any number on the Atlas.",
+   "terms": [
+    "Observed",
+    "SOURCED"
+   ]
+  },
+  {
+   "id": "forecast-official",
+   "title": "Official forecast (baseline)",
+   "category": "data-literacy",
+   "summary": "A projection published by an official body, used as the comparison point for the sim.",
+   "body": "Examples: StatCan population projections, the federal budget, PBO outlooks, CMHC estimates. canciv does not try to beat these forecasts. Instead it shows how a policy change would shift results relative to them. Colours on the Play map show the difference from the baseline, not a prediction of the level.",
+   "related": [
+    "model-estimate",
+    "delta",
+    "pbo"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    },
+    {
+     "label": "Federal budget",
+     "url": "https://www.budget.canada.ca/"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Open Play and read the baseline line under any indicator.",
+   "terms": [
+    "baseline",
+    "Official forecast"
+   ]
+  },
+  {
+   "id": "model-estimate",
+   "title": "Model estimate (simulated)",
+   "category": "data-literacy",
+   "summary": "A number produced by canciv's simple model; a 'what if', not a prediction.",
+   "body": "When you move a lever, the model applies sourced or assumed coefficients to the official baseline and reports a change (Δ). Model estimates are labelled SIMULATED and come with an uncertainty band. They are useful for comparing choices, not for knowing the future.",
+   "related": [
+    "forecast-official",
+    "assumption",
+    "uncertainty",
+    "delta"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Move any lever in Play.",
+   "terms": [
+    "SIMULATED",
+    "Model estimate"
+   ]
+  },
+  {
+   "id": "assumption",
+   "title": "Assumption (ASSUMED)",
+   "category": "data-literacy",
+   "summary": "A placeholder value with a range, used where no good published estimate exists yet.",
+   "body": "Some coefficients, such as how much prices respond to new supply, have no single agreed number. canciv marks these ASSUMED, shows the range, and draws across it in the Monte Carlo runs. Treat results that depend on ASSUMED values with extra caution.",
+   "related": [
+    "model-estimate",
+    "uncertainty",
+    "monte-carlo"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Open the coefficients table.",
+   "terms": [
+    "ASSUMED"
+   ]
+  },
+  {
+   "id": "illustrative",
+   "title": "Illustrative indicators",
+   "category": "data-literacy",
+   "summary": "Indicators shown to explain a mechanism, where evidence is too weak to model cause and effect.",
+   "body": "canciv labels some indicators ILLUSTRATIVE, such as the health access index and the Crime Severity Index trend. Levers do not move them causally. They show what a fuller model would track, not a result.",
+   "related": [
+    "model-estimate",
+    "ind-health",
+    "ind-csi"
+   ],
+   "links": [
+    {
+     "label": "Statistics Canada: crime and justice",
+     "url": "https://www.statcan.gc.ca/en/subjects-start/crime_and_justice"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Find an ILLUSTRATIVE chip in Play.",
+   "terms": [
+    "ILLUSTRATIVE",
+    "illustrative"
+   ]
+  },
+  {
+   "id": "census-vs-estimates",
+   "title": "Census vs estimates vs surveys",
+   "category": "data-literacy",
+   "summary": "The census counts everyone every five years; estimates update between censuses; surveys sample.",
+   "body": "The Census of Population (2021, 2026) is the most detailed count. Population estimates update quarterly using births, deaths and migration. Surveys, such as the Labour Force Survey, ask a sample and scale up, so they carry sampling error. Each answers different questions at different times; do not mix vintages without saying so.",
+   "related": [
+    "observed",
+    "geo-levels",
+    "uncertainty"
+   ],
+   "links": [
+    {
+     "label": "Statistics Canada: Census of Population",
+     "url": "https://www.statcan.gc.ca/en/census"
+    },
+    {
+     "label": "StatCan table 17-10-0009: population estimates",
+     "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901"
+    },
+    {
+     "label": "StatCan table 14-10-0287: Labour Force Survey",
+     "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Check the vintage line on a lens.",
+   "terms": [
+    "census",
+    "estimate",
+    "survey"
+   ]
+  },
+  {
+   "id": "geo-levels",
+   "title": "CMA vs CD vs CSD",
+   "category": "data-literacy",
+   "summary": "Statistics Canada maps data at different geographic levels that do not match city limits exactly.",
+   "body": "A census subdivision (CSD) is roughly a municipality, such as Oakville. A census division (CD) is a county or region, such as Halton. A census metropolitan area (CMA) is a labour-market region around a core of at least 100,000 people, such as Toronto CMA; smaller ones are census agglomerations (CAs). canciv joins data by code, not by name.",
+   "related": [
+    "census-vs-estimates",
+    "per-capita"
+   ],
+   "links": [
+    {
+     "label": "StatCan: Standard Geographical Classification 2021",
+     "url": "https://www.statcan.gc.ca/en/subjects/standard/sgc/2021/introduction"
+    },
+    {
+     "label": "Statistics Canada: Census of Population",
+     "url": "https://www.statcan.gc.ca/en/census"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Switch the map to CMAs.",
+   "terms": [
+    "CMA",
+    "CMA/CA",
+    "CD",
+    "CSD",
+    "Census division"
+   ]
+  },
+  {
+   "id": "nominal-vs-real",
+   "title": "Nominal vs real dollars",
+   "category": "data-literacy",
+   "summary": "Real values remove inflation so different years can be compared.",
+   "body": "Nominal dollars are what was actually paid at the time. Real dollars are adjusted to a base year's prices, such as '2025 $'. A home price that rose 10% while prices overall rose 8% grew only about 2% in real terms. canciv labels GDP and price indicators as real where they are adjusted.",
+   "related": [
+    "per-capita",
+    "ind-gdp",
+    "ind-price"
+   ],
+   "links": [
+    {
+     "label": "Bank of Canada: inflation calculator",
+     "url": "https://www.bankofcanada.ca/rates/related/inflation-calculator/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Look at the 'Real GDP' unit.",
+   "terms": [
+    "real",
+    "nominal",
+    "2025 $"
+   ]
+  },
+  {
+   "id": "per-capita",
+   "title": "Per capita and rates",
+   "category": "data-literacy",
+   "summary": "Dividing by population makes places of different size comparable.",
+   "body": "Total GDP can grow just because population grows; GDP per person shows whether people are better off on average. Likewise, crime rates and housing starts per 1,000 people compare fairly across regions. Watch the denominator: population, households and adults give different answers.",
+   "related": [
+    "ind-gdp-pc",
+    "nominal-vs-real"
+   ],
+   "links": [
+    {
+     "label": "StatCan table 17-10-0009: population estimates",
+     "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Compare 'Real GDP' with 'Real GDP per person'.",
+   "terms": [
+    "per capita",
+    "per person",
+    "$ per resident"
+   ]
+  },
+  {
+   "id": "uncertainty",
+   "title": "Uncertainty bands (p10–p90)",
+   "category": "data-literacy",
+   "summary": "A range showing where 80% of simulated outcomes fall.",
+   "body": "canciv runs the model many times with assumed coefficients drawn from their ranges. The p10 to p90 band covers the middle 80% of results. A narrow band does not mean certainty: the bands only include coefficient uncertainty, not delivery delays, reversals or surprise events.",
+   "related": [
+    "monte-carlo",
+    "assumption",
+    "model-estimate"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Look at a fan chart in Play.",
+   "terms": [
+    "p10",
+    "p90",
+    "band",
+    "fan chart"
+   ]
+  },
+  {
+   "id": "delta",
+   "title": "Δ: change vs baseline",
+   "category": "data-literacy",
+   "summary": "The Greek letter delta (Δ) means 'difference from the official baseline'.",
+   "body": "In Play, most results are deltas: '+12,000 starts' means 12,000 more than the official baseline in that year, not 12,000 total. Some indicators, like price and rent, have no official forecast, so canciv shows only the percentage change, never a predicted level.",
+   "related": [
+    "forecast-official",
+    "model-estimate"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Read any Play dashboard row.",
+   "terms": [
+    "Δ",
+    "% vs baseline",
+    "SIMULATED Δ"
+   ]
+  },
+  {
+   "id": "vintage",
+   "title": "Vintages and revisions",
+   "category": "data-literacy",
+   "summary": "Official numbers are revised; always note which release you used.",
+   "body": "GDP, population and housing data are revised as more information arrives, sometimes by a lot. canciv stores the retrieval date and source of each value so results can be reproduced and updated.",
+   "related": [
+    "observed",
+    "census-vs-estimates"
+   ],
+   "links": [
+    {
+     "label": "StatCan table 17-10-0009: population estimates",
+     "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Open the sources panel.",
+   "terms": [
+    "vintage",
+    "retrieved"
+   ]
+  },
+  {
+   "id": "correlation-causation",
+   "title": "Correlation is not causation",
+   "category": "data-literacy",
+   "summary": "Two things moving together on a map does not mean one causes the other.",
+   "body": "Atlas lenses let you compare places, but differences often reflect age, income, geography or history. The sim encodes causal links only where it has a sourced or clearly flagged assumed coefficient.",
+   "related": [
+    "illustrative",
+    "assumption"
+   ],
+   "links": [
+    {
+     "label": "Statistics Canada: Census of Population",
+     "url": "https://www.statcan.gc.ca/en/census"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Compare two Atlas lenses."
+  },
+  {
+   "id": "ind-pop",
+   "title": "Population",
+   "category": "data-literacy",
+   "summary": "The number of people living in an area, from StatCan estimates and projections.",
+   "body": "canciv's baseline uses a StatCan projection scenario. Population changes through births, deaths and migration, with immigration now the main driver of growth in Canada. Households grow differently from population because household size changes.",
+   "related": [
+    "lever-l1",
+    "census-vs-estimates",
+    "mech-lifecycle-aging"
+   ],
+   "links": [
+    {
+     "label": "StatCan table 17-10-0009: population estimates",
+     "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Watch the 'Population' row in Play.",
+   "terms": [
+    "pop",
+    "m_pop",
+    "Population",
+    "Households",
+    "m_hh"
+   ]
+  },
+  {
+   "id": "ind-npr",
+   "title": "Non-permanent residents (NPR share)",
+   "category": "data-literacy",
+   "summary": "Temporary residents (students, workers, asylum claimants) as a share of the population.",
+   "body": "Non-permanent residents rose sharply in 2022–2024. Ottawa then set a goal to reduce them to 5% of the population. NPRs who become permanent residents move from one group to the other without changing the total population.",
+   "related": [
+    "lever-l2",
+    "levels-plan"
+   ],
+   "links": [
+    {
+     "label": "IRCC: Immigration Levels Plan 2026–2028",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2026-2028.html"
+    },
+    {
+     "label": "StatCan table 17-10-0009: population estimates",
+     "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Open 'Temporary-resident arrivals'.",
+   "terms": [
+    "npr_share",
+    "NPR share",
+    "NPR"
+   ]
+  },
+  {
+   "id": "ind-starts",
+   "title": "Housing starts",
+   "category": "data-literacy",
+   "summary": "New homes on which construction began in a period, counted by CMHC.",
+   "body": "A start is counted when the foundation is poured. Completions follow months or years later. Starts react to interest rates, costs, approvals and fees, so policy effects take time.",
+   "related": [
+    "ind-gap",
+    "lever-m3",
+    "mech-rci-demand",
+    "who-housing"
+   ],
+   "links": [
+    {
+     "label": "CMHC: monthly housing starts data tables",
+     "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/data-tables/housing-market-data/monthly-housing-starts-construction-data-tables"
+    },
+    {
+     "label": "Canada Mortgage and Housing Corporation",
+     "url": "https://www.cmhc-schl.gc.ca/"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Watch the 'Housing starts' row.",
+   "terms": [
+    "starts",
+    "m_starts",
+    "Housing starts"
+   ]
+  },
+  {
+   "id": "ind-gap",
+   "title": "Housing gap",
+   "category": "data-literacy",
+   "summary": "How many more homes are needed to meet a goal, which depends on the definition.",
+   "body": "CMHC estimates the homes needed to restore 2019-level affordability (around 2.6 million more than trend by 2035 in its 2025 update). The PBO estimates homes needed to bring vacancy back to its historical average (about 690,000 by 2035). canciv shows both side by side because they answer different questions.",
+   "related": [
+    "ind-starts",
+    "pbo",
+    "forecast-official"
+   ],
+   "links": [
+    {
+     "label": "CMHC: housing shortages in Canada",
+     "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-research/research-reports/accelerate-supply/housing-shortages-canada-updating-how-much-we-need-by-2030"
+    },
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Compare the two housing-gap rows.",
+   "terms": [
+    "gap_pbo",
+    "gap_cmhc",
+    "Housing gap (PBO vacancy definition)",
+    "Housing gap (CMHC affordability definition)"
+   ]
+  },
+  {
+   "id": "ind-price",
+   "title": "Real home-price index and rent index",
+   "category": "data-literacy",
+   "summary": "Changes in home prices and rents relative to the baseline, adjusted for inflation where marked real.",
+   "body": "There is no official forecast of home prices or rents, so canciv reports only the percentage difference from a no-change baseline. The price and rent responses are ASSUMED coefficients, so treat these results as directional.",
+   "related": [
+    "mech-supply-demand-pricing",
+    "assumption",
+    "nominal-vs-real"
+   ],
+   "links": [
+    {
+     "label": "Canada Mortgage and Housing Corporation",
+     "url": "https://www.cmhc-schl.gc.ca/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Watch the price row while moving the PR lever.",
+   "terms": [
+    "price",
+    "rent",
+    "Real home-price index Δ",
+    "Rent index Δ"
+   ]
+  },
+  {
+   "id": "ind-gdp",
+   "title": "Real GDP",
+   "category": "data-literacy",
+   "summary": "The inflation-adjusted value of everything produced in the economy.",
+   "body": "Gross domestic product measures output. 'Real' means adjusted for inflation to constant dollars. A bigger population usually raises total GDP, so compare it with GDP per person.",
+   "related": [
+    "ind-gdp-pc",
+    "nominal-vs-real",
+    "mech-labor-market"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    },
+    {
+     "label": "Finance Canada: Fiscal Reference Tables",
+     "url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables.html"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Watch the 'Real GDP' row.",
+   "terms": [
+    "gdp",
+    "Real GDP",
+    "GDP"
+   ]
+  },
+  {
+   "id": "ind-gdp-pc",
+   "title": "Real GDP per person",
+   "category": "data-literacy",
+   "summary": "Real GDP divided by population: a rough measure of average living standards.",
+   "body": "GDP per person can fall even while total GDP rises, if population grows faster than output. It is not a measure of how income is shared.",
+   "related": [
+    "ind-gdp",
+    "per-capita"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Compare with 'Real GDP'.",
+   "terms": [
+    "gdp_pc",
+    "Real GDP per person",
+    "GDP per person"
+   ]
+  },
+  {
+   "id": "ind-unemp",
+   "title": "Unemployment rate",
+   "category": "data-literacy",
+   "summary": "Share of people in the labour force who are looking for work but have none.",
+   "body": "Measured monthly by the Labour Force Survey, a sample survey with a margin of error. People not looking for work are outside the labour force, so the rate can fall when discouraged workers stop searching.",
+   "related": [
+    "mech-labor-market",
+    "census-vs-estimates"
+   ],
+   "links": [
+    {
+     "label": "StatCan table 14-10-0287: Labour Force Survey",
+     "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Watch the 'Unemployment rate' row.",
+   "terms": [
+    "unemp",
+    "Unemployment rate"
+   ]
+  },
+  {
+   "id": "ind-deficit",
+   "title": "Budget balance",
+   "category": "public-finance",
+   "summary": "Revenue minus spending in a year: negative is a deficit, positive a surplus.",
+   "body": "Ottawa now also reports an 'operating balance' that excludes some capital investment. Deficits add to debt. canciv compares against the latest federal budget and PBO outlook.",
+   "related": [
+    "budget",
+    "ind-debt",
+    "lever-l8",
+    "mech-budget-treasury"
+   ],
+   "links": [
+    {
+     "label": "Federal budget",
+     "url": "https://www.budget.canada.ca/"
+    },
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Watch the 'Budget balance' row.",
+   "terms": [
+    "deficit",
+    "Budget balance"
+   ]
+  },
+  {
+   "id": "ind-debt",
+   "title": "Federal debt",
+   "category": "public-finance",
+   "summary": "The accumulated total of past deficits, often shown as a share of GDP.",
+   "body": "Debt-to-GDP compares what is owed with the size of the economy. Interest costs depend on rates set in markets and by the Bank of Canada; pick a Bank of Canada world condition to see federal debt reprice.",
+   "related": [
+    "ind-deficit",
+    "mech-loans-debt",
+    "lever-l8"
+   ],
+   "links": [
+    {
+     "label": "Finance Canada: Fiscal Reference Tables",
+     "url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables.html"
+    },
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Watch the 'Federal debt' row.",
+   "terms": [
+    "debt",
+    "Federal debt",
+    "% of GDP"
+   ]
+  },
+  {
+   "id": "world-boc",
+   "title": "World condition: Bank of Canada policy rate",
+   "category": "public-finance",
+   "summary": "The Bank of Canada sets its policy rate independently. Ottawa and the provinces cannot set it; in Play it is a world condition, not a lever.",
+   "body": "A higher policy rate passes partly into 5-year mortgage rates. Fewer homes start the next year, prices ease, and the household debt-service ratio climbs as mortgages renew over about five years. Federal interest costs rise as debt is refinanced. The Bank publishes no rate path, so every path in canciv is a scenario, and most coefficients are estimates with ranges.",
+   "related": [
+    "ind-debt",
+    "ind-starts",
+    "ind-price",
+    "mech-loans-debt"
+   ],
+   "links": [
+    {
+     "label": "Bank of Canada: policy interest rate",
+     "url": "https://www.bankofcanada.ca/core-functions/monetary-policy/key-interest-rate/"
+    },
+    {
+     "label": "Statistics Canada: household debt service ratio (11-10-0065)",
+     "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1110006501"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Open World conditions in the PM panel.",
+   "terms": [
+    "BOC",
+    "Bank of Canada policy rate (world condition)",
+    "world condition",
+    "world conditions",
+    "mtg_rate",
+    "5-year mortgage rate Δ",
+    "dsr",
+    "Household debt-service ratio",
+    "debt service ratio"
+   ]
+  },
+  {
+   "id": "world-oil",
+   "title": "World condition: oil price",
+   "category": "public-finance",
+   "summary": "World markets set the oil price. Alberta, Saskatchewan and Newfoundland and Labrador plan their budgets on an assumed price and publish what each US$1 is worth.",
+   "body": "Alberta's Budget 2026 puts each US$1 a barrel of WTI at about $680 million a year; Saskatchewan's at about $16 million and Newfoundland and Labrador's (Brent) at about $33 million. canciv applies those budget sensitivities to a price change and adds an estimated effect on provincial GDP. They are straight-line approximations, less reliable far from the planned price.",
+   "related": [
+    "ind-gdp",
+    "budget",
+    "division-of-powers"
+   ],
+   "links": [
+    {
+     "label": "Alberta Treasury Board and Finance: investor update (resource revenue sensitivity)",
+     "url": "https://open.alberta.ca/dataset/ff95192a-5373-4510-9397-608e29be67e8/resource/dd976ede-ce38-4c77-a41b-c12d2bcf6fc5/download/tbf-investor-relations-presentations-province-of-alberta-investor-update-europe-2026-06.pdf"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Open World conditions in the PM panel.",
+   "terms": [
+    "WTI",
+    "Oil price vs provincial budget plans (world condition)",
+    "oil price",
+    "prov_rev",
+    "Provincial resource revenue Δ",
+    "resource revenue",
+    "royalties"
+   ]
+  },
+  {
+   "id": "ind-health",
+   "title": "Health access index (illustrative)",
+   "category": "data-literacy",
+   "summary": "A placeholder index showing how health capacity might relate to population growth.",
+   "body": "Marked ILLUSTRATIVE: there is no agreed single measure of access, and levers do not move it causally. It points to real measures to explore, such as wait times and the share of people with a regular provider.",
+   "related": [
+    "illustrative",
+    "who-health",
+    "lever-l7"
+   ],
+   "links": [
+    {
+     "label": "Health Canada: Canada's health care system",
+     "url": "https://www.canada.ca/en/health-canada/services/canada-health-care-system.html"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Find the ILLUSTRATIVE health row.",
+   "terms": [
+    "health",
+    "Health access index (illustrative)"
+   ]
+  },
+  {
+   "id": "ind-csi",
+   "title": "Crime Severity Index trend (illustrative)",
+   "category": "data-literacy",
+   "summary": "StatCan's Crime Severity Index weights police-reported crimes by seriousness.",
+   "body": "The CSI gives more weight to serious crimes than to minor ones, unlike a simple count. canciv shows its trend as ILLUSTRATIVE: no lever moves it causally. Police-reported data depend on reporting and enforcement as well as on crime.",
+   "related": [
+    "illustrative",
+    "who-justice",
+    "mech-crime-policing"
+   ],
+   "links": [
+    {
+     "label": "Statistics Canada: crime and justice",
+     "url": "https://www.statcan.gc.ca/en/subjects-start/crime_and_justice"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Find the ILLUSTRATIVE crime row.",
+   "terms": [
+    "csi",
+    "Crime Severity Index trend (illustrative)",
+    "CSI"
+   ]
+  },
+  {
+   "id": "ind-m-pledge",
+   "title": "Housing pledge vs homes started",
+   "category": "municipal",
+   "summary": "Progress of a municipality toward its provincial housing pledge.",
+   "body": "Ontario assigned large municipalities housing targets toward 1.5 million homes by 2031; Oakville's is 33,000. Progress counts housing starts (and some other units). Missing targets can affect provincial funding.",
+   "related": [
+    "ind-starts",
+    "who-housing",
+    "strong-mayor"
+   ],
+   "links": [
+    {
+     "label": "Town of Oakville",
+     "url": "https://www.oakville.ca/"
+    },
+    {
+     "label": "Ontario: citizen's guide to land-use planning",
+     "url": "https://www.ontario.ca/document/citizens-guide-land-use-planning"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Start the Mayor role.",
+   "terms": [
+    "m_pledge",
+    "Homes started since 2023 vs pledge",
+    "pledge"
+   ]
+  },
+  {
+   "id": "ind-m-tax",
+   "title": "Average residential tax bill",
+   "category": "municipal",
+   "summary": "The typical home's annual property tax, combining tiers where relevant.",
+   "body": "Driven by the municipal levy, the region's levy and the education tax set by the province. canciv's Mayor lever changes only the local residential rate.",
+   "related": [
+    "property-tax",
+    "lever-m2",
+    "two-tier"
+   ],
+   "links": [
+    {
+     "label": "MPAC: property assessment in Ontario",
+     "url": "https://www.mpac.ca/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Move the tax-rate lever.",
+   "terms": [
+    "m_tax",
+    "Average residential tax bill"
+   ]
+  },
+  {
+   "id": "ind-m-dc",
+   "title": "Development-charge reserve",
+   "category": "municipal",
+   "summary": "Money collected from development charges and held for growth infrastructure.",
+   "body": "DC revenue is restricted: it must be spent on the growth-related projects listed in the background study. A falling reserve can delay pipes and roads that new homes need.",
+   "related": [
+    "development-charges",
+    "lever-m1",
+    "ind-m-backlog"
+   ],
+   "links": [
+    {
+     "label": "Ontario: development charges, community benefits and parkland",
+     "url": "https://www.ontario.ca/page/municipal-development-and-community-benefits-charges-and-parklands"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Move the DC lever and watch the reserve.",
+   "terms": [
+    "m_dc",
+    "DC reserve"
+   ]
+  },
+  {
+   "id": "ind-m-backlog",
+   "title": "Infrastructure backlog",
+   "category": "municipal",
+   "summary": "The estimated cost of repairs and renewals that have been put off.",
+   "body": "Municipalities own most of Canada's public infrastructure. When capital spending falls short of what asset-management plans need, a backlog grows and tends to cost more later.",
+   "related": [
+    "lever-m5",
+    "municipal-budget"
+   ],
+   "links": [
+    {
+     "label": "Ontario municipal councillor's guide",
+     "url": "https://www.ontario.ca/document/ontario-municipal-councillors-guide/"
+    },
+    {
+     "label": "Housing, Infrastructure and Communities Canada",
+     "url": "https://www.infrastructure.gc.ca/"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Move capital spending.",
+   "terms": [
+    "m_backlog",
+    "Infrastructure backlog"
+   ]
+  },
+  {
+   "id": "lever-l1",
+   "title": "Lever: PR admissions",
+   "category": "who-controls",
+   "summary": "How many permanent residents Canada admits per year, set in the Levels Plan.",
+   "body": "Higher admissions raise population, housing demand and labour supply over time. Quebec sets its own number under the Canada–Québec Accord. In the sim this is a federal plan, not a bill: it can change each fall.",
+   "related": [
+    "levels-plan",
+    "qc-accord",
+    "ind-pop",
+    "mech-immigration-attractiveness"
+   ],
+   "links": [
+    {
+     "label": "IRCC: Immigration Levels Plan 2026–2028",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2026-2028.html"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Available from turn one as Prime Minister.",
+   "terms": [
+    "L1",
+    "PR admissions",
+    "PR"
+   ]
+  },
+  {
+   "id": "lever-l2",
+   "title": "Lever: temporary-resident arrivals",
+   "category": "who-controls",
+   "summary": "Arrivals of international students, temporary workers and others on temporary permits.",
+   "body": "Temporary residents count in the population while here. Some later become permanent residents. Ottawa has capped study permits and set targets to bring the NPR share down.",
+   "related": [
+    "ind-npr",
+    "levels-plan",
+    "who-education"
+   ],
+   "links": [
+    {
+     "label": "IRCC: Immigration Levels Plan 2026–2028",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2026-2028.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Unlocks after you move the PR lever.",
+   "terms": [
+    "L2",
+    "Temporary-resident arrivals"
+   ]
+  },
+  {
+   "id": "lever-l3",
+   "title": "Lever: federal housing $ (Build Canada Homes)",
+   "category": "public-finance",
+   "summary": "Federal money to build and finance housing, mainly through Build Canada Homes.",
+   "body": "Build Canada Homes, launched in 2025, finances and builds homes including affordable units, often on public land. Announced funding and money actually spent can differ; the PBO tracks the gap.",
+   "related": [
+    "who-housing",
+    "budget",
+    "ind-starts"
+   ],
+   "links": [
+    {
+     "label": "Housing, Infrastructure and Communities Canada: building affordable homes (Build Canada Homes)",
+     "url": "https://housing-infrastructure.canada.ca/campaign-campagne/homes-maisons/index-eng.html"
+    },
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Open the PM housing panel.",
+   "terms": [
+    "L3",
+    "Federal housing $ (Build Canada Homes)",
+    "Build Canada Homes"
+   ]
+  },
+  {
+   "id": "lever-l4",
+   "title": "Lever: first-time-buyer GST rebate",
+   "category": "public-finance",
+   "summary": "Relief of the GST on new homes for first-time buyers, up to price limits.",
+   "body": "Lowering tax on new homes reduces buyers' costs and may encourage building, but part of the benefit can show up in prices. Tax changes need legislation; this one is law.",
+   "related": [
+    "mech-taxation",
+    "who-housing",
+    "budget-implementation-act"
+   ],
+   "links": [
+    {
+     "label": "CRA: First-Time Home Buyers' GST/HST rebate",
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/what-rebate.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Open the PM housing panel.",
+   "terms": [
+    "L4",
+    "First-time-buyer GST rebate",
+    "GST"
+   ]
+  },
+  {
+   "id": "lever-l5",
+   "title": "Lever: counter-tariff stance",
+   "category": "who-controls",
+   "summary": "How strongly Canada retaliates against foreign tariffs.",
+   "body": "Counter-tariffs put duties on imports from a country that tariffs Canadian goods. They pressure the other side and raise revenue, but also raise costs for Canadian buyers. Tariff policy is federal.",
+   "related": [
+    "who-trade",
+    "mech-trade-routes"
+   ],
+   "links": [
+    {
+     "label": "Finance Canada: response to US tariffs",
+     "url": "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-response-us-tariffs.html"
+    },
+    {
+     "label": "Global Affairs: CUSMA",
+     "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/index.aspx?lang=eng"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Try the tariff preset.",
+   "terms": [
+    "L5",
+    "Counter-tariff stance",
+    "counter-tariff"
+   ]
+  },
+  {
+   "id": "lever-l6",
+   "title": "Lever: defence % of GDP path",
+   "category": "public-finance",
+   "summary": "The planned path of defence spending as a share of the economy.",
+   "body": "Allies agreed NATO targets as a share of GDP. Raising spending changes the deficit; its effect on growth depends on where the money is spent. canciv flags the GDP multiplier on defence spending as a coefficient to check.",
+   "related": [
+    "who-defence",
+    "ind-deficit",
+    "mech-budget-treasury"
+   ],
+   "links": [
+    {
+     "label": "National Defence",
+     "url": "https://www.canada.ca/en/department-national-defence.html"
+    },
+    {
+     "label": "Federal budget",
+     "url": "https://www.budget.canada.ca/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Open the PM fiscal panel.",
+   "terms": [
+    "L6",
+    "Defence % of GDP path",
+    "GDP multiplier on defence spending"
+   ]
+  },
+  {
+   "id": "lever-l7",
+   "title": "Lever: CHT escalator after 2027–28",
+   "category": "public-finance",
+   "summary": "How fast the Canada Health Transfer grows after the current guarantee ends.",
+   "body": "The CHT currently grows at least 5% a year to 2027–28, then follows a formula tied to GDP growth. A higher escalator gives provinces more for health care and raises federal spending.",
+   "related": [
+    "transfers",
+    "who-health",
+    "ind-health"
+   ],
+   "links": [
+    {
+     "label": "Finance Canada: major federal transfers",
+     "url": "https://www.canada.ca/en/department-finance/programs/federal-transfers/major-federal-transfers.html"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Open the PM fiscal panel.",
+   "terms": [
+    "L7",
+    "CHT escalator after 2027-28",
+    "CHT escalator"
+   ]
+  },
+  {
+   "id": "lever-l8",
+   "title": "Lever: operating-balance target year",
+   "category": "public-finance",
+   "summary": "The year the federal government aims to balance its operating budget.",
+   "body": "An earlier target means less spending or more revenue sooner. The operating balance excludes some capital investment, so it differs from the overall budget balance.",
+   "related": [
+    "ind-deficit",
+    "ind-debt",
+    "mech-loans-debt"
+   ],
+   "links": [
+    {
+     "label": "Federal budget",
+     "url": "https://www.budget.canada.ca/"
+    },
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Open the PM fiscal panel.",
+   "terms": [
+    "L8",
+    "Operating-balance target year",
+    "operating balance"
+   ]
+  },
+  {
+   "id": "lever-m1",
+   "title": "Lever: development-charge multiplier",
+   "category": "municipal",
+   "summary": "Scales the town's development charges relative to today's rates.",
+   "body": "Lower DCs can make projects pencil out, but the town must fund growth infrastructure another way: property tax, debt or delay. Provinces have also capped or discounted DCs by law.",
+   "related": [
+    "development-charges",
+    "ind-m-dc"
+   ],
+   "links": [
+    {
+     "label": "Ontario: development charges, community benefits and parkland",
+     "url": "https://www.ontario.ca/page/municipal-development-and-community-benefits-charges-and-parklands"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Start the Mayor role.",
+   "terms": [
+    "M1",
+    "Development-charge multiplier",
+    "× current"
+   ]
+  },
+  {
+   "id": "lever-m2",
+   "title": "Lever: residential tax-rate change",
+   "category": "municipal",
+   "summary": "The yearly change in the municipal residential tax rate.",
+   "body": "Raising it funds services and capital; lowering it means cuts or deferring work. Strong mayors propose the budget, but council still has a role.",
+   "related": [
+    "property-tax",
+    "municipal-budget",
+    "ind-m-tax"
+   ],
+   "links": [
+    {
+     "label": "MPAC: property assessment in Ontario",
+     "url": "https://www.mpac.ca/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Start the Mayor role.",
+   "terms": [
+    "M2",
+    "Residential tax-rate change"
+   ]
+  },
+  {
+   "id": "lever-m3",
+   "title": "Lever: approvals throughput",
+   "category": "municipal",
+   "summary": "How fast the municipality processes planning and building applications compared with trend.",
+   "body": "Faster approvals reduce holding costs and can raise starts, but depend on staffing, zoning and provincial timelines. Ontario law sets fee refunds when some decisions are late.",
+   "related": [
+    "zoning",
+    "ind-starts",
+    "mech-zoning"
+   ],
+   "links": [
+    {
+     "label": "Ontario: citizen's guide to land-use planning",
+     "url": "https://www.ontario.ca/document/citizens-guide-land-use-planning"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Start the Mayor role.",
+   "terms": [
+    "M3",
+    "Approvals throughput"
+   ]
+  },
+  {
+   "id": "lever-m4",
+   "title": "Lever: as-of-right density near transit",
+   "category": "municipal",
+   "summary": "Allows more homes near stations without case-by-case rezoning.",
+   "body": "Provinces mandate minimum densities (MTSA in Ontario, TOA in BC). Cities choose how far beyond the minimum to go and how fast. canciv separates the provincial mandate from the local choice.",
+   "related": [
+    "mtsa-toa",
+    "zoning"
+   ],
+   "links": [
+    {
+     "label": "Ontario: Provincial Planning Statement, 2024",
+     "url": "https://www.ontario.ca/page/provincial-planning-statement-2024"
+    },
+    {
+     "label": "BC: transit-oriented areas",
+     "url": "https://www2.gov.bc.ca/gov/content/housing-tenancy/local-governments-and-housing/housing-initiatives/transit-oriented-areas"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Read 'MTSA and TOA'.",
+   "terms": [
+    "M4"
+   ]
+  },
+  {
+   "id": "lever-m5",
+   "title": "Lever: capital spending",
+   "category": "municipal",
+   "summary": "Yearly municipal spending on roads, parks and facilities.",
+   "body": "Capital spending can be funded by reserves, DCs, grants or debt. Spending less now can grow the infrastructure backlog.",
+   "related": [
+    "municipal-budget",
+    "ind-m-backlog",
+    "mech-budget-treasury"
+   ],
+   "links": [
+    {
+     "label": "Ontario municipal councillor's guide",
+     "url": "https://www.ontario.ca/document/ontario-municipal-councillors-guide/"
+    },
+    {
+     "label": "Housing, Infrastructure and Communities Canada",
+     "url": "https://www.infrastructure.gc.ca/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Start the Mayor role.",
+   "terms": [
+    "M5",
+    "Capital spending (roads, parks, facilities)"
+   ]
+  },
+  {
+   "id": "lever-m6",
+   "title": "Lever: Affordable Housing CIP grants",
+   "category": "municipal",
+   "summary": "Local grants under a Community Improvement Plan to support affordable homes.",
+   "body": "Ontario municipalities can offer grants or fee relief within a Community Improvement Plan (CIP) area set out in their Official Plan. These support specific projects and cost the town money.",
+   "related": [
+    "official-plan",
+    "municipal-budget",
+    "who-housing"
+   ],
+   "links": [
+    {
+     "label": "Ontario: citizen's guide to land-use planning",
+     "url": "https://www.ontario.ca/document/citizens-guide-land-use-planning"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Start the Mayor role.",
+   "terms": [
+    "M6",
+    "Affordable Housing CIP grants",
+    "CIP"
+   ]
+  },
+  {
+   "id": "mech-budget-treasury",
+   "title": "Mechanic: Treasury and budget",
+   "category": "mechanics",
+   "summary": "Money in, money out: canciv's treasury tracks revenue and spending flows against the official fiscal plan.",
+   "body": "Federal levers such as housing money, defence and transfers add spending; tax changes alter revenue. The difference is the budget balance, which feeds debt. The Mayor treasury works the same way with property tax, DCs and capital.",
+   "related": [
+    "ind-deficit",
+    "budget",
+    "lever-l3",
+    "lever-m5"
+   ],
+   "links": [
+    {
+     "label": "Federal budget",
+     "url": "https://www.budget.canada.ca/"
+    },
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Treasury and budget",
+     "url": "https://simgrammar.com/mechanic/budget-treasury/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "budget-treasury",
+    "Treasury and budget"
+   ],
+   "mechanic": "budget-treasury"
+  },
+  {
+   "id": "mech-taxation",
+   "title": "Mechanic: Taxation",
+   "category": "mechanics",
+   "summary": "Tax levers change revenue and also change behaviour, such as homebuying or construction.",
+   "body": "In canciv, taxation covers the GST rebate, property-tax rates and development charges. Each has a revenue effect and an assumed or sourced response.",
+   "related": [
+    "lever-l4",
+    "lever-m1",
+    "lever-m2",
+    "property-tax"
+   ],
+   "links": [
+    {
+     "label": "CRA: First-Time Home Buyers' GST/HST rebate",
+     "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/gst-hst-rebates/first-time-home-buyers-gst-hst-rebate/what-rebate.html"
+    },
+    {
+     "label": "Ontario: development charges, community benefits and parkland",
+     "url": "https://www.ontario.ca/page/municipal-development-and-community-benefits-charges-and-parklands"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Taxation",
+     "url": "https://simgrammar.com/mechanic/taxation/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "taxation",
+    "Taxation"
+   ],
+   "mechanic": "taxation"
+  },
+  {
+   "id": "mech-loans-debt",
+   "title": "Mechanic: Loans and debt",
+   "category": "mechanics",
+   "summary": "Deficits accumulate into debt, which grows with interest.",
+   "body": "canciv adds each year's deficit to federal debt and reports debt against GDP. Interest rates are not yet modelled, so debt costs are simplified.",
+   "related": [
+    "ind-debt",
+    "lever-l8"
+   ],
+   "links": [
+    {
+     "label": "Finance Canada: Fiscal Reference Tables",
+     "url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables.html"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Loans and debt",
+     "url": "https://simgrammar.com/mechanic/loans-debt/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "loans-debt",
+    "Loans and debt"
+   ],
+   "mechanic": "loans-debt"
+  },
+  {
+   "id": "mech-trade-routes",
+   "title": "Mechanic: Trade routes",
+   "category": "mechanics",
+   "summary": "Trade flows between Canada and partners respond to tariffs and agreements.",
+   "body": "canciv uses exposure by province and sector to estimate how tariffs and counter-tariffs shift output. Dated real events, not random shocks, drive scenarios.",
+   "related": [
+    "lever-l5",
+    "who-trade"
+   ],
+   "links": [
+    {
+     "label": "Global Affairs: CUSMA",
+     "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/index.aspx?lang=eng"
+    },
+    {
+     "label": "Finance Canada: response to US tariffs",
+     "url": "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-response-us-tariffs.html"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Trade routes",
+     "url": "https://simgrammar.com/mechanic/trade-routes/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "trade-routes",
+    "Trade routes"
+   ],
+   "mechanic": "trade-routes"
+  },
+  {
+   "id": "mech-supply-demand-pricing",
+   "title": "Mechanic: Supply-demand pricing",
+   "category": "mechanics",
+   "summary": "Prices and rents move when demand (people) and supply (homes) change at different speeds.",
+   "body": "The size of these responses is ASSUMED in canciv, with ranges, because published estimates vary widely.",
+   "related": [
+    "ind-price",
+    "assumption"
+   ],
+   "links": [
+    {
+     "label": "Canada Mortgage and Housing Corporation",
+     "url": "https://www.cmhc-schl.gc.ca/"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Supply-demand pricing",
+     "url": "https://simgrammar.com/mechanic/supply-demand-pricing/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "supply-demand-pricing",
+    "Supply-demand pricing"
+   ],
+   "mechanic": "supply-demand-pricing"
+  },
+  {
+   "id": "mech-rci-demand",
+   "title": "Mechanic: RCI demand",
+   "category": "mechanics",
+   "summary": "Demand for new housing builds up when population grows faster than the housing stock.",
+   "body": "Housing starts and the housing gap respond to population, approvals and costs. In city-builder games this is the residential/commercial/industrial demand meter.",
+   "related": [
+    "ind-starts",
+    "ind-gap"
+   ],
+   "links": [
+    {
+     "label": "Canada Mortgage and Housing Corporation",
+     "url": "https://www.cmhc-schl.gc.ca/"
+    },
+    {
+     "label": "CMHC: monthly housing starts data tables",
+     "url": "https://www.cmhc-schl.gc.ca/professionals/housing-markets-data-and-research/housing-data/data-tables/housing-market-data/monthly-housing-starts-construction-data-tables"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: RCI demand",
+     "url": "https://simgrammar.com/mechanic/rci-demand/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "rci-demand",
+    "RCI demand"
+   ],
+   "mechanic": "rci-demand"
+  },
+  {
+   "id": "mech-immigration-attractiveness",
+   "title": "Mechanic: Immigration by attractiveness",
+   "category": "mechanics",
+   "summary": "Immigration levels set how many newcomers arrive and where they settle.",
+   "body": "In canciv, arrivals follow federal plans, with Quebec handled separately, and are spread across provinces and cities using observed settlement shares.",
+   "related": [
+    "lever-l1",
+    "lever-l2",
+    "qc-accord"
+   ],
+   "links": [
+    {
+     "label": "IRCC: Immigration Levels Plan 2026–2028",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2026-2028.html"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Immigration by attractiveness",
+     "url": "https://simgrammar.com/mechanic/immigration-attractiveness/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "immigration-attractiveness",
+    "Immigration by attractiveness"
+   ],
+   "mechanic": "immigration-attractiveness"
+  },
+  {
+   "id": "mech-lifecycle-aging",
+   "title": "Mechanic: Lifecycle and aging",
+   "category": "mechanics",
+   "summary": "People are born, age and die; households form as people age.",
+   "body": "canciv's population baseline uses StatCan projections, and policy deltas are added on top. Ageing shapes labour supply and health demand.",
+   "related": [
+    "ind-pop"
+   ],
+   "links": [
+    {
+     "label": "StatCan table 17-10-0009: population estimates",
+     "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000901"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Lifecycle and aging",
+     "url": "https://simgrammar.com/mechanic/lifecycle-aging/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "lifecycle-aging",
+    "Lifecycle and aging"
+   ],
+   "mechanic": "lifecycle-aging"
+  },
+  {
+   "id": "mech-labor-market",
+   "title": "Mechanic: Labour market",
+   "category": "mechanics",
+   "summary": "Workers and jobs: labour supply meets demand to produce output.",
+   "body": "Population and participation drive potential output. canciv's link between immigration and unemployment is simple and flagged where assumed.",
+   "related": [
+    "ind-gdp",
+    "ind-unemp"
+   ],
+   "links": [
+    {
+     "label": "StatCan table 14-10-0287: Labour Force Survey",
+     "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410028701"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Labor market",
+     "url": "https://simgrammar.com/mechanic/labor-market/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "labor-market",
+    "Labor market"
+   ],
+   "mechanic": "labor-market"
+  },
+  {
+   "id": "mech-service-coverage",
+   "title": "Mechanic: Service coverage",
+   "category": "mechanics",
+   "summary": "Public services such as health care have capacity that needs to keep up with population.",
+   "body": "canciv shows this channel as ILLUSTRATIVE for health access, linked to the CHT lever.",
+   "related": [
+    "ind-health",
+    "lever-l7"
+   ],
+   "links": [
+    {
+     "label": "Health Canada: Canada's health care system",
+     "url": "https://www.canada.ca/en/health-canada/services/canada-health-care-system.html"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Service coverage",
+     "url": "https://simgrammar.com/mechanic/service-coverage/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "service-coverage",
+    "Service coverage"
+   ],
+   "mechanic": "service-coverage"
+  },
+  {
+   "id": "mech-crime-policing",
+   "title": "Mechanic: Crime and policing",
+   "category": "mechanics",
+   "summary": "Crime and policing are shown as observed trends, not simulated outcomes.",
+   "body": "The Crime Severity Index trend is ILLUSTRATIVE; no lever claims a causal effect.",
+   "related": [
+    "ind-csi",
+    "who-justice"
+   ],
+   "links": [
+    {
+     "label": "Statistics Canada: crime and justice",
+     "url": "https://www.statcan.gc.ca/en/subjects-start/crime_and_justice"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Crime and policing",
+     "url": "https://simgrammar.com/mechanic/crime-policing/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "crime-policing",
+    "Crime and policing"
+   ],
+   "mechanic": "crime-policing"
+  },
+  {
+   "id": "mech-policy-toggles",
+   "title": "Mechanic: Policy toggles",
+   "category": "mechanics",
+   "summary": "Levers are on/off or slider policy choices compared against the official plan.",
+   "body": "Each lever has a legal status (law, plan, program, proposal) and a 'who controls' badge so you can see which government could actually make the change.",
+   "related": [
+    "bill-to-law",
+    "division-of-powers"
+   ],
+   "links": [
+    {
+     "label": "LEGISinfo: federal bills",
+     "url": "https://www.parl.ca/legisinfo/en/bills"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Policy toggles",
+     "url": "https://simgrammar.com/mechanic/policy-toggles/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "policy-toggles",
+    "Policy toggles"
+   ],
+   "mechanic": "policy-toggles"
+  },
+  {
+   "id": "mech-policy-influence-network",
+   "title": "Mechanic: Policy influence network",
+   "category": "mechanics",
+   "summary": "Policies affect each other through shared channels: population, housing, budgets.",
+   "body": "For example, higher immigration raises housing demand, which interacts with zoning and DCs. The 'Why?' view traces these links.",
+   "related": [
+    "mech-policy-toggles",
+    "mech-causal"
+   ],
+   "links": [
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Policy influence network",
+     "url": "https://simgrammar.com/mechanic/policy-influence-network/"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "policy-influence-network",
+    "Policy influence network"
+   ],
+   "mechanic": "policy-influence-network"
+  },
+  {
+   "id": "mech-zoning",
+   "title": "Mechanic: Zoning",
+   "category": "mechanics",
+   "summary": "Rules about what can be built where, and how fast it gets approved.",
+   "body": "The Mayor's approvals and transit-density levers represent zoning choices within provincial mandates.",
+   "related": [
+    "zoning",
+    "lever-m3",
+    "lever-m4"
+   ],
+   "links": [
+    {
+     "label": "Ontario: citizen's guide to land-use planning",
+     "url": "https://www.ontario.ca/document/citizens-guide-land-use-planning"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Zoning",
+     "url": "https://simgrammar.com/mechanic/zoning/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "zoning",
+    "Zoning"
+   ],
+   "mechanic": "zoning"
+  },
+  {
+   "id": "mech-data-overlays",
+   "title": "Mechanic: Data overlays",
+   "category": "mechanics",
+   "summary": "Map layers that colour the country by a chosen measure.",
+   "body": "Atlas lenses show observed data; in Play, the map colours show simulated change versus the baseline, by province or CMA.",
+   "related": [
+    "observed",
+    "geo-levels",
+    "delta"
+   ],
+   "links": [
+    {
+     "label": "Statistics Canada: Census of Population",
+     "url": "https://www.statcan.gc.ca/en/census"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Data overlays",
+     "url": "https://simgrammar.com/mechanic/data-overlays/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "data-overlays",
+    "Data overlays"
+   ],
+   "mechanic": "data-overlays"
+  },
+  {
+   "id": "mech-stats-dashboards",
+   "title": "Mechanic: Stats dashboards",
+   "category": "mechanics",
+   "summary": "Tables and charts summarising every indicator with its source and status.",
+   "body": "Each row shows the baseline, the change, and the uncertainty band, with SOURCED or ASSUMED status.",
+   "related": [
+    "delta",
+    "uncertainty"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Stats dashboards",
+     "url": "https://simgrammar.com/mechanic/stats-dashboards/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "stats-dashboards",
+    "Stats dashboards"
+   ],
+   "mechanic": "stats-dashboards"
+  },
+  {
+   "id": "mech-forecasting",
+   "title": "Mechanic: Forecasting",
+   "category": "mechanics",
+   "summary": "Looking ahead by running the model across many plausible coefficient values.",
+   "body": "canciv's fan charts preview the next years; bands come from Monte Carlo draws over ASSUMED ranges.",
+   "related": [
+    "uncertainty",
+    "monte-carlo",
+    "forecast-official"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Forecasting",
+     "url": "https://simgrammar.com/mechanic/forecasting/"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "forecasting",
+    "Forecasting"
+   ],
+   "mechanic": "forecasting"
+  },
+  {
+   "id": "mech-advisors",
+   "title": "Mechanic: Advisors",
+   "category": "mechanics",
+   "summary": "Advisors explain what a lever does and point to sources.",
+   "body": "In canciv, advisors are explainers, not partisan voices; they cite official sources and flag assumptions.",
+   "related": [
+    "mech-stats-dashboards"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Advisors",
+     "url": "https://simgrammar.com/mechanic/advisors/"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "advisors",
+    "Advisors"
+   ],
+   "mechanic": "advisors"
+  },
+  {
+   "id": "mech-triggered-event-chains",
+   "title": "Mechanic: Triggered event chains",
+   "category": "mechanics",
+   "summary": "Dated real events, such as a bill coming into force or tariffs taking effect, that change the scenario.",
+   "body": "canciv uses only real, dated events with sources; it does not invent crises.",
+   "related": [
+    "coming-into-force",
+    "lever-l5"
+   ],
+   "links": [
+    {
+     "label": "LEGISinfo: federal bills",
+     "url": "https://www.parl.ca/legisinfo/en/bills"
+    },
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    },
+    {
+     "label": "SimGrammar: Triggered event chains",
+     "url": "https://simgrammar.com/mechanic/triggered-event-chains/"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Click a mechanic tag on any lever.",
+   "terms": [
+    "triggered-event-chains",
+    "Triggered event chains"
+   ],
+   "mechanic": "triggered-event-chains"
+  },
+  {
+   "id": "monte-carlo",
+   "title": "Monte Carlo runs",
+   "category": "mechanics",
+   "summary": "Running the model many times with random draws from each assumed range.",
+   "body": "Each run picks values for ASSUMED coefficients within their ranges. Collecting the results gives a distribution, summarised by the median and the p10–p90 band.",
+   "related": [
+    "uncertainty",
+    "assumption",
+    "mech-forecasting"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Open a fan chart.",
+   "terms": [
+    "Monte Carlo"
+   ]
+  },
+  {
+   "id": "mech-causal",
+   "title": "Why? queries",
+   "category": "mechanics",
+   "summary": "Ask why an indicator changed and see the chain of levers and coefficients behind it.",
+   "body": "The 'Why?' view reads the simulation's own log and lists each contribution, with links to each coefficient's source or assumption.",
+   "related": [
+    "mech-policy-influence-network",
+    "assumption"
+   ],
+   "links": [
+    {
+     "label": "SimGrammar (CC BY 4.0)",
+     "url": "https://simgrammar.com/"
+    }
+   ],
+   "level": 3,
+   "unlock_hint": "Click 'Why?' on any indicator.",
+   "terms": [
+    "Why?"
+   ]
+  },
+  {
+   "id": "presets",
+   "title": "Presets and scenarios",
+   "category": "mechanics",
+   "summary": "Ready-made, read-only scenarios built from real plans and debates.",
+   "body": "Presets such as 'Current federal plan' or 'US tariff escalation vs CUSMA renewal' load a set of lever values with a short story. 'Make this my run' copies them so you can change them.",
+   "related": [
+    "mech-policy-toggles",
+    "forecast-official"
+   ],
+   "links": [
+    {
+     "label": "Federal budget",
+     "url": "https://www.budget.canada.ca/"
+    },
+    {
+     "label": "IRCC: Immigration Levels Plan 2026–2028",
+     "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/immigration-system/levels/supplementary-immigration-levels-2026-2028.html"
+    }
+   ],
+   "level": 2,
+   "unlock_hint": "Open Play and pick a preset.",
+   "terms": [
+    "Preset",
+    "Make this my run"
+   ]
+  },
+  {
+   "id": "atlas-vs-play",
+   "title": "Atlas mode vs Play mode",
+   "category": "mechanics",
+   "summary": "Atlas shows real data; Play is an optional what-if simulator.",
+   "body": "Atlas is the default: every number is observed and sourced. Play lets you act as Prime Minister or Mayor and see simulated changes versus official forecasts. In Play, observed stats in the top bar are dimmed so they are not mistaken for simulated results.",
+   "related": [
+    "observed",
+    "model-estimate",
+    "delta"
+   ],
+   "links": [
+    {
+     "label": "Statistics Canada: Census of Population",
+     "url": "https://www.statcan.gc.ca/en/census"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Always available.",
+   "terms": [
+    "Atlas",
+    "Play",
+    "SIM"
+   ]
+  },
+  {
+   "id": "roles",
+   "title": "Roles: Prime Minister and Mayor",
+   "category": "mechanics",
+   "summary": "Each role only gets levers that government actually controls.",
+   "body": "The Prime Minister role has federal levers: immigration, federal housing money, GST, tariffs, defence, transfers, fiscal targets. The Mayor role has municipal levers: DCs, property tax, approvals, density near transit, capital, grants. Provinces shape both through law.",
+   "related": [
+    "division-of-powers",
+    "lever-l1",
+    "lever-m1"
+   ],
+   "links": [
+    {
+     "label": "Constitution Acts, 1867 to 1982",
+     "url": "https://laws-lois.justice.gc.ca/eng/const/page-1.html"
+    },
+    {
+     "label": "Ontario municipal councillor's guide",
+     "url": "https://www.ontario.ca/document/ontario-municipal-councillors-guide/"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Open Play.",
+   "terms": [
+    "Prime Minister",
+    "Mayor",
+    "Executive"
+   ]
+  },
+  {
+   "id": "status-chips",
+   "title": "Status chips: SOURCED, ASSUMED, baseline",
+   "category": "data-literacy",
+   "summary": "Coloured chips show where every number comes from.",
+   "body": "SOURCED: taken from a published estimate, click for the citation. ASSUMED: a placeholder with a range, used in Monte Carlo draws. Baseline: the official forecast that results are compared against. ILLUSTRATIVE: shown for explanation only.",
+   "related": [
+    "observed",
+    "assumption",
+    "forecast-official",
+    "illustrative"
+   ],
+   "links": [
+    {
+     "label": "Parliamentary Budget Officer",
+     "url": "https://www.pbo-dpb.ca/en"
+    }
+   ],
+   "level": 1,
+   "unlock_hint": "Hover any chip in Play.",
+   "terms": [
+    "SOURCED",
+    "ASSUMED",
+    "baseline",
+    "ILLUSTRATIVE"
+   ]
+  }
+ ]
+}

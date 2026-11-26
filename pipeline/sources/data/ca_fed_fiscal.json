@@ -1,0 +1,579 @@
+{
+ "retrieved": "2026-11-26",
+ "note": "Transcribed through a browser (canada.ca times out from the pipeline host). Federal Public Accounts basis, FY keyed by start year (\"2023\" = 2023-24), $ millions unless stated.",
+ "frt_pa": {
+  "source": "Finance Canada, Fiscal Reference Tables 2025, Table 1 (fiscal transactions) and Table 14 (interest-bearing debt, end of FY); FY2025-26 from the Annual Financial Report 2025-26 Table 2",
+  "url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+  "urls": [
+   "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+   "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-3.html",
+   "https://www.canada.ca/en/department-finance/services/publications/annual-financial-report/2026.html"
+  ],
+  "status": "SOURCED",
+  "years": {
+   "2014": {
+    "rev": 279905,
+    "prog_ex_nal": 248664,
+    "pdc": 24207,
+    "nal": 7584,
+    "bal": -550,
+    "acc_def": 628910,
+    "ibd": null
+   },
+   "2015": {
+    "rev": 292608,
+    "prog_ex_nal": 263568,
+    "pdc": 21837,
+    "nal": 10064,
+    "bal": -2861,
+    "acc_def": 634440,
+    "ibd": 945495
+   },
+   "2016": {
+    "rev": 290868,
+    "prog_ex_nal": 278689,
+    "pdc": 21232,
+    "nal": 9904,
+    "bal": -18957,
+    "acc_def": 651540,
+    "ibd": 980134
+   },
+   "2017": {
+    "rev": 311216,
+    "prog_ex_nal": 297936,
+    "pdc": 21889,
+    "nal": 10352,
+    "bal": -18961,
+    "acc_def": 671254,
+    "ibd": 998413
+   },
+   "2018": {
+    "rev": 332218,
+    "prog_ex_nal": 314555,
+    "pdc": 23266,
+    "nal": 8361,
+    "bal": -13964,
+    "acc_def": 685450,
+    "ibd": 1021941
+   },
+   "2019": {
+    "rev": 334131,
+    "prog_ex_nal": 338467,
+    "pdc": 24447,
+    "nal": 10609,
+    "bal": -39392,
+    "acc_def": 721360,
+    "ibd": 1077931
+   },
+   "2020": {
+    "rev": 316446,
+    "prog_ex_nal": 608522,
+    "pdc": 20358,
+    "nal": 15295,
+    "bal": -327729,
+    "acc_def": 1048746,
+    "ibd": 1448466
+   },
+   "2021": {
+    "rev": 413277,
+    "prog_ex_nal": 468919,
+    "pdc": 24487,
+    "nal": 10186,
+    "bal": -90315,
+    "acc_def": 1139975,
+    "ibd": 1585035
+   },
+   "2022": {
+    "rev": 447815,
+    "prog_ex_nal": 438555,
+    "pdc": 34955,
+    "nal": 9627,
+    "bal": -35322,
+    "acc_def": 1173013,
+    "ibd": 1616753
+   },
+   "2023": {
+    "rev": 459549,
+    "prog_ex_nal": 466663,
+    "pdc": 47273,
+    "nal": 7489,
+    "bal": -61876,
+    "acc_def": 1236151,
+    "ibd": 1745489
+   },
+   "2024": {
+    "rev": 510951,
+    "prog_ex_nal": 489869,
+    "pdc": 53410,
+    "nal": 4020,
+    "bal": -36348,
+    "acc_def": 1266484,
+    "ibd": 1869331
+   },
+   "2025": {
+    "rev": 526400,
+    "prog_ex_nal": 498500,
+    "pdc": 53500,
+    "nal": 13600,
+    "bal": -39300,
+    "acc_def": 1306100,
+    "ibd": null,
+    "note": "AFR 2025-26 Table 2 ($ billions, 1 decimal)"
+   }
+  }
+ },
+ "frt_rev_comp": {
+  "source": "Fiscal Reference Tables 2025, Table 3 (revenues by source)",
+  "url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+  "status": "SOURCED",
+  "years": {
+   "2014": {
+    "pit": 135743,
+    "cit": 39447,
+    "nonres": 6216,
+    "other_tax": 47182,
+    "ei": 22564,
+    "pollution": 0,
+    "other": 28753,
+    "total": 279905
+   },
+   "2015": {
+    "pit": 144897,
+    "cit": 41444,
+    "nonres": 6505,
+    "other_tax": 49805,
+    "ei": 23070,
+    "pollution": 0,
+    "other": 26887,
+    "total": 292608
+   },
+   "2016": {
+    "pit": 143680,
+    "cit": 42216,
+    "nonres": 7071,
+    "other_tax": 51348,
+    "ei": 22125,
+    "pollution": 0,
+    "other": 24428,
+    "total": 290868
+   },
+   "2017": {
+    "pit": 153619,
+    "cit": 47805,
+    "nonres": 7845,
+    "other_tax": 53819,
+    "ei": 21140,
+    "pollution": 0,
+    "other": 26988,
+    "total": 311216
+   },
+   "2018": {
+    "pit": 163881,
+    "cit": 50368,
+    "nonres": 9370,
+    "other_tax": 57227,
+    "ei": 22295,
+    "pollution": 0,
+    "other": 29077,
+    "total": 332218
+   },
+   "2019": {
+    "pit": 167576,
+    "cit": 50060,
+    "nonres": 9476,
+    "other_tax": 53880,
+    "ei": 22219,
+    "pollution": 2655,
+    "other": 28265,
+    "total": 334131
+   },
+   "2020": {
+    "pit": 174755,
+    "cit": 54112,
+    "nonres": 8107,
+    "other_tax": 46954,
+    "ei": 22392,
+    "pollution": 4380,
+    "other": 5746,
+    "total": 316446
+   },
+   "2021": {
+    "pit": 198385,
+    "cit": 78815,
+    "nonres": 10789,
+    "other_tax": 62680,
+    "ei": 23856,
+    "pollution": 6341,
+    "other": 32411,
+    "total": 413277
+   },
+   "2022": {
+    "pit": 207872,
+    "cit": 93945,
+    "nonres": 13187,
+    "other_tax": 64224,
+    "ei": 26914,
+    "pollution": 8041,
+    "other": 33632,
+    "total": 447815
+   },
+   "2023": {
+    "pit": 217696,
+    "cit": 82468,
+    "nonres": 12541,
+    "other_tax": 69415,
+    "ei": 29560,
+    "pollution": 10503,
+    "other": 37366,
+    "total": 459549
+   },
+   "2024": {
+    "pit": 234319,
+    "cit": 96954,
+    "nonres": 13528,
+    "other_tax": 71904,
+    "ei": 31530,
+    "pollution": 13552,
+    "other": 49164,
+    "total": 510951
+   }
+  }
+ },
+ "oneoffs_fed": [
+  {
+   "fy": 2019,
+   "item": "COVID-19 income support for workers (CERB, CRB, CRSB, CRCB, CWLB; negative = net recoveries)",
+   "amount_bn": 4.739,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-2.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 10 (Major transfers to persons), column 'COVID-19 income support for workers'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2020,
+   "item": "COVID-19 income support for workers (CERB, CRB, CRSB, CRCB, CWLB; negative = net recoveries)",
+   "amount_bn": 55.832,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-2.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 10 (Major transfers to persons), column 'COVID-19 income support for workers'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2021,
+   "item": "COVID-19 income support for workers (CERB, CRB, CRSB, CRCB, CWLB; negative = net recoveries)",
+   "amount_bn": 15.582,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-2.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 10 (Major transfers to persons), column 'COVID-19 income support for workers'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2022,
+   "item": "COVID-19 income support for workers (CERB, CRB, CRSB, CRCB, CWLB; negative = net recoveries)",
+   "amount_bn": -3.544,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-2.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 10 (Major transfers to persons), column 'COVID-19 income support for workers'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2024,
+   "item": "COVID-19 income support for workers (CERB, CRB, CRSB, CRCB, CWLB; negative = net recoveries)",
+   "amount_bn": -2.169,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-2.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 10 (Major transfers to persons), column 'COVID-19 income support for workers'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2020,
+   "item": "Canada Emergency Wage Subsidy (negative = net recoveries)",
+   "amount_bn": 80.166,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-3.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 12 (Direct program expenses), column 'Canada Emergency Wage Subsidy'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2021,
+   "item": "Canada Emergency Wage Subsidy (negative = net recoveries)",
+   "amount_bn": 22.291,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-3.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 12 (Direct program expenses), column 'Canada Emergency Wage Subsidy'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2022,
+   "item": "Canada Emergency Wage Subsidy (negative = net recoveries)",
+   "amount_bn": -0.257,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-3.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 12 (Direct program expenses), column 'Canada Emergency Wage Subsidy'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2023,
+   "item": "Indigenous contingent liabilities (provisions for claims)",
+   "amount_bn": 16.4,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/corporate/transparency/2024/appearance-on-public-accounts-canada-2024-12-18-part-1.html",
+   "source_table": "Finance Canada, PACP appearance on Public Accounts 2024, 'Public Accounts 2024 \u2013 Key Figures' (\"approximately $16.4 billion related to Indigenous contingent liabilities\")",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2023,
+   "item": "COVID-19 pandemic expenses (provisions for unrecovered loans and benefits, incl. CEBA)",
+   "amount_bn": 4.7,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/corporate/transparency/2024/appearance-on-public-accounts-canada-2024-12-18-part-1.html",
+   "source_table": "Finance Canada, PACP appearance on Public Accounts 2024, 'Public Accounts 2024 \u2013 Key Figures' (\"$4.7 billion related to COVID-19 pandemic expenses\")",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2016,
+   "item": "Net actuarial losses (pensions and other future benefits; prior-period valuation changes)",
+   "amount_bn": 9.904,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 1, column 'Net actuarial losses'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2017,
+   "item": "Net actuarial losses (pensions and other future benefits; prior-period valuation changes)",
+   "amount_bn": 10.352,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 1, column 'Net actuarial losses'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2018,
+   "item": "Net actuarial losses (pensions and other future benefits; prior-period valuation changes)",
+   "amount_bn": 8.361,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 1, column 'Net actuarial losses'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2019,
+   "item": "Net actuarial losses (pensions and other future benefits; prior-period valuation changes)",
+   "amount_bn": 10.609,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 1, column 'Net actuarial losses'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2020,
+   "item": "Net actuarial losses (pensions and other future benefits; prior-period valuation changes)",
+   "amount_bn": 15.295,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 1, column 'Net actuarial losses'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2021,
+   "item": "Net actuarial losses (pensions and other future benefits; prior-period valuation changes)",
+   "amount_bn": 10.186,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 1, column 'Net actuarial losses'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2022,
+   "item": "Net actuarial losses (pensions and other future benefits; prior-period valuation changes)",
+   "amount_bn": 9.627,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 1, column 'Net actuarial losses'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2023,
+   "item": "Net actuarial losses (pensions and other future benefits; prior-period valuation changes)",
+   "amount_bn": 7.489,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 1, column 'Net actuarial losses'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2024,
+   "item": "Net actuarial losses (pensions and other future benefits; prior-period valuation changes)",
+   "amount_bn": 4.02,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+   "source_table": "Fiscal Reference Tables 2025, Table 1, column 'Net actuarial losses'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2025,
+   "item": "Net actuarial losses (pensions and other future benefits; prior-period valuation changes)",
+   "amount_bn": 13.6,
+   "side": "exp",
+   "basis": "PA",
+   "source_url": "https://www.canada.ca/en/department-finance/services/publications/annual-financial-report/2026.html",
+   "source_table": "Annual Financial Report 2025-26, Table 2 'Net actuarial losses'",
+   "status": "SOURCED"
+  },
+  {
+   "fy": 2020,
+   "item": "COVID-19 Economic Response Plan: 'Protecting Health and Safety' ($25.617B) + 'Direct Support Measures' ($214.255B) less CERB ($80.473B) and CEWS ($83.600B), which the FRT lines above already carry (Safe Restart Agreement, enhanced GST credit/CCB, OAS/GIS one-time payment, CESB, CEBA 25% forgivable portion, CECRA, sector supports)",
+   "amount_bn": 75.799,
+   "side": "exp",
+   "basis": "PA (approx.: ERP 'total impact', cash)",
+   "source_url": "https://www.canada.ca/en/department-finance/economic-response-plan/fiscal-summary.html",
+   "source_table": "Canada's COVID-19 Economic Response Plan \u2013 fiscal summary, 'Cost and Implementation' table (total impact in 2020-21; note 1: 'differs from fiscal cost on an accrual basis, which is lower')",
+   "status": "SOURCED"
+  }
+ ],
+ "bench_fin": {
+  "source": "Eder (2025), Frontier Centre Policy Roadmap No. 151, table 'Trudeau Government Budgetary Balance Actual and Projections (billions)' \u2014 compiled from federal Budget documents (spring Budget of the fiscal year = current-year; previous Budget = 1-year horizon)",
+  "url": "https://frontiercentre.org/wp-content/uploads/PR151_FedBudgetBias_NV0525_F2-1.pdf",
+  "status": "SOURCED",
+  "caveat": "Think-tank compilation, not peer-reviewed; 'actual' column for 2024-25 (-43.1) predates the Public Accounts 2025 (-36.3). canciv scores the forecasts against FRT/AFR actuals, not Eder's actual column.",
+  "units": "$ billions, PA basis",
+  "years": {
+   "2016": {
+    "actual_eder": -17.8,
+    "current_year": -29.4,
+    "one_year_ahead": null
+   },
+   "2017": {
+    "actual_eder": -19.0,
+    "current_year": -28.5,
+    "one_year_ahead": -29.0
+   },
+   "2018": {
+    "actual_eder": -14.0,
+    "current_year": -18.1,
+    "one_year_ahead": -27.4
+   },
+   "2019": {
+    "actual_eder": -39.4,
+    "current_year": -19.8,
+    "one_year_ahead": -17.5
+   },
+   "2020": {
+    "actual_eder": -327.7,
+    "current_year": -381.6,
+    "one_year_ahead": -19.7
+   },
+   "2021": {
+    "actual_eder": -90.2,
+    "current_year": -154.7,
+    "one_year_ahead": -121.2
+   },
+   "2022": {
+    "actual_eder": -35.3,
+    "current_year": -52.8,
+    "one_year_ahead": -59.7
+   },
+   "2023": {
+    "actual_eder": -61.9,
+    "current_year": -40.1,
+    "one_year_ahead": -39.9
+   },
+   "2024": {
+    "actual_eder": -43.1,
+    "current_year": -39.8,
+    "one_year_ahead": -35.0
+   }
+  },
+  "summary": {
+   "current_year_mae_bn": 22.9,
+   "current_year_mae_pct_gdp": 0.9,
+   "one_year_ahead_mae_bn": 54.9,
+   "one_year_ahead_mbe_mae": 0.64,
+   "four_year_ahead_mae_bn": 94.4,
+   "four_year_ahead_mae_pct_gdp": 4.0
+  }
+ },
+ "bench_psf": {
+  "source": "Department of Finance survey of private sector economists, as published in each Budget's Annex 1 Table A1.1 'Average Private Sector Forecasts', row 'Real GDP growth', current calendar year (spring Budget vintage)",
+  "status": "SOURCED",
+  "units": "% real GDP growth, current year",
+  "years": {
+   "2017": {
+    "real_gdp_growth": 1.9,
+    "vintage": "Budget 2017",
+    "url": "https://www.budget.canada.ca/2017/docs/plan/anx-01-en.html"
+   },
+   "2018": {
+    "real_gdp_growth": 2.2,
+    "vintage": "Budget 2018",
+    "url": "https://www.budget.canada.ca/2018/docs/plan/anx-01-en.html"
+   },
+   "2019": {
+    "real_gdp_growth": 1.8,
+    "vintage": "Budget 2019",
+    "url": "https://www.budget.canada.ca/2019/docs/plan/anx-01-en.html"
+   },
+   "2021": {
+    "real_gdp_growth": 5.8,
+    "vintage": "Budget 2021",
+    "url": "https://www.budget.canada.ca/2021/report-rapport/anx1-en.html"
+   },
+   "2022": {
+    "real_gdp_growth": 3.9,
+    "vintage": "Budget 2022",
+    "url": "https://www.budget.canada.ca/2022/report-rapport/anx1-en.html"
+   },
+   "2023": {
+    "real_gdp_growth": 0.3,
+    "vintage": "Budget 2023",
+    "url": "https://www.budget.canada.ca/2023/report-rapport/anx1-en.html"
+   },
+   "2024": {
+    "real_gdp_growth": 0.7,
+    "vintage": "Budget 2024",
+    "url": "https://www.budget.canada.ca/2024/report-rapport/anx1-en.html"
+   },
+   "2025": {
+    "real_gdp_growth": 1.1,
+    "vintage": "Budget 2025 (tabled Nov 2025; survey Sep 2025, late in the year)",
+    "url": "https://www.budget.canada.ca/2025/report-rapport/anx1-en.html"
+   }
+  },
+  "missing": {
+   "2020": "no spring 2020 Budget (Economic and Fiscal Snapshot July 2020); excluded from scoring anyway"
+  }
+ },
+ "bench_boc": {
+  "source": "Binette & Tchebotarev (2017), Bank of Canada Staff Analytical Note 2017-21, 'Evaluating real GDP growth forecasts in the Bank of Canada Monetary Policy Report'",
+  "url": "https://www.bankofcanada.ca/2017/11/staff-analytical-note-2017-21/",
+  "code": "https://github.com/bankofcanada/evaluating-gdp-forecasts",
+  "status": "SOURCED",
+  "summary": {
+   "annual_rmspe_earliest_vintage_pp": 1.6,
+   "annual_rmspe_latest_vintage_pp": 0.6,
+   "two_year_avg_rmspe_pp": 1.0
+  },
+  "note": "Published summary statistics over the note's sample (pre-2017); per-vintage MPR projections for 2017-2025 were not extracted, so no same-years BoC RMSE is computed."
+ },
+ "oneoffs_note": "FY2023-24 uses Finance's own adjustment (Indigenous contingent liabilities $16.4B + COVID-19 pandemic expenses $4.7B \u2192 deficit 'roughly $40.8 billion' absent these). The FRT Table 10 COVID-19 income-support line for FY2023-24 (-$4.8B recoveries) is not added separately because Finance's $4.7B COVID figure may already be net of it. Closed list: only items an official Finance/PA document names as COVID-19 temporary measures, contingent-liability charges, or net actuarial losses. Discretionary new programs are NOT one-offs. FY2020-21 ERP row is Finance's 'total impact' (cash) estimate; Finance notes the accrual cost is lower, so FY2021-22's cleaned base is, if anything, slightly too low. FY2019-20 ERP measures (Snapshot 2020 Table A2.8, $8.1B) are not registered beyond the FRT COVID-19 income-support line ($4.7B): the Snapshot table could not be retrieved, so the remainder stays in the error."
+}

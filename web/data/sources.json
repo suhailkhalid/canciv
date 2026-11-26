@@ -1,0 +1,2242 @@
+[
+ {
+  "id": "ca_agriculture",
+  "title": "Census of Agriculture 2021: farm land use and farm types by census division (StatCan 32-10-0249, 32-10-0231)",
+  "publisher": "Statistics Canada (Census of Agriculture 2021)",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3210024901",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Farm area by land use (crops, summerfallow, pasture, woodland, other) in hectares and number of farms, and the number of farms of each type (grain, cattle, dairy, greenhouse, …, by NAICS), for each province and census division, from the 2021 Census of Agriculture (reference date May 11, 2021). Farm land is counted where the farm's headquarters is, not where each field lies. Some cells are suppressed for confidentiality, and northern census divisions with no farms are absent.",
+  "used_for": [
+   "Farmland lens / food yield (CD)",
+   "Dominant farm type per CD"
+  ],
+  "vintage": "Census of Agriculture 2021 (May 11, 2021), tables 32-10-0249 and 32-10-0231, 2021 CDs",
+  "files": [
+   {
+    "file": "32100231-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/32100231-eng.zip",
+    "retrieved": "2026-11-26T11:56:21+00:00",
+    "sha256": "a630d3e2daea709a750cfa8df0439555ab11885a4ad4c05eef5e77358bd0e434",
+    "bytes": 1189497
+   },
+   {
+    "file": "32100249-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/32100249-eng.zip",
+    "retrieved": "2026-11-26T11:56:21+00:00",
+    "sha256": "4720e70a693140d791842522d3c87dd2aa7b1eda80c59c3c4dfbd9aade9dcd40",
+    "bytes": 870133
+   }
+  ]
+ },
+ {
+  "id": "ca_airports",
+  "title": "Air passenger and cargo traffic at Canadian airports (StatCan 23-10-0253 / 23-10-0254)",
+  "publisher": "Statistics Canada (traffic); Transport Canada / NAV CANADA (airport locations); OurAirports (fallback locations)",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310025301",
+  "license": "Statistics Canada Open Licence; Open Government Licence – Canada; OurAirports data public domain",
+  "description": "Annual passengers enplaned plus deplaned, and cargo loaded plus unloaded (tonnes), at each Canadian airport surveyed by Statistics Canada in the latest year (the larger airports; small airports are only surveyed in some years). StatCan names airports without codes or coordinates, so each is placed by matching its name to Transport Canada's airport list (or OurAirports for small strips); a few placements rely on a hand alias table. StatCan passenger totals run about 3-4% below the counts airport authorities publish (different scope); the StatCan figures are shown unadjusted.",
+  "used_for": [
+   "Airports on the map (runway icons sized by passengers)"
+  ],
+  "vintage": "StatCan 23-10-0253 2025 / 23-10-0254 2025",
+  "files": [
+   {
+    "file": "23100253-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/23100253-eng.zip",
+    "retrieved": "2026-11-26T04:17:45+00:00",
+    "sha256": "e1ec751bc1b2453a17f71063959c38b40435f928180323d048d882af9c838327",
+    "bytes": 864398
+   },
+   {
+    "file": "23100254-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/23100254-eng.zip",
+    "retrieved": "2026-11-26T04:17:45+00:00",
+    "sha256": "6190f2d8661bc30ff7b725772ac7436f4f717edf1279503e4a7776b025581926",
+    "bytes": 544014
+   },
+   {
+    "file": "Airports_Aeroports.csv",
+    "url": "https://ftp.maps.canada.ca/pub/tc_tc/Airports_Aeroport/canadian_airports_w_air_navigation_services/Airports_Aeroports.csv",
+    "retrieved": "2026-11-26T04:17:46+00:00",
+    "sha256": "7d4afab037583106052c16447f9fd29c7501eda0cebd8e55133a7f4a0483e55f",
+    "bytes": 12321
+   },
+   {
+    "file": "ourairports.csv",
+    "url": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+    "retrieved": "2026-11-26T04:17:46+00:00",
+    "sha256": "87a8ff07a823702153d4e5d4caa72148633812fb8c9a9cd81fca610ff3c112bf",
+    "bytes": 12764821
+   }
+  ]
+ },
+ {
+  "id": "ca_boundaries",
+  "title": "2021 Census cartographic boundary files (provinces, census divisions, CMAs/CAs)",
+  "publisher": "Statistics Canada",
+  "homepage": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm",
+  "license": "Statistics Canada Open Licence",
+  "description": "Province/territory, census division (293) and census metropolitan area / census agglomeration outlines from the 2021 Census cartographic (shoreline-clipped) boundary files, served by StatCan's ArcGIS REST service and generalised there (~1 km tolerance). Used to decide which province and census division each hex belongs to.",
+  "used_for": [
+   "Map: land vs. water",
+   "Province borders",
+   "Census-division lookup for lenses",
+   "CMA/CA lookup"
+  ],
+  "vintage": "2021 Census cartographic boundary files (generalised)",
+  "files": [
+   {
+    "file": "cds_0000.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/4/query?where=1%3D1&outFields=CDUID,CDNAME,CDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:33:19+00:00",
+    "sha256": "bbf1bf3132cee24f22d3c4e91fcbab87318bbfa50e1be7313977d54c6614cdca",
+    "bytes": 1874971
+   },
+   {
+    "file": "cds_0025.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/4/query?where=1%3D1&outFields=CDUID,CDNAME,CDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=25&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:33:20+00:00",
+    "sha256": "ee6c0d5e9574211cde97514524048d35bf1b555e6f07cc9b921b48af1429dcd5",
+    "bytes": 209606
+   },
+   {
+    "file": "cds_0050.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/4/query?where=1%3D1&outFields=CDUID,CDNAME,CDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=50&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:33:22+00:00",
+    "sha256": "596e86efc7bb467abf23dc552a3c629e63bcdd4b8f56af7d74e4683a84281d24",
+    "bytes": 44940
+   },
+   {
+    "file": "cds_0075.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/4/query?where=1%3D1&outFields=CDUID,CDNAME,CDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=75&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:33:23+00:00",
+    "sha256": "749812d50b9c378949a9eb460d08c9e19dfec60606d60459d543218c50a0c987",
+    "bytes": 36477
+   },
+   {
+    "file": "cds_0100.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/4/query?where=1%3D1&outFields=CDUID,CDNAME,CDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=100&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:33:25+00:00",
+    "sha256": "229b9665b6a82bd3324ad919158992991a8f0068b9025ecfd9524dfd4e3864d0",
+    "bytes": 76138
+   },
+   {
+    "file": "cds_0125.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/4/query?where=1%3D1&outFields=CDUID,CDNAME,CDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=125&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:33:31+00:00",
+    "sha256": "911fb4fd637886168436cca3b24ea9d6544cd23323a3dc2f20ac840e2d50625c",
+    "bytes": 1769594
+   },
+   {
+    "file": "cds_0150.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/4/query?where=1%3D1&outFields=CDUID,CDNAME,CDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=150&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:33:35+00:00",
+    "sha256": "729ce51d385b20c1ebfb7651720bf2417e3a0b4b637ce18b69debd69a294f1dd",
+    "bytes": 180791
+   },
+   {
+    "file": "cds_0175.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/4/query?where=1%3D1&outFields=CDUID,CDNAME,CDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=175&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:33:47+00:00",
+    "sha256": "21cd49ed9390ef4943efc2a42de8ffe57f2c28102bf54d517cd8616ddc25495b",
+    "bytes": 2802686
+   },
+   {
+    "file": "cds_0200.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/4/query?where=1%3D1&outFields=CDUID,CDNAME,CDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=200&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:33:53+00:00",
+    "sha256": "8cbd392e81bc014e67e4ccae9be33df33538cfca6b4328b6813d50e14c0dafc0",
+    "bytes": 53722
+   },
+   {
+    "file": "cds_0225.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/4/query?where=1%3D1&outFields=CDUID,CDNAME,CDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=225&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:33:59+00:00",
+    "sha256": "7fb4595c15bc597c43a3fd117d6b117b67627fecd2c0cfee2374e2279e40b4c3",
+    "bytes": 50800
+   },
+   {
+    "file": "cds_0250.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/4/query?where=1%3D1&outFields=CDUID,CDNAME,CDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=250&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:34:07+00:00",
+    "sha256": "26dd5bcf9bbe8b1fa1e117da1867186bc76f699733e603031217ea97d0079561",
+    "bytes": 954853
+   },
+   {
+    "file": "cds_0275.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/4/query?where=1%3D1&outFields=CDUID,CDNAME,CDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=275&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:34:33+00:00",
+    "sha256": "b7a7726eeb068a5b25c233d7f48a1a6f241267a804ca8af823e372bcc42d32b9",
+    "bytes": 7434588
+   },
+   {
+    "file": "cmas_0000.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/6/query?where=1%3D1&outFields=CMAUID,CMAPUID,CMANAME,CMATYPE,PRUID&outSR=4326&maxAllowableOffset=0.005&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:34:33+00:00",
+    "sha256": "48548873238e4ebb8f4ddfa1e920c749c2bb26670eda145ce72ee9bb02d27b4e",
+    "bytes": 175051
+   },
+   {
+    "file": "cmas_0025.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/6/query?where=1%3D1&outFields=CMAUID,CMAPUID,CMANAME,CMATYPE,PRUID&outSR=4326&maxAllowableOffset=0.005&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=25&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:34:34+00:00",
+    "sha256": "c60b676450b69cf690c416bd2ec942a5cdc8d08ba405f845a1b97b4624fb385e",
+    "bytes": 99378
+   },
+   {
+    "file": "cmas_0050.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/6/query?where=1%3D1&outFields=CMAUID,CMAPUID,CMANAME,CMATYPE,PRUID&outSR=4326&maxAllowableOffset=0.005&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=50&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:34:35+00:00",
+    "sha256": "dc4155b0cad220366e2eeebdd85f4f02e1f1ca5281980df04e562d5ee7af4b4f",
+    "bytes": 131753
+   },
+   {
+    "file": "cmas_0075.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/6/query?where=1%3D1&outFields=CMAUID,CMAPUID,CMANAME,CMATYPE,PRUID&outSR=4326&maxAllowableOffset=0.005&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=75&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:34:37+00:00",
+    "sha256": "6b9264d3cac9a95d9e5e842266c72143e9e146cc07aa1a002682c4035661a207",
+    "bytes": 74848
+   },
+   {
+    "file": "cmas_0100.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/6/query?where=1%3D1&outFields=CMAUID,CMAPUID,CMANAME,CMATYPE,PRUID&outSR=4326&maxAllowableOffset=0.005&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=100&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:34:38+00:00",
+    "sha256": "f3f11fe97e5b586edd2bf8cbeefe95277585698c2e3c469a0f84a4a881db3690",
+    "bytes": 26013
+   },
+   {
+    "file": "cmas_0125.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/6/query?where=1%3D1&outFields=CMAUID,CMAPUID,CMANAME,CMATYPE,PRUID&outSR=4326&maxAllowableOffset=0.005&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=125&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:34:40+00:00",
+    "sha256": "d268c75d3c8bcf2e606d27b80d2d2058e01346a810266d90fcb3889648d42618",
+    "bytes": 183340
+   },
+   {
+    "file": "cmas_0150.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/6/query?where=1%3D1&outFields=CMAUID,CMAPUID,CMANAME,CMATYPE,PRUID&outSR=4326&maxAllowableOffset=0.005&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=150&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:34:41+00:00",
+    "sha256": "8200f8596aee4c898e44c3efa72c4d18dc7d917ef229284aeec96e75506585df",
+    "bytes": 14165
+   },
+   {
+    "file": "provinces_0000.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/0/query?where=1%3D1&outFields=PRUID,PRNAME,PRENAME,PREABBR&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=OBJECTID&resultOffset=0&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T03:33:15+00:00",
+    "sha256": "c82072d6dbd61a5f782c60d0e6e9f9c253fc01178c04d840f403f48cc5db6a3c",
+    "bytes": 15156056
+   }
+  ]
+ },
+ {
+  "id": "ca_business_counts",
+  "title": "Canadian Business Counts, with employees, by CMA and census subdivision (33-10-1176)",
+  "publisher": "Statistics Canada",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3310117601",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Number of business locations with employees, by metro area and municipality (census subdivision), industry (NAICS sectors and subsectors) and employment-size class. Employment derived from it is an ESTIMATE: each size class's count times the class midpoint (e.g. 20–49 employees → 35). Head offices can make a city look bigger in an industry than its actual operations (e.g. oil and gas in Calgary).",
+  "used_for": [
+   "Estimated employment by industry (district specialisation)",
+   "GDP allocation keys (estimate)"
+  ],
+  "vintage": "StatCan 33-10-1176 Canadian Business Counts, 2026-01",
+  "files": [
+   {
+    "file": "33101176-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/33101176-eng.zip",
+    "retrieved": "2026-11-26T03:28:48+00:00",
+    "sha256": "10940a0fb569fd5c02ac7e16290101b9c28b27b5eda08515c9b505a5cf701ca7",
+    "bytes": 17649930
+   }
+  ]
+ },
+ {
+  "id": "ca_census2021",
+  "title": "Census of Population 2021 topic tables (98-10-xxxx): age, income, education, work, commuting, immigration, diversity, language, housing, veterans",
+  "publisher": "Statistics Canada",
+  "homepage": "https://www12.statcan.gc.ca/census-recensement/2021/dp-pd/index-eng.cfm",
+  "license": "Statistics Canada Open Licence",
+  "description": "Characteristics of the population from the 2021 Census for every province, census division and census metropolitan area / agglomeration: age, median household income, education, industry and occupation of workers, how people commute, immigrants and their countries of birth, visible minorities, home language, housing tenure and affordability, and veterans. Most of these come from the long-form census (a 25% sample), so they are estimates, randomly rounded to multiples of 5; age, language and household counts are full counts. A 2021 snapshot: the 2026 Census results arrive from 2027.",
+  "used_for": [
+   "Demographics panels (age, income, education)",
+   "Jobs by industry and occupation",
+   "Commuting",
+   "Immigration and diversity",
+   "Housing",
+   "Veterans"
+  ],
+  "vintage": "Census of Population 2021",
+  "files": [
+   {
+    "file": "98100002-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100002-eng.zip",
+    "retrieved": "2026-11-26T11:36:22+00:00",
+    "sha256": "36ab6c8f3f6b82d70d9dea927cb5cf04f6fbf9b543a7ad543695e6ea70d22876",
+    "bytes": 551875
+   },
+   {
+    "file": "98100003-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100003-eng.zip",
+    "retrieved": "2026-11-26T03:34:29+00:00",
+    "sha256": "01cf1003b34146c7babb2250342813e0d76e21e3dcbe9a42013119e5b8b966e9",
+    "bytes": 128709
+   },
+   {
+    "file": "98100020-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100020-eng.zip",
+    "retrieved": "2026-11-26T03:34:30+00:00",
+    "sha256": "2f5ef198600b06e4ac52635df6ed64ae08cba92cf8c70e07b2beb08d5ef9a3ae",
+    "bytes": 522488
+   },
+   {
+    "file": "98100022-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100022-eng.zip",
+    "retrieved": "2026-11-26T03:34:30+00:00",
+    "sha256": "543ede73e87300bad650ba27aa069d4d05b2dc852f203ae3571cc5e030932c59",
+    "bytes": 11539249
+   },
+   {
+    "file": "98100057-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100057-eng.zip",
+    "retrieved": "2026-11-26T03:34:31+00:00",
+    "sha256": "6494718e5c0d0981609bc39fcc86977fb95736e6366c3d4061a592df59bbb61d",
+    "bytes": 4918710
+   },
+   {
+    "file": "98100061-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100061-eng.zip",
+    "retrieved": "2026-11-26T03:34:31+00:00",
+    "sha256": "a3636a3b34f43752d26832d7cfac4f8ee02226271fcd7e40a721a4364dcd583d",
+    "bytes": 631085
+   },
+   {
+    "file": "98100142-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100142-eng.zip",
+    "retrieved": "2026-11-26T03:41:30+00:00",
+    "sha256": "6a2c589c4d9358d36c735fdc6db4cef34b25cd636d035699cca706551a34f0d4",
+    "bytes": 192460431
+   },
+   {
+    "file": "98100227-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100227-eng.zip",
+    "retrieved": "2026-11-26T03:39:59+00:00",
+    "sha256": "fbf982c97f948b1d1db87a59159e3ab1e2d03f2b1d844bd8e08396d19a44096a",
+    "bytes": 188558
+   },
+   {
+    "file": "98100228-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100228-eng.zip",
+    "retrieved": "2026-11-26T03:39:59+00:00",
+    "sha256": "0ad64d5ecc91d8e459f470f2d8cd317cb0313dcb3bb7f9a216862372894eebdc",
+    "bytes": 320271
+   },
+   {
+    "file": "98100229-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100229-eng.zip",
+    "retrieved": "2026-11-26T11:37:07+00:00",
+    "sha256": "6b0975839a8bfed19afb9f47fa0b50cc7be486c7f7c442ed6497865c4290904c",
+    "bytes": 765976
+   },
+   {
+    "file": "98100253-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100253-eng.zip",
+    "retrieved": "2026-11-26T03:40:08+00:00",
+    "sha256": "9caccc2fb838cc43adf475c069918307af6e5ce98f406f31390ee7d8d1afc8c7",
+    "bytes": 143008086
+   },
+   {
+    "file": "98100258-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100258-eng.zip",
+    "retrieved": "2026-11-26T03:40:00+00:00",
+    "sha256": "99b059cf89959f6f11f1998e06c0a3775ca331db9aac41898bd7d86670cf120b",
+    "bytes": 60432
+   },
+   {
+    "file": "98100259-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100259-eng.zip",
+    "retrieved": "2026-11-26T03:40:00+00:00",
+    "sha256": "8e94a7dec74523bc11409f675af83b2a6d27b4e7dd8439b73299fdc5a0d42821",
+    "bytes": 1481470
+   },
+   {
+    "file": "98100302-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100302-eng.zip",
+    "retrieved": "2026-11-26T03:38:52+00:00",
+    "sha256": "5fceed4d0f50e33aace212fe63691cc416425025cdda21775abbfa0f19bd5ed0",
+    "bytes": 151934255
+   },
+   {
+    "file": "98100324-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100324-eng.zip",
+    "retrieved": "2026-11-26T03:39:47+00:00",
+    "sha256": "685a7394a68bfdbd9cb56baa7d3430376259c0f1771c59bf1a9815df5594001c",
+    "bytes": 25767666
+   },
+   {
+    "file": "98100348-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100348-eng.zip",
+    "retrieved": "2026-11-26T03:36:32+00:00",
+    "sha256": "53f2e09667a4c70a537f0bfb989a0ff513f5d5a0f89bea02ddf3b2ed94336d12",
+    "bytes": 1351304
+   },
+   {
+    "file": "98100350-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100350-eng.zip",
+    "retrieved": "2026-11-26T03:36:55+00:00",
+    "sha256": "efcce08e83941c8bc90c17931003ee72dd912eccce1837c360bb64880a6daa04",
+    "bytes": 305392479
+   },
+   {
+    "file": "98100352-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100352-eng.zip",
+    "retrieved": "2026-11-26T03:39:45+00:00",
+    "sha256": "f90fec1297f30a28fdfa1c3ded8c0b686c4eabc9cf4d37a4493460c3cb394a22",
+    "bytes": 1476000
+   },
+   {
+    "file": "98100384-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100384-eng.zip",
+    "retrieved": "2026-11-26T03:34:39+00:00",
+    "sha256": "edbd8e983b3d0958d587985d7f7a8140554b7dd096bebac1ef43b93405b82807",
+    "bytes": 3256723
+   },
+   {
+    "file": "98100387-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100387-eng.zip",
+    "retrieved": "2026-11-26T03:34:33+00:00",
+    "sha256": "d9e6f3017a4ceb08244fc53d81b8609a70e977bab129748f5cc4e26c12bdfcdb",
+    "bytes": 30213194
+   },
+   {
+    "file": "98100456-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100456-eng.zip",
+    "retrieved": "2026-11-26T03:34:45+00:00",
+    "sha256": "209a84f4c8964dc030180e410be2a8beb57e9cadee056b944ae32fb30b70e4b3",
+    "bytes": 102604595
+   },
+   {
+    "file": "98100457-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100457-eng.zip",
+    "retrieved": "2026-11-26T03:36:14+00:00",
+    "sha256": "019a5b1894e854b862b0fd28e316e7239c3f631772d22df09d87d78863eadc69",
+    "bytes": 43894739
+   },
+   {
+    "file": "98100479-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100479-eng.zip",
+    "retrieved": "2026-11-26T03:35:50+00:00",
+    "sha256": "a2b357e6fab812fb37655c8dc7b3dc68f5b8ca5fdf5b52be2e5698a3a6f37460",
+    "bytes": 46221390
+   }
+  ]
+ },
+ {
+  "id": "ca_census_industry",
+  "title": "Census 2021: employed labour force by industry sector, census divisions and subdivisions (98-10-0456)",
+  "publisher": "Statistics Canada",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810045601",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Employed people by industry sector (NAICS 2017) in every census division and subdivision, from the 2021 Census, counted where people live (not where they work). Counts are rounded to multiples of 5 and very small places may be suppressed.",
+  "used_for": [
+   "Calibration of estimated employment by industry",
+   "GDP allocation keys (estimate)"
+  ],
+  "vintage": "StatCan Census 2021, table 98-10-0456",
+  "files": [
+   {
+    "file": "98100456-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100456-eng.zip",
+    "retrieved": "2026-11-26T03:29:01+00:00",
+    "sha256": "209a84f4c8964dc030180e410be2a8beb57e9cadee056b944ae32fb30b70e4b3",
+    "bytes": 102604595
+   }
+  ]
+ },
+ {
+  "id": "ca_cma",
+  "title": "Census metropolitan areas and census agglomerations, 2021 delineation (98-10-0003)",
+  "publisher": "Statistics Canada",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810000301",
+  "license": "Statistics Canada Open Licence",
+  "description": "The list of municipalities (census subdivisions) that make up each census metropolitan area and census agglomeration on 2021 boundaries, with their 2021 and 2016 Census populations. Used to build metro areas from municipalities and divisions.",
+  "used_for": [
+   "Metro areas (membership)",
+   "Metro population (2021 Census)"
+  ],
+  "vintage": "Census 2021, 2021 CMA/CA delineation",
+  "files": [
+   {
+    "file": "98100003-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100003-eng.zip",
+    "retrieved": "2026-11-26T03:31:36+00:00",
+    "sha256": "01cf1003b34146c7babb2250342813e0d76e21e3dcbe9a42013119e5b8b966e9",
+    "bytes": 128709
+   }
+  ]
+ },
+ {
+  "id": "ca_crime",
+  "title": "Crime Severity Index by province and census metropolitan area (StatCan 35-10-0026)",
+  "publisher": "Statistics Canada (Canadian Centre for Justice and Community Safety Statistics, UCR Survey)",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510002601",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Police-reported Crime Severity Index (overall, violent, non-violent, youth) and weighted clearance rates for Canada, each province and territory, and the census metropolitan areas, yearly from 2015. The index weights each offence by the average sentence it draws, so serious crimes count more; Canada 2006 = 100. It reflects crimes reported to and recorded by police, not all crime. Metropolitan areas follow police-service boundaries, which approximate the census metropolitan area.",
+  "used_for": [
+   "Crime/Order lens (CMA)",
+   "Province unrest / advisor chart"
+  ],
+  "vintage": "Uniform Crime Reporting Survey, 2015–2025 (35-10-0026)",
+  "files": [
+   {
+    "file": "35100026-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/35100026-eng.zip",
+    "retrieved": "2026-11-26T11:56:21+00:00",
+    "sha256": "f156f446e793ddafdaa0982c0f005d027d79355956bb92631b3dfee00f33020d",
+    "bytes": 334111
+   }
+  ]
+ },
+ {
+  "id": "ca_csd_points",
+  "title": "2021 Census cartographic boundary file: census subdivisions of the municipality tier",
+  "publisher": "Statistics Canada",
+  "homepage": "https://www12.statcan.gc.ca/census-recensement/2021/geo/sip-pis/boundary-limites/index2021-eng.cfm",
+  "license": "Statistics Canada Open Licence",
+  "description": "Generalised outlines of the 183 census subdivisions shown as municipalities, from StatCan's ArcGIS REST service. Only their centroids are kept, as a fallback position for municipalities without a Geographical Names point.",
+  "used_for": [
+   "Municipality banner positions (fallback)"
+  ],
+  "vintage": "2021 Census boundary files",
+  "files": [
+   {
+    "file": "csd_tier_0000.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/9/query?where=CSDUID%20IN%20%28%271001485%27%2C%271001504%27%2C%271001509%27%2C%271001517%27%2C%271001519%27%2C%271001542%27%2C%271005018%27%2C%271006009%27%2C%271006017%27%2C%271010025%27%2C%271101045%27%2C%271102016%27%2C%271102017%27%2C%271102067%27%2C%271102068%27%2C%271102075%27%2C%271102080%27%2C%271102085%27%2C%271103025%27%2C%271103065%27%2C%271202004%27%2C%271204010%27%2C%271206001%27%2C%271206009%27%2C%271208003%27%2C%271208008%27%2C%271209034%27%2C%271210006%27%2C%271212014%27%2C%271217030%27%2C%271301006%27%2C%271305057%27%2C%271306020%27%2C%271307022%27%2C%271307045%27%2C%271309050%27%2C%271310032%27%2C%271313027%27%2C%271315002%27%2C%271315011%27%2C%272423027%27%2C%272425213%27%2C%272437067%27%2C%272443027%27%2C%272447017%27%2C%272449058%27%2C%272454048%27%2C%272456083%27%2C%272458007%27%2C%272458227%27%2C%272460013%27%2C%272464008%27%2C%272464015%27%2C%272465005%27%2C%272466023%27%2C%272467050%27%2C%272473015%27%2C%272474005%27%2C%272475017%27%2C%272481017%27%2C%272494068%27%2C%273506008%27%2C%273510010%27%2C%273512005%27%2C%273515014%27%2C%273516010%27%2C%273518001%27%2C%273518005%27%2C%273518009%27%2C%273518013%27%2C%273518017%27%2C%273519028%27%2C%273519036%27%2C%273519038%27%2C%273519046%27%2C%273519048%27%2C%273520005%27%2C%273521005%27%2C%273521010%27%2C%273521024%27%2C%273523008%27%2C%273524001%27%2C%273524002%27%2C%273524009%27%2C%273524015%27%2C%273525005%27%2C%273526032%27%2C%273526043%27%2C%273526053%27%2C%273528052%27%2C%273529006%27%2C%273530010%27%2C%273530013%27%2C%273530016%27%2C%273536020%27%2C%273537039%27%2C%273538030%27%2C%273539036%27%2C%273543042%27%2C%273548044%27%2C%273553005%27%2C%273557061%27%2C%273558004%27%2C%274602041%27%2C%274602044%27%2C%274602069%27%2C%274603050%27%2C%274607062%27%2C%274609029%27%2C%274611040%27%2C%274612047%27%2C%274613043%27%2C%274622026%27%2C%274701024%27%2C%274702047%27%2C%274706027%27%2C%274707039%27%2C%274708004%27%2C%274709012%27%2C%274711066%27%2C%274711068%27%2C%274715066%27%2C%274716029%27%2C%274801006%27%2C%274802012%27%2C%274806016%27%2C%274806021%27%2C%274808011%27%2C%274811052%27%2C%274811061%27%2C%274811062%27%2C%274816037%27%2C%274819012%27%2C%275909020%27%2C%275909052%27%2C%275915001%27%2C%275915004%27%2C%275915011%27%2C%275915015%27%2C%275915022%27%2C%275915025%27%2C%275915029%27%2C%275915034%27%2C%275915039%27%2C%275915046%27%2C%275915051%27%2C%275915075%27%2C%275917021%27%2C%275917034%27%2C%275921007%27%2C%275933042%27%2C%275935010%27%2C%275953023%27%2C%276001003%27%2C%276001004%27%2C%276001009%27%2C%276001012%27%2C%276001018%27%2C%276001029%27%2C%276001044%27%2C%276001055%27%2C%276001058%27%2C%276001059%27%2C%276101015%27%2C%276101017%27%2C%276101036%27%2C%276102007%27%2C%276103031%27%2C%276104014%27%2C%276104038%27%2C%276105001%27%2C%276105016%27%2C%276106023%27%2C%276204003%27%2C%276204007%27%2C%276204009%27%2C%276204012%27%2C%276204020%27%2C%276205015%27%2C%276205017%27%2C%276205023%27%2C%276208059%27%2C%276208073%27%29&outFields=CSDUID,CSDNAME,CSDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=CSDUID&resultOffset=0&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T11:53:01+00:00",
+    "sha256": "ff4c3bc91d21e2987528f44df189333d3f7a7c623638ea099d9f9a89469b40df",
+    "bytes": 71273
+   },
+   {
+    "file": "csd_tier_0025.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/9/query?where=CSDUID%20IN%20%28%271001485%27%2C%271001504%27%2C%271001509%27%2C%271001517%27%2C%271001519%27%2C%271001542%27%2C%271005018%27%2C%271006009%27%2C%271006017%27%2C%271010025%27%2C%271101045%27%2C%271102016%27%2C%271102017%27%2C%271102067%27%2C%271102068%27%2C%271102075%27%2C%271102080%27%2C%271102085%27%2C%271103025%27%2C%271103065%27%2C%271202004%27%2C%271204010%27%2C%271206001%27%2C%271206009%27%2C%271208003%27%2C%271208008%27%2C%271209034%27%2C%271210006%27%2C%271212014%27%2C%271217030%27%2C%271301006%27%2C%271305057%27%2C%271306020%27%2C%271307022%27%2C%271307045%27%2C%271309050%27%2C%271310032%27%2C%271313027%27%2C%271315002%27%2C%271315011%27%2C%272423027%27%2C%272425213%27%2C%272437067%27%2C%272443027%27%2C%272447017%27%2C%272449058%27%2C%272454048%27%2C%272456083%27%2C%272458007%27%2C%272458227%27%2C%272460013%27%2C%272464008%27%2C%272464015%27%2C%272465005%27%2C%272466023%27%2C%272467050%27%2C%272473015%27%2C%272474005%27%2C%272475017%27%2C%272481017%27%2C%272494068%27%2C%273506008%27%2C%273510010%27%2C%273512005%27%2C%273515014%27%2C%273516010%27%2C%273518001%27%2C%273518005%27%2C%273518009%27%2C%273518013%27%2C%273518017%27%2C%273519028%27%2C%273519036%27%2C%273519038%27%2C%273519046%27%2C%273519048%27%2C%273520005%27%2C%273521005%27%2C%273521010%27%2C%273521024%27%2C%273523008%27%2C%273524001%27%2C%273524002%27%2C%273524009%27%2C%273524015%27%2C%273525005%27%2C%273526032%27%2C%273526043%27%2C%273526053%27%2C%273528052%27%2C%273529006%27%2C%273530010%27%2C%273530013%27%2C%273530016%27%2C%273536020%27%2C%273537039%27%2C%273538030%27%2C%273539036%27%2C%273543042%27%2C%273548044%27%2C%273553005%27%2C%273557061%27%2C%273558004%27%2C%274602041%27%2C%274602044%27%2C%274602069%27%2C%274603050%27%2C%274607062%27%2C%274609029%27%2C%274611040%27%2C%274612047%27%2C%274613043%27%2C%274622026%27%2C%274701024%27%2C%274702047%27%2C%274706027%27%2C%274707039%27%2C%274708004%27%2C%274709012%27%2C%274711066%27%2C%274711068%27%2C%274715066%27%2C%274716029%27%2C%274801006%27%2C%274802012%27%2C%274806016%27%2C%274806021%27%2C%274808011%27%2C%274811052%27%2C%274811061%27%2C%274811062%27%2C%274816037%27%2C%274819012%27%2C%275909020%27%2C%275909052%27%2C%275915001%27%2C%275915004%27%2C%275915011%27%2C%275915015%27%2C%275915022%27%2C%275915025%27%2C%275915029%27%2C%275915034%27%2C%275915039%27%2C%275915046%27%2C%275915051%27%2C%275915075%27%2C%275917021%27%2C%275917034%27%2C%275921007%27%2C%275933042%27%2C%275935010%27%2C%275953023%27%2C%276001003%27%2C%276001004%27%2C%276001009%27%2C%276001012%27%2C%276001018%27%2C%276001029%27%2C%276001044%27%2C%276001055%27%2C%276001058%27%2C%276001059%27%2C%276101015%27%2C%276101017%27%2C%276101036%27%2C%276102007%27%2C%276103031%27%2C%276104014%27%2C%276104038%27%2C%276105001%27%2C%276105016%27%2C%276106023%27%2C%276204003%27%2C%276204007%27%2C%276204009%27%2C%276204012%27%2C%276204020%27%2C%276205015%27%2C%276205017%27%2C%276205023%27%2C%276208059%27%2C%276208073%27%29&outFields=CSDUID,CSDNAME,CSDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=CSDUID&resultOffset=25&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T11:53:01+00:00",
+    "sha256": "a3ca5b9434bbaeef7d3c9d7cca76150e89e204ffee368d91c4f6440b998c7dde",
+    "bytes": 122573
+   },
+   {
+    "file": "csd_tier_0050.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/9/query?where=CSDUID%20IN%20%28%271001485%27%2C%271001504%27%2C%271001509%27%2C%271001517%27%2C%271001519%27%2C%271001542%27%2C%271005018%27%2C%271006009%27%2C%271006017%27%2C%271010025%27%2C%271101045%27%2C%271102016%27%2C%271102017%27%2C%271102067%27%2C%271102068%27%2C%271102075%27%2C%271102080%27%2C%271102085%27%2C%271103025%27%2C%271103065%27%2C%271202004%27%2C%271204010%27%2C%271206001%27%2C%271206009%27%2C%271208003%27%2C%271208008%27%2C%271209034%27%2C%271210006%27%2C%271212014%27%2C%271217030%27%2C%271301006%27%2C%271305057%27%2C%271306020%27%2C%271307022%27%2C%271307045%27%2C%271309050%27%2C%271310032%27%2C%271313027%27%2C%271315002%27%2C%271315011%27%2C%272423027%27%2C%272425213%27%2C%272437067%27%2C%272443027%27%2C%272447017%27%2C%272449058%27%2C%272454048%27%2C%272456083%27%2C%272458007%27%2C%272458227%27%2C%272460013%27%2C%272464008%27%2C%272464015%27%2C%272465005%27%2C%272466023%27%2C%272467050%27%2C%272473015%27%2C%272474005%27%2C%272475017%27%2C%272481017%27%2C%272494068%27%2C%273506008%27%2C%273510010%27%2C%273512005%27%2C%273515014%27%2C%273516010%27%2C%273518001%27%2C%273518005%27%2C%273518009%27%2C%273518013%27%2C%273518017%27%2C%273519028%27%2C%273519036%27%2C%273519038%27%2C%273519046%27%2C%273519048%27%2C%273520005%27%2C%273521005%27%2C%273521010%27%2C%273521024%27%2C%273523008%27%2C%273524001%27%2C%273524002%27%2C%273524009%27%2C%273524015%27%2C%273525005%27%2C%273526032%27%2C%273526043%27%2C%273526053%27%2C%273528052%27%2C%273529006%27%2C%273530010%27%2C%273530013%27%2C%273530016%27%2C%273536020%27%2C%273537039%27%2C%273538030%27%2C%273539036%27%2C%273543042%27%2C%273548044%27%2C%273553005%27%2C%273557061%27%2C%273558004%27%2C%274602041%27%2C%274602044%27%2C%274602069%27%2C%274603050%27%2C%274607062%27%2C%274609029%27%2C%274611040%27%2C%274612047%27%2C%274613043%27%2C%274622026%27%2C%274701024%27%2C%274702047%27%2C%274706027%27%2C%274707039%27%2C%274708004%27%2C%274709012%27%2C%274711066%27%2C%274711068%27%2C%274715066%27%2C%274716029%27%2C%274801006%27%2C%274802012%27%2C%274806016%27%2C%274806021%27%2C%274808011%27%2C%274811052%27%2C%274811061%27%2C%274811062%27%2C%274816037%27%2C%274819012%27%2C%275909020%27%2C%275909052%27%2C%275915001%27%2C%275915004%27%2C%275915011%27%2C%275915015%27%2C%275915022%27%2C%275915025%27%2C%275915029%27%2C%275915034%27%2C%275915039%27%2C%275915046%27%2C%275915051%27%2C%275915075%27%2C%275917021%27%2C%275917034%27%2C%275921007%27%2C%275933042%27%2C%275935010%27%2C%275953023%27%2C%276001003%27%2C%276001004%27%2C%276001009%27%2C%276001012%27%2C%276001018%27%2C%276001029%27%2C%276001044%27%2C%276001055%27%2C%276001058%27%2C%276001059%27%2C%276101015%27%2C%276101017%27%2C%276101036%27%2C%276102007%27%2C%276103031%27%2C%276104014%27%2C%276104038%27%2C%276105001%27%2C%276105016%27%2C%276106023%27%2C%276204003%27%2C%276204007%27%2C%276204009%27%2C%276204012%27%2C%276204020%27%2C%276205015%27%2C%276205017%27%2C%276205023%27%2C%276208059%27%2C%276208073%27%29&outFields=CSDUID,CSDNAME,CSDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=CSDUID&resultOffset=50&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T11:53:02+00:00",
+    "sha256": "76009a52e1446a13f1c20cd1d219a30fc08a2f759bc2bde82282e6265de6b96b",
+    "bytes": 29622
+   },
+   {
+    "file": "csd_tier_0075.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/9/query?where=CSDUID%20IN%20%28%271001485%27%2C%271001504%27%2C%271001509%27%2C%271001517%27%2C%271001519%27%2C%271001542%27%2C%271005018%27%2C%271006009%27%2C%271006017%27%2C%271010025%27%2C%271101045%27%2C%271102016%27%2C%271102017%27%2C%271102067%27%2C%271102068%27%2C%271102075%27%2C%271102080%27%2C%271102085%27%2C%271103025%27%2C%271103065%27%2C%271202004%27%2C%271204010%27%2C%271206001%27%2C%271206009%27%2C%271208003%27%2C%271208008%27%2C%271209034%27%2C%271210006%27%2C%271212014%27%2C%271217030%27%2C%271301006%27%2C%271305057%27%2C%271306020%27%2C%271307022%27%2C%271307045%27%2C%271309050%27%2C%271310032%27%2C%271313027%27%2C%271315002%27%2C%271315011%27%2C%272423027%27%2C%272425213%27%2C%272437067%27%2C%272443027%27%2C%272447017%27%2C%272449058%27%2C%272454048%27%2C%272456083%27%2C%272458007%27%2C%272458227%27%2C%272460013%27%2C%272464008%27%2C%272464015%27%2C%272465005%27%2C%272466023%27%2C%272467050%27%2C%272473015%27%2C%272474005%27%2C%272475017%27%2C%272481017%27%2C%272494068%27%2C%273506008%27%2C%273510010%27%2C%273512005%27%2C%273515014%27%2C%273516010%27%2C%273518001%27%2C%273518005%27%2C%273518009%27%2C%273518013%27%2C%273518017%27%2C%273519028%27%2C%273519036%27%2C%273519038%27%2C%273519046%27%2C%273519048%27%2C%273520005%27%2C%273521005%27%2C%273521010%27%2C%273521024%27%2C%273523008%27%2C%273524001%27%2C%273524002%27%2C%273524009%27%2C%273524015%27%2C%273525005%27%2C%273526032%27%2C%273526043%27%2C%273526053%27%2C%273528052%27%2C%273529006%27%2C%273530010%27%2C%273530013%27%2C%273530016%27%2C%273536020%27%2C%273537039%27%2C%273538030%27%2C%273539036%27%2C%273543042%27%2C%273548044%27%2C%273553005%27%2C%273557061%27%2C%273558004%27%2C%274602041%27%2C%274602044%27%2C%274602069%27%2C%274603050%27%2C%274607062%27%2C%274609029%27%2C%274611040%27%2C%274612047%27%2C%274613043%27%2C%274622026%27%2C%274701024%27%2C%274702047%27%2C%274706027%27%2C%274707039%27%2C%274708004%27%2C%274709012%27%2C%274711066%27%2C%274711068%27%2C%274715066%27%2C%274716029%27%2C%274801006%27%2C%274802012%27%2C%274806016%27%2C%274806021%27%2C%274808011%27%2C%274811052%27%2C%274811061%27%2C%274811062%27%2C%274816037%27%2C%274819012%27%2C%275909020%27%2C%275909052%27%2C%275915001%27%2C%275915004%27%2C%275915011%27%2C%275915015%27%2C%275915022%27%2C%275915025%27%2C%275915029%27%2C%275915034%27%2C%275915039%27%2C%275915046%27%2C%275915051%27%2C%275915075%27%2C%275917021%27%2C%275917034%27%2C%275921007%27%2C%275933042%27%2C%275935010%27%2C%275953023%27%2C%276001003%27%2C%276001004%27%2C%276001009%27%2C%276001012%27%2C%276001018%27%2C%276001029%27%2C%276001044%27%2C%276001055%27%2C%276001058%27%2C%276001059%27%2C%276101015%27%2C%276101017%27%2C%276101036%27%2C%276102007%27%2C%276103031%27%2C%276104014%27%2C%276104038%27%2C%276105001%27%2C%276105016%27%2C%276106023%27%2C%276204003%27%2C%276204007%27%2C%276204009%27%2C%276204012%27%2C%276204020%27%2C%276205015%27%2C%276205017%27%2C%276205023%27%2C%276208059%27%2C%276208073%27%29&outFields=CSDUID,CSDNAME,CSDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=CSDUID&resultOffset=75&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T11:53:03+00:00",
+    "sha256": "e33c89607044345a8aa621d5142d7a4480bcbebd1eb37d8d45bd3acd547ce42b",
+    "bytes": 126212
+   },
+   {
+    "file": "csd_tier_0100.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/9/query?where=CSDUID%20IN%20%28%271001485%27%2C%271001504%27%2C%271001509%27%2C%271001517%27%2C%271001519%27%2C%271001542%27%2C%271005018%27%2C%271006009%27%2C%271006017%27%2C%271010025%27%2C%271101045%27%2C%271102016%27%2C%271102017%27%2C%271102067%27%2C%271102068%27%2C%271102075%27%2C%271102080%27%2C%271102085%27%2C%271103025%27%2C%271103065%27%2C%271202004%27%2C%271204010%27%2C%271206001%27%2C%271206009%27%2C%271208003%27%2C%271208008%27%2C%271209034%27%2C%271210006%27%2C%271212014%27%2C%271217030%27%2C%271301006%27%2C%271305057%27%2C%271306020%27%2C%271307022%27%2C%271307045%27%2C%271309050%27%2C%271310032%27%2C%271313027%27%2C%271315002%27%2C%271315011%27%2C%272423027%27%2C%272425213%27%2C%272437067%27%2C%272443027%27%2C%272447017%27%2C%272449058%27%2C%272454048%27%2C%272456083%27%2C%272458007%27%2C%272458227%27%2C%272460013%27%2C%272464008%27%2C%272464015%27%2C%272465005%27%2C%272466023%27%2C%272467050%27%2C%272473015%27%2C%272474005%27%2C%272475017%27%2C%272481017%27%2C%272494068%27%2C%273506008%27%2C%273510010%27%2C%273512005%27%2C%273515014%27%2C%273516010%27%2C%273518001%27%2C%273518005%27%2C%273518009%27%2C%273518013%27%2C%273518017%27%2C%273519028%27%2C%273519036%27%2C%273519038%27%2C%273519046%27%2C%273519048%27%2C%273520005%27%2C%273521005%27%2C%273521010%27%2C%273521024%27%2C%273523008%27%2C%273524001%27%2C%273524002%27%2C%273524009%27%2C%273524015%27%2C%273525005%27%2C%273526032%27%2C%273526043%27%2C%273526053%27%2C%273528052%27%2C%273529006%27%2C%273530010%27%2C%273530013%27%2C%273530016%27%2C%273536020%27%2C%273537039%27%2C%273538030%27%2C%273539036%27%2C%273543042%27%2C%273548044%27%2C%273553005%27%2C%273557061%27%2C%273558004%27%2C%274602041%27%2C%274602044%27%2C%274602069%27%2C%274603050%27%2C%274607062%27%2C%274609029%27%2C%274611040%27%2C%274612047%27%2C%274613043%27%2C%274622026%27%2C%274701024%27%2C%274702047%27%2C%274706027%27%2C%274707039%27%2C%274708004%27%2C%274709012%27%2C%274711066%27%2C%274711068%27%2C%274715066%27%2C%274716029%27%2C%274801006%27%2C%274802012%27%2C%274806016%27%2C%274806021%27%2C%274808011%27%2C%274811052%27%2C%274811061%27%2C%274811062%27%2C%274816037%27%2C%274819012%27%2C%275909020%27%2C%275909052%27%2C%275915001%27%2C%275915004%27%2C%275915011%27%2C%275915015%27%2C%275915022%27%2C%275915025%27%2C%275915029%27%2C%275915034%27%2C%275915039%27%2C%275915046%27%2C%275915051%27%2C%275915075%27%2C%275917021%27%2C%275917034%27%2C%275921007%27%2C%275933042%27%2C%275935010%27%2C%275953023%27%2C%276001003%27%2C%276001004%27%2C%276001009%27%2C%276001012%27%2C%276001018%27%2C%276001029%27%2C%276001044%27%2C%276001055%27%2C%276001058%27%2C%276001059%27%2C%276101015%27%2C%276101017%27%2C%276101036%27%2C%276102007%27%2C%276103031%27%2C%276104014%27%2C%276104038%27%2C%276105001%27%2C%276105016%27%2C%276106023%27%2C%276204003%27%2C%276204007%27%2C%276204009%27%2C%276204012%27%2C%276204020%27%2C%276205015%27%2C%276205017%27%2C%276205023%27%2C%276208059%27%2C%276208073%27%29&outFields=CSDUID,CSDNAME,CSDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=CSDUID&resultOffset=100&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T11:53:03+00:00",
+    "sha256": "340972086008d2ada9f473bcb62b2d9e8631333e8127971c497458fb9ce629e5",
+    "bytes": 12995
+   },
+   {
+    "file": "csd_tier_0125.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/9/query?where=CSDUID%20IN%20%28%271001485%27%2C%271001504%27%2C%271001509%27%2C%271001517%27%2C%271001519%27%2C%271001542%27%2C%271005018%27%2C%271006009%27%2C%271006017%27%2C%271010025%27%2C%271101045%27%2C%271102016%27%2C%271102017%27%2C%271102067%27%2C%271102068%27%2C%271102075%27%2C%271102080%27%2C%271102085%27%2C%271103025%27%2C%271103065%27%2C%271202004%27%2C%271204010%27%2C%271206001%27%2C%271206009%27%2C%271208003%27%2C%271208008%27%2C%271209034%27%2C%271210006%27%2C%271212014%27%2C%271217030%27%2C%271301006%27%2C%271305057%27%2C%271306020%27%2C%271307022%27%2C%271307045%27%2C%271309050%27%2C%271310032%27%2C%271313027%27%2C%271315002%27%2C%271315011%27%2C%272423027%27%2C%272425213%27%2C%272437067%27%2C%272443027%27%2C%272447017%27%2C%272449058%27%2C%272454048%27%2C%272456083%27%2C%272458007%27%2C%272458227%27%2C%272460013%27%2C%272464008%27%2C%272464015%27%2C%272465005%27%2C%272466023%27%2C%272467050%27%2C%272473015%27%2C%272474005%27%2C%272475017%27%2C%272481017%27%2C%272494068%27%2C%273506008%27%2C%273510010%27%2C%273512005%27%2C%273515014%27%2C%273516010%27%2C%273518001%27%2C%273518005%27%2C%273518009%27%2C%273518013%27%2C%273518017%27%2C%273519028%27%2C%273519036%27%2C%273519038%27%2C%273519046%27%2C%273519048%27%2C%273520005%27%2C%273521005%27%2C%273521010%27%2C%273521024%27%2C%273523008%27%2C%273524001%27%2C%273524002%27%2C%273524009%27%2C%273524015%27%2C%273525005%27%2C%273526032%27%2C%273526043%27%2C%273526053%27%2C%273528052%27%2C%273529006%27%2C%273530010%27%2C%273530013%27%2C%273530016%27%2C%273536020%27%2C%273537039%27%2C%273538030%27%2C%273539036%27%2C%273543042%27%2C%273548044%27%2C%273553005%27%2C%273557061%27%2C%273558004%27%2C%274602041%27%2C%274602044%27%2C%274602069%27%2C%274603050%27%2C%274607062%27%2C%274609029%27%2C%274611040%27%2C%274612047%27%2C%274613043%27%2C%274622026%27%2C%274701024%27%2C%274702047%27%2C%274706027%27%2C%274707039%27%2C%274708004%27%2C%274709012%27%2C%274711066%27%2C%274711068%27%2C%274715066%27%2C%274716029%27%2C%274801006%27%2C%274802012%27%2C%274806016%27%2C%274806021%27%2C%274808011%27%2C%274811052%27%2C%274811061%27%2C%274811062%27%2C%274816037%27%2C%274819012%27%2C%275909020%27%2C%275909052%27%2C%275915001%27%2C%275915004%27%2C%275915011%27%2C%275915015%27%2C%275915022%27%2C%275915025%27%2C%275915029%27%2C%275915034%27%2C%275915039%27%2C%275915046%27%2C%275915051%27%2C%275915075%27%2C%275917021%27%2C%275917034%27%2C%275921007%27%2C%275933042%27%2C%275935010%27%2C%275953023%27%2C%276001003%27%2C%276001004%27%2C%276001009%27%2C%276001012%27%2C%276001018%27%2C%276001029%27%2C%276001044%27%2C%276001055%27%2C%276001058%27%2C%276001059%27%2C%276101015%27%2C%276101017%27%2C%276101036%27%2C%276102007%27%2C%276103031%27%2C%276104014%27%2C%276104038%27%2C%276105001%27%2C%276105016%27%2C%276106023%27%2C%276204003%27%2C%276204007%27%2C%276204009%27%2C%276204012%27%2C%276204020%27%2C%276205015%27%2C%276205017%27%2C%276205023%27%2C%276208059%27%2C%276208073%27%29&outFields=CSDUID,CSDNAME,CSDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=CSDUID&resultOffset=125&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T11:53:04+00:00",
+    "sha256": "4b7b69600ebc845ca1a2bb5fce19759ad697944424a05fac02e478cd91506e18",
+    "bytes": 24436
+   },
+   {
+    "file": "csd_tier_0150.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/9/query?where=CSDUID%20IN%20%28%271001485%27%2C%271001504%27%2C%271001509%27%2C%271001517%27%2C%271001519%27%2C%271001542%27%2C%271005018%27%2C%271006009%27%2C%271006017%27%2C%271010025%27%2C%271101045%27%2C%271102016%27%2C%271102017%27%2C%271102067%27%2C%271102068%27%2C%271102075%27%2C%271102080%27%2C%271102085%27%2C%271103025%27%2C%271103065%27%2C%271202004%27%2C%271204010%27%2C%271206001%27%2C%271206009%27%2C%271208003%27%2C%271208008%27%2C%271209034%27%2C%271210006%27%2C%271212014%27%2C%271217030%27%2C%271301006%27%2C%271305057%27%2C%271306020%27%2C%271307022%27%2C%271307045%27%2C%271309050%27%2C%271310032%27%2C%271313027%27%2C%271315002%27%2C%271315011%27%2C%272423027%27%2C%272425213%27%2C%272437067%27%2C%272443027%27%2C%272447017%27%2C%272449058%27%2C%272454048%27%2C%272456083%27%2C%272458007%27%2C%272458227%27%2C%272460013%27%2C%272464008%27%2C%272464015%27%2C%272465005%27%2C%272466023%27%2C%272467050%27%2C%272473015%27%2C%272474005%27%2C%272475017%27%2C%272481017%27%2C%272494068%27%2C%273506008%27%2C%273510010%27%2C%273512005%27%2C%273515014%27%2C%273516010%27%2C%273518001%27%2C%273518005%27%2C%273518009%27%2C%273518013%27%2C%273518017%27%2C%273519028%27%2C%273519036%27%2C%273519038%27%2C%273519046%27%2C%273519048%27%2C%273520005%27%2C%273521005%27%2C%273521010%27%2C%273521024%27%2C%273523008%27%2C%273524001%27%2C%273524002%27%2C%273524009%27%2C%273524015%27%2C%273525005%27%2C%273526032%27%2C%273526043%27%2C%273526053%27%2C%273528052%27%2C%273529006%27%2C%273530010%27%2C%273530013%27%2C%273530016%27%2C%273536020%27%2C%273537039%27%2C%273538030%27%2C%273539036%27%2C%273543042%27%2C%273548044%27%2C%273553005%27%2C%273557061%27%2C%273558004%27%2C%274602041%27%2C%274602044%27%2C%274602069%27%2C%274603050%27%2C%274607062%27%2C%274609029%27%2C%274611040%27%2C%274612047%27%2C%274613043%27%2C%274622026%27%2C%274701024%27%2C%274702047%27%2C%274706027%27%2C%274707039%27%2C%274708004%27%2C%274709012%27%2C%274711066%27%2C%274711068%27%2C%274715066%27%2C%274716029%27%2C%274801006%27%2C%274802012%27%2C%274806016%27%2C%274806021%27%2C%274808011%27%2C%274811052%27%2C%274811061%27%2C%274811062%27%2C%274816037%27%2C%274819012%27%2C%275909020%27%2C%275909052%27%2C%275915001%27%2C%275915004%27%2C%275915011%27%2C%275915015%27%2C%275915022%27%2C%275915025%27%2C%275915029%27%2C%275915034%27%2C%275915039%27%2C%275915046%27%2C%275915051%27%2C%275915075%27%2C%275917021%27%2C%275917034%27%2C%275921007%27%2C%275933042%27%2C%275935010%27%2C%275953023%27%2C%276001003%27%2C%276001004%27%2C%276001009%27%2C%276001012%27%2C%276001018%27%2C%276001029%27%2C%276001044%27%2C%276001055%27%2C%276001058%27%2C%276001059%27%2C%276101015%27%2C%276101017%27%2C%276101036%27%2C%276102007%27%2C%276103031%27%2C%276104014%27%2C%276104038%27%2C%276105001%27%2C%276105016%27%2C%276106023%27%2C%276204003%27%2C%276204007%27%2C%276204009%27%2C%276204012%27%2C%276204020%27%2C%276205015%27%2C%276205017%27%2C%276205023%27%2C%276208059%27%2C%276208073%27%29&outFields=CSDUID,CSDNAME,CSDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=CSDUID&resultOffset=150&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T11:53:04+00:00",
+    "sha256": "0cfc7ec233e4d2522244002fbce34fc194259dc9437ca726d42629d24d3c7c14",
+    "bytes": 16277
+   },
+   {
+    "file": "csd_tier_0175.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/9/query?where=CSDUID%20IN%20%28%271001485%27%2C%271001504%27%2C%271001509%27%2C%271001517%27%2C%271001519%27%2C%271001542%27%2C%271005018%27%2C%271006009%27%2C%271006017%27%2C%271010025%27%2C%271101045%27%2C%271102016%27%2C%271102017%27%2C%271102067%27%2C%271102068%27%2C%271102075%27%2C%271102080%27%2C%271102085%27%2C%271103025%27%2C%271103065%27%2C%271202004%27%2C%271204010%27%2C%271206001%27%2C%271206009%27%2C%271208003%27%2C%271208008%27%2C%271209034%27%2C%271210006%27%2C%271212014%27%2C%271217030%27%2C%271301006%27%2C%271305057%27%2C%271306020%27%2C%271307022%27%2C%271307045%27%2C%271309050%27%2C%271310032%27%2C%271313027%27%2C%271315002%27%2C%271315011%27%2C%272423027%27%2C%272425213%27%2C%272437067%27%2C%272443027%27%2C%272447017%27%2C%272449058%27%2C%272454048%27%2C%272456083%27%2C%272458007%27%2C%272458227%27%2C%272460013%27%2C%272464008%27%2C%272464015%27%2C%272465005%27%2C%272466023%27%2C%272467050%27%2C%272473015%27%2C%272474005%27%2C%272475017%27%2C%272481017%27%2C%272494068%27%2C%273506008%27%2C%273510010%27%2C%273512005%27%2C%273515014%27%2C%273516010%27%2C%273518001%27%2C%273518005%27%2C%273518009%27%2C%273518013%27%2C%273518017%27%2C%273519028%27%2C%273519036%27%2C%273519038%27%2C%273519046%27%2C%273519048%27%2C%273520005%27%2C%273521005%27%2C%273521010%27%2C%273521024%27%2C%273523008%27%2C%273524001%27%2C%273524002%27%2C%273524009%27%2C%273524015%27%2C%273525005%27%2C%273526032%27%2C%273526043%27%2C%273526053%27%2C%273528052%27%2C%273529006%27%2C%273530010%27%2C%273530013%27%2C%273530016%27%2C%273536020%27%2C%273537039%27%2C%273538030%27%2C%273539036%27%2C%273543042%27%2C%273548044%27%2C%273553005%27%2C%273557061%27%2C%273558004%27%2C%274602041%27%2C%274602044%27%2C%274602069%27%2C%274603050%27%2C%274607062%27%2C%274609029%27%2C%274611040%27%2C%274612047%27%2C%274613043%27%2C%274622026%27%2C%274701024%27%2C%274702047%27%2C%274706027%27%2C%274707039%27%2C%274708004%27%2C%274709012%27%2C%274711066%27%2C%274711068%27%2C%274715066%27%2C%274716029%27%2C%274801006%27%2C%274802012%27%2C%274806016%27%2C%274806021%27%2C%274808011%27%2C%274811052%27%2C%274811061%27%2C%274811062%27%2C%274816037%27%2C%274819012%27%2C%275909020%27%2C%275909052%27%2C%275915001%27%2C%275915004%27%2C%275915011%27%2C%275915015%27%2C%275915022%27%2C%275915025%27%2C%275915029%27%2C%275915034%27%2C%275915039%27%2C%275915046%27%2C%275915051%27%2C%275915075%27%2C%275917021%27%2C%275917034%27%2C%275921007%27%2C%275933042%27%2C%275935010%27%2C%275953023%27%2C%276001003%27%2C%276001004%27%2C%276001009%27%2C%276001012%27%2C%276001018%27%2C%276001029%27%2C%276001044%27%2C%276001055%27%2C%276001058%27%2C%276001059%27%2C%276101015%27%2C%276101017%27%2C%276101036%27%2C%276102007%27%2C%276103031%27%2C%276104014%27%2C%276104038%27%2C%276105001%27%2C%276105016%27%2C%276106023%27%2C%276204003%27%2C%276204007%27%2C%276204009%27%2C%276204012%27%2C%276204020%27%2C%276205015%27%2C%276205017%27%2C%276205023%27%2C%276208059%27%2C%276208073%27%29&outFields=CSDUID,CSDNAME,CSDTYPE,PRUID&outSR=4326&maxAllowableOffset=0.01&geometryPrecision=4&orderByFields=CSDUID&resultOffset=175&resultRecordCount=25&f=geojson",
+    "retrieved": "2026-11-26T11:53:05+00:00",
+    "sha256": "90200e631a90acf674ac85c36d21fe784f00395cc06d4e72b9670cdb774e5b04",
+    "bytes": 13449
+   }
+  ]
+ },
+ {
+  "id": "ca_disasters",
+  "title": "Canadian Disaster Database events and National Fire Database wildfire summaries",
+  "publisher": "Public Safety Canada (CDD); Natural Resources Canada, Canadian Forest Service (NFDB)",
+  "homepage": "https://open.canada.ca/data/en/dataset/1c3d15f9-9cfa-4010-8462-0d67e493d9b9",
+  "license": "Open Government Licence – Canada",
+  "description": "CDD: significant natural, technological and conflict events since 1900 that meet Public Safety Canada's criteria (≥10 deaths, ≥100 affected, an appeal for help, or federal/provincial assistance), each with one representative point, deaths, injuries, evacuees and costs. Costs are nominal dollars and mostly government (DFAA) payouts plus insured losses: they are known for only ~40% of events and understate total damage. Events with TOTAL_COST ≥ $1 B nominal are flagged as billion-dollar disasters (Canada has no open CPI-adjusted list; IBC/CatIQ data is proprietary). NFDB: wildfires reported by provincial, territorial and Parks Canada fire agencies since 1946, summarised as fire counts and area burned (ha) by year × agency and on a 0.5° grid since 1990. Reporting thresholds and completeness differ by agency and decade, so early years are under-counted.",
+  "used_for": [
+   "Disaster markers (≥ $1 B CDD events)",
+   "Hazard lens: disaster counts and wildfire area burned"
+  ],
+  "vintage": "Canadian Disaster Database extract; NFDB points (NFDB_point_20260811.txt)",
+  "files": [
+   {
+    "file": "NFDB_point_txt.zip",
+    "url": "https://cwfis.cfs.nrcan.gc.ca/downloads/nfdb/fire_pnt/current_version/NFDB_point_txt.zip",
+    "retrieved": "2026-11-26T03:47:05+00:00",
+    "sha256": "9eb4773dfc60cfcfe7d76efa0f2470cdd341f4967fbec8084041f3fab87f8be3",
+    "bytes": 25043218
+   },
+   {
+    "file": "cdd-extract.xlsx",
+    "url": "https://open.canada.ca/data/dataset/1c3d15f9-9cfa-4010-8462-0d67e493d9b9/resource/c701e05e-4554-4c96-b7c9-0ec4a845fe91/download/cdd-extract-1.xlsx",
+    "retrieved": "2026-11-26T03:47:04+00:00",
+    "sha256": "1321a40003599b690e8970d422177582c67db1323dbf4cc6d5e02cbcc0eb0f2a",
+    "bytes": 551792
+   }
+  ]
+ },
+ {
+  "id": "ca_fed_fiscal",
+  "title": "Federal Public Accounts history, one-off register and forecast benchmarks; hours worked (36-10-0480); Bank of Canada commodity price index",
+  "publisher": "Department of Finance Canada; Statistics Canada; Bank of Canada",
+  "homepage": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+  "license": "Open Government Licence – Canada; Statistics Canada Open Licence; Bank of Canada terms of use",
+  "description": "Federal revenues, program spending, public debt charges, net actuarial losses and budgetary balance by fiscal year (Public Accounts basis, Fiscal Reference Tables 2025 and Annual Financial Report 2025-26); a closed list of one-time items Finance itself names (COVID-19 programs, Indigenous contingent liabilities, net actuarial losses); Finance's own budget-balance forecasts and the private-sector GDP survey used in each Budget; hours worked by province; the Bank of Canada commodity price index. Used only to test the Play-mode simulator against history and against official forecasters.",
+  "used_for": [
+   "Play mode backtest (fiscal, GDP benchmarks)"
+  ],
+  "vintage": "FRT 2025 + AFR 2025-26; StatCan 36-10-0480; BoC BCPI annual",
+  "files": [
+   {
+    "file": "36100480-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/36100480-eng.zip",
+    "retrieved": "2026-11-26T16:34:59+00:00",
+    "sha256": "4434de00682c046c176ade21343d8a0566a8986460737563f5e49549eba2754e",
+    "bytes": 34944376
+   },
+   {
+    "file": "bcpi_annual.json",
+    "url": "https://www.bankofcanada.ca/valet/observations/A.BCPI,A.ENER/json?start_date=2000-01-01",
+    "retrieved": "2026-11-26T16:35:03+00:00",
+    "sha256": "36745e2ee8839e9b1a41825fa8487266551d7f7cf5e51efe2c9ed486ea5f761b",
+    "bytes": 5703
+   },
+   {
+    "file": "repo:pipeline/sources/data/ca_fed_fiscal.json",
+    "url": "https://www.canada.ca/en/department-finance/services/publications/fiscal-reference-tables/2025/part-1.html",
+    "retrieved": "2026-11-26",
+    "sha256": "daa7578e663a0ede92551f60cabeb39009106bdbb91d92691d802228790a7c65",
+    "bytes": 20152
+   }
+  ]
+ },
+ {
+  "id": "ca_freight",
+  "title": "Canadian Freight Analysis Framework (StatCan 23-10-0142), 2017",
+  "publisher": "Statistics Canada",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=2310014201",
+  "license": "Statistics Canada Open Licence",
+  "description": "Estimated freight shipments between 25 Canadian zones (12 big metro areas, the rest of each province, and smaller provinces and territories whole) plus the US/Mexico and overseas, by air, rail and for-hire truck, in tonnes and dollars. These are model estimates for 2017, the last year StatCan produced. Marine, pipeline and private (own-account) trucking are not included, and suppressed cells are left out, so totals understate real freight.",
+  "used_for": [
+   "Trade routes (largest freight flows between zones)",
+   "Trade partners of a city's zone"
+  ],
+  "vintage": "StatCan CFAF 23-10-0142, 2017",
+  "files": [
+   {
+    "file": "23100142-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/23100142-eng.zip",
+    "retrieved": "2026-11-26T03:35:00+00:00",
+    "sha256": "c1413dd589a839932237f20e405184bccc1f398f73ad7aba46c1247b5015342d",
+    "bytes": 5295515
+   },
+   {
+    "file": "cma_2021.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/6/query?outFields=CMAUID%2CCMANAME%2CPRUID&outSR=4326&maxAllowableOffset=0.01&f=geojson&where=CMAUID+IN+%28%27205%27%2C%27421%27%2C%27462%27%2C%27532%27%2C%27535%27%2C%27537%27%2C%27559%27%2C%27602%27%2C%27725%27%2C%27825%27%2C%27835%27%2C%27933%27%29",
+    "retrieved": "2026-11-26T03:35:23+00:00",
+    "sha256": "05b43a4269b787aab8dfb4a74551e1e16b19aa38ff1f0a8c218c8b79458eb5cb",
+    "bytes": 149922
+   },
+   {
+    "file": "pr_2021.geojson",
+    "url": "https://geo.statcan.gc.ca/geo_wa/rest/services/2021/Cartographic_boundary_files/MapServer/0/query?outFields=PRUID%2CPRENAME&outSR=4326&maxAllowableOffset=0.1&f=geojson&where=1%3D1",
+    "retrieved": "2026-11-26T03:36:00+00:00",
+    "sha256": "aba71003a20c0b3a5d8a880adc9198d53bbc52c66958edf9ab52f9db57fd0241",
+    "bytes": 11342549
+   }
+  ]
+ },
+ {
+  "id": "ca_gazetteer",
+  "title": "Canadian Geographical Names (populated places) and census subdivision populations 2021",
+  "publisher": "Natural Resources Canada (CGNDB); Statistics Canada (table 98-10-0002)",
+  "homepage": "https://natural-resources.canada.ca/earth-sciences/geography/geographical-names-board-canada",
+  "license": "Open Government Licence – Canada (CGNDB); Statistics Canada Open Licence (98-10-0002)",
+  "description": "Official names and coordinates of Canada's cities, towns, villages and other populated places, with the Census 2021 population, 2016 population and land area of every municipality (census subdivision). Census counts are enumerated, not estimates; the name-based link between a gazetteer point and a municipality is approximate.",
+  "used_for": [
+   "City locations",
+   "Municipal population (2021 Census)"
+  ],
+  "vintage": "CGNDB (current) + Census 2021 (98-10-0002)",
+  "files": [
+   {
+    "file": "98100002-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100002-eng.zip",
+    "retrieved": "2026-11-26T03:31:35+00:00",
+    "sha256": "36ab6c8f3f6b82d70d9dea927cb5cf04f6fbf9b543a7ad543695e6ea70d22876",
+    "bytes": 551875
+   },
+   {
+    "file": "cgn_canada_csv_eng.zip",
+    "url": "https://ftp.cartes.canada.ca/pub/nrcan_rncan/vector/geobase_cgn_toponyme/prov_csv_eng/cgn_canada_csv_eng.zip",
+    "retrieved": "2026-11-26T03:31:35+00:00",
+    "sha256": "d2839b3a6ab6ef47ccdbbb5302344c4298331aa8e6817e6d0eab22bb42806285",
+    "bytes": 16268593
+   }
+  ]
+ },
+ {
+  "id": "ca_gdp_cma",
+  "title": "GDP at basic prices by census metropolitan area (36-10-0468)",
+  "publisher": "Statistics Canada",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610046801",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Total gross domestic product at basic prices, in current dollars, for the larger census metropolitan areas, the provinces and the non-metropolitan remainder of each province. Statistics Canada publishes no industry breakdown for metros and the series ends a few years before the latest provincial figures.",
+  "used_for": [
+   "Calibration of estimated metro GDP (Gold)"
+  ],
+  "vintage": "StatCan 36-10-0468, 2022",
+  "files": [
+   {
+    "file": "36100468-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/36100468-eng.zip",
+    "retrieved": "2026-11-26T03:28:46+00:00",
+    "sha256": "5622eafea4c50aa515fc778b20a5d1f29ace7bdb5589c71d5e1ca9fcc8e9c7c0",
+    "bytes": 10612
+   }
+  ]
+ },
+ {
+  "id": "ca_gdp_prov",
+  "title": "GDP at basic prices by industry, provinces and territories (36-10-0402)",
+  "publisher": "Statistics Canada",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3610040201",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Gross domestic product at basic prices for each province and territory, by industry (NAICS). Statistics Canada publishes current-dollar values with a longer lag than inflation-adjusted (chained 2017) values, so the latest-year current-dollar figures here are an ESTIMATE: the last published current-dollar year, grown by each industry's real growth and the province's overall price growth (from table 36-10-0222). Published years are kept alongside.",
+  "used_for": [
+   "Gold yield (GDP) control totals",
+   "GDP by industry in province panels"
+  ],
+  "vintage": "StatCan 36-10-0402 (current $ 2021, chained 2017 $ 2024); 36-10-0222",
+  "files": [
+   {
+    "file": "36100222-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/36100222-eng.zip",
+    "retrieved": "2026-11-26T04:17:43+00:00",
+    "sha256": "fc1af9b0de0ba21ba5de85beaba358f3ffad710a3361188887ec7497da66edf8",
+    "bytes": 2397522
+   },
+   {
+    "file": "36100402-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/36100402-eng.zip",
+    "retrieved": "2026-11-26T04:17:43+00:00",
+    "sha256": "33c33d696e198bdf9a166a3c02317a7f181cb7d72c9669a410c29c1f214b15e2",
+    "bytes": 8715413
+   }
+  ]
+ },
+ {
+  "id": "ca_gov_finance",
+  "title": "Government finance statistics: provinces/territories and federal government (StatCan 10-10-0017, 10-10-0016)",
+  "publisher": "Statistics Canada (Canadian Government Finance Statistics)",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1010001701",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Revenue (by tax and other source), expense (by economic type: wages, interest, transfers…), operating balance, and balance-sheet assets and liabilities of each provincial and territorial government and of the federal government, by fiscal year, on the international Government Finance Statistics basis. These are not the governments' own budget figures; recent years are preliminary. Net debt here is liabilities minus financial assets.",
+  "used_for": [
+   "Province treasury: revenue, spending, debt per capita",
+   "Federal finances advisor chart"
+  ],
+  "vintage": "CGFS fiscal years 2007–2025 (10-10-0017, 10-10-0016)",
+  "files": [
+   {
+    "file": "10100016-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/10100016-eng.zip",
+    "retrieved": "2026-11-26T11:56:22+00:00",
+    "sha256": "b9b1d8432d83c27cc496fdd961dae22259cb31172f90e0d000bfe8bf6b4cb9f1",
+    "bytes": 70536
+   },
+   {
+    "file": "10100017-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/10100017-eng.zip",
+    "retrieved": "2026-11-26T11:56:22+00:00",
+    "sha256": "d212cf8d261e346437bcd8c1ee33a5e747d0e5e8bda9a52c3a54b5c8a8fc349d",
+    "bytes": 828946
+   }
+  ]
+ },
+ {
+  "id": "ca_health",
+  "title": "Health characteristics by health region, CCHS two-year estimates (StatCan 13-10-0972)",
+  "publisher": "Statistics Canada (Canadian Community Health Survey)",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310097201",
+  "license": "Statistics Canada Open Licence",
+  "description": "Percent of adults (18+, both sexes) reporting each of ~27 health indicators (perceived health, obesity, diabetes, high blood pressure, daily smoking, heavy drinking, mood/anxiety disorder, life satisfaction, sense of community belonging, …) for each health region, province and Canada, latest two-year CCHS period. Survey estimates with 95% confidence intervals; StatCan suppresses unreliable cells (left null). Crude percents, not age-standardised. Health regions are provincial administrative areas that do not nest in census divisions; StatCan's health-region boundary files sit on a site that blocks scripted downloads, so the map join from health region to census division is approximate (by name and province) and is an estimate.",
+  "used_for": [
+   "Health lens: adult health indicators by health region (approximated to census divisions)"
+  ],
+  "vintage": "CCHS 2023/2024 (13-10-0972, 2023 health-region boundaries)",
+  "files": [
+   {
+    "file": "13100972-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/13100972-eng.zip",
+    "retrieved": "2026-11-26T03:46:10+00:00",
+    "sha256": "8c95f788fc498baef19beda343fc545ded18c264487ffd17056820a7cde595a7",
+    "bytes": 28345293
+   }
+  ]
+ },
+ {
+  "id": "ca_historic_sites",
+  "title": "National Historic Sites of Canada (Wikidata items with coordinates)",
+  "publisher": "Wikidata contributors (designations by the Historic Sites and Monuments Board of Canada / Parks Canada)",
+  "homepage": "https://www.wikidata.org/wiki/Q1568567",
+  "license": "CC0 1.0 (Wikidata)",
+  "description": "Every Wikidata item designated a National Historic Site of Canada that has a coordinate, with its designation date and whether it is also a UNESCO World Heritage Site. Wikidata is community-edited: coverage of the ~1,000 designated places and coordinates are not authoritative, and a site with several coordinates is placed at the first. There is no popularity measure here (Wikidata's operator property is too sparse to flag Parks Canada-run sites); Parks Canada attendance exists only for the ~80 sites it operates and is joined to them by name (see Parks Canada).",
+  "used_for": [
+   "Wonders: historic sites (positions; attendance from ca_parks)"
+  ],
+  "vintage": "Wikidata query (cached 2026-11-26)",
+  "files": [
+   {
+    "file": "nhs_wikidata.json",
+    "url": "https://query.wikidata.org/sparql?query=%0ASELECT+%3Fs+%3FsLabel+%3FfrLabel+%3Fcoord+%3Fstart+%3Fwhs+WHERE+%7B%0A++%3Fs+p%3AP1435+%3Fst+.+%3Fst+ps%3AP1435+wd%3AQ1568567+.%0A++OPTIONAL+%7B+%3Fst+pq%3AP580+%3Fstart+%7D%0A++%3Fs+wdt%3AP625+%3Fcoord+.%0A++OPTIONAL+%7B+%3Fs+wdt%3AP1435+%3Fwhs+.+FILTER%28%3Fwhs+%3D+wd%3AQ9259%29+%7D%0A++OPTIONAL+%7B+%3Fs+rdfs%3Alabel+%3FfrLabel+.+FILTER%28LANG%28%3FfrLabel%29+%3D+%22fr%22%29+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%2Cfr%22.+%7D%0A%7D&format=json",
+    "retrieved": "2026-11-26T03:43:17+00:00",
+    "sha256": "94c4e685baeb2164c68b5e393aed479834c1afe7237048b77cabb3fd0ec5ecd2",
+    "bytes": 733518
+   }
+  ]
+ },
+ {
+  "id": "ca_housing_market",
+  "title": "Rents, vacancy rates and housing starts by metropolitan area (CMHC data via StatCan 34-10-0133, 34-10-0127, 34-10-0154)",
+  "publisher": "Canada Mortgage and Housing Corporation, republished by Statistics Canada",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3410013301",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Average monthly rent of purpose-built rental units by bedroom count (CMHC Rental Market Survey, each October) for census metropolitan areas, census agglomerations and some municipalities; rental vacancy rates for the larger metropolitan areas; and monthly housing starts, units under construction and completions for the larger metropolitan areas, 2015 to the latest month. Rents are survey estimates for existing purpose-built rentals (not asking rents for vacant units, and not condos rented by owners). Areas use 2011 census codes.",
+  "used_for": [
+   "Rent city stat (CMA/CA + some CSDs)",
+   "Housing-pressure mechanic (vacancy, starts)"
+  ],
+  "vintage": "CMHC Rental Market Survey Oct 2025; Starts and Completions Survey to 2026-10",
+  "files": [
+   {
+    "file": "34100127-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/34100127-eng.zip",
+    "retrieved": "2026-11-26T11:58:14+00:00",
+    "sha256": "a2fb176b5e40b44dc23317eb2d0cb9ba013ad8b499e041a788ce7708be5b93ee",
+    "bytes": 12649
+   },
+   {
+    "file": "34100133-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/34100133-eng.zip",
+    "retrieved": "2026-11-26T11:58:14+00:00",
+    "sha256": "9085a5bdbcdd2f29a4235175a65d940d7b84346a09548a974ffff26fbf0523b2",
+    "bytes": 1545574
+   },
+   {
+    "file": "34100154-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/34100154-eng.zip",
+    "retrieved": "2026-11-26T11:58:14+00:00",
+    "sha256": "7fbf6a3a9e300491ddc0c769c0bf85b2489520b84a50438a9441ac14ae2b5554",
+    "bytes": 4282808
+   }
+  ]
+ },
+ {
+  "id": "ca_immigration",
+  "title": "Immigration: permanent residents, temporary residents and asylum claimants (StatCan + IRCC)",
+  "publisher": "Statistics Canada (17-10-0121, 17-10-0040, 17-10-0149); Immigration, Refugees and Citizenship Canada (open data)",
+  "homepage": "https://open.canada.ca/data/en/dataset/f7e5498e-0ad8-4417-85c9-9b8aff9b9eda",
+  "license": "Statistics Canada Open Licence; Open Government Licence – Canada (IRCC)",
+  "description": "How many people arrive and settle: new permanent residents each month by metro area and by country of citizenship, new study and work permit holders by province and by country, asylum claimants by province, and Statistics Canada's quarterly estimates of the non-permanent resident population (by type) and of international migration, plus yearly migration components by metro area. StatCan figures are estimates; IRCC counts are preliminary administrative counts rounded to 5 (values 0-5 suppressed).",
+  "used_for": [
+   "Immigration (arrivals, temporary residents)",
+   "Population growth drivers"
+  ],
+  "vintage": "IRCC monthly open data to 2026-09; StatCan NPR to 2026-07-01",
+  "files": [
+   {
+    "file": "17100040-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100040-eng.zip",
+    "retrieved": "2026-11-26T03:35:44+00:00",
+    "sha256": "93393fbed83d3b89851e2c67057937c7bf524c5ba0575f649cb21cc140be76b3",
+    "bytes": 146122
+   },
+   {
+    "file": "17100121-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100121-eng.zip",
+    "retrieved": "2026-11-26T03:35:43+00:00",
+    "sha256": "bcea73c950611f9160a625258e46f4e73de5a1504d6b0db79e2a5468332aa9fc",
+    "bytes": 28559
+   },
+   {
+    "file": "17100149-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100149-eng.zip",
+    "retrieved": "2026-11-26T03:35:53+00:00",
+    "sha256": "308b13be82b00444edb7e07643b86b46dea3ac2ce788186efbab2369449b510c",
+    "bytes": 175578243
+   },
+   {
+    "file": "98100002-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100002-eng.zip",
+    "retrieved": "2026-11-26T11:37:40+00:00",
+    "sha256": "36ab6c8f3f6b82d70d9dea927cb5cf04f6fbf9b543a7ad543695e6ea70d22876",
+    "bytes": 551875
+   },
+   {
+    "file": "98100003-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100003-eng.zip",
+    "retrieved": "2026-11-26T03:35:44+00:00",
+    "sha256": "01cf1003b34146c7babb2250342813e0d76e21e3dcbe9a42013119e5b8b966e9",
+    "bytes": 128709
+   },
+   {
+    "file": "EN_ODP-TR-Work-TFWP_PT_program_sign.xlsx",
+    "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/EN_ODP-TR-Work-TFWP_PT_program_sign.xlsx",
+    "retrieved": "2026-11-26T03:35:43+00:00",
+    "sha256": "ea5b2ad10f5a310ef0f76b051941d45976873b09510c32f822b07b6cc55ac20e",
+    "bytes": 79164
+   },
+   {
+    "file": "ODP-Asylum-PT_OfficeType.csv",
+    "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-Asylum-PT_OfficeType.csv",
+    "retrieved": "2026-11-26T03:35:43+00:00",
+    "sha256": "95670fbc4e6e4c1f1cafa6b3a3d099669add2eb162b4d0ed89476bbb907a3128",
+    "bytes": 203862
+   },
+   {
+    "file": "ODP-PR-CSD.csv",
+    "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-PR-CSD.csv",
+    "retrieved": "2026-11-26T11:37:39+00:00",
+    "sha256": "34179efd0dac74e054b3217391d1fe12b586f558bff5c7b4b38f222f562eae26",
+    "bytes": 9856793
+   },
+   {
+    "file": "ODP-PR-Citz.csv",
+    "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-PR-Citz.csv",
+    "retrieved": "2026-11-26T03:35:41+00:00",
+    "sha256": "f4e685a7c8b0cb753651ec9a5dd33013e7438b935387d0f5f6052e796c50d37e",
+    "bytes": 1305746
+   },
+   {
+    "file": "ODP-PR-PT_CMA.csv",
+    "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-PR-PT_CMA.csv",
+    "retrieved": "2026-11-26T03:35:41+00:00",
+    "sha256": "1444890b4c67ea9e0eb76d6188b20621b1b2e265376465367ac8969804d7f0c9",
+    "bytes": 1768840
+   },
+   {
+    "file": "ODP-TR-Study-IS_CITZ.csv",
+    "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-TR-Study-IS_CITZ.csv",
+    "retrieved": "2026-11-26T03:35:42+00:00",
+    "sha256": "a6c7e17485d088a4a95cdd62449822b2f5f516fb6f90b621aa9209414efa1d69",
+    "bytes": 1313116
+   },
+   {
+    "file": "ODP-TR-Study-IS_PT_study.csv",
+    "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-TR-Study-IS_PT_study.csv",
+    "retrieved": "2026-11-26T03:35:42+00:00",
+    "sha256": "7f2bbae4dafca4c82a0d48561fb56f925a7f9c3a5574622fd51c9533b6d3fd47",
+    "bytes": 535228
+   },
+   {
+    "file": "ODP-TR-Work-IMP-CITZ.csv",
+    "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-TR-Work-IMP-CITZ.csv",
+    "retrieved": "2026-11-26T03:35:43+00:00",
+    "sha256": "0cfe0c6e94b8ba810c7e51cc8d72359860445dab8558967f65fded7308a3b945",
+    "bytes": 1266873
+   },
+   {
+    "file": "ODP-TR-Work-IMP-PT_program.csv",
+    "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-TR-Work-IMP-PT_program.csv",
+    "retrieved": "2026-11-26T03:35:43+00:00",
+    "sha256": "52a5a3c2250e01cc0ccf1b90633b31ba69ed270767d300c705ce5e3c31b942b9",
+    "bytes": 15200372
+   },
+   {
+    "file": "ODP-TR-Work-PGWP-PT_CSD.csv",
+    "url": "https://www.ircc.canada.ca/opendata-donneesouvertes/data/ODP-TR-Work-PGWP-PT_CSD.csv",
+    "retrieved": "2026-11-26T11:37:40+00:00",
+    "sha256": "6de3bf0eb96c1cc02c512582f93bed309c7d8e512355744d94d57b2d20c4fc3c",
+    "bytes": 4411047
+   }
+  ]
+ },
+ {
+  "id": "ca_indigenous_lands",
+  "title": "Aboriginal Lands of Canada (reserves, settlement lands) and First Nation locations",
+  "publisher": "Natural Resources Canada (Canada Lands Survey System); Indigenous Services Canada",
+  "homepage": "https://open.canada.ca/data/en/dataset/522b07b9-78e2-4819-b736-ad9208eb1067",
+  "license": "Open Government Licence – Canada",
+  "description": "Legislative boundaries of Indian reserves and lands set aside under modern land-claim and self-government agreements (Inuit Owned Lands, Cree-Naskapi Category 1A, Yukon First Nation settlement lands, Tlicho, Sahtu, Gwich'in, Inuvialuit, Sechelt…) — generalised to a label point and area per parcel (outlines kept, simplified to ~1 km, only for parcels ≥500 km²). These are lands under federal survey; they do not show traditional territories or historic-treaty areas. Plus Indigenous Services Canada's point location for each of ~640 First Nations (bands); a band's point is its main community, not its lands. Some band names lose special characters (e.g. ʔ) in the source file.",
+  "used_for": [
+   "Indigenous lands lens: reserve/settlement-land area and First Nation communities"
+  ],
+  "vintage": "CLSS Aboriginal Lands (AL_TA_CA_2_190_eng.shp); ISC First Nation locations",
+  "files": [
+   {
+    "file": "AL_TA_CA_SHP_eng.zip",
+    "url": "https://ftp.maps.canada.ca/pub/nrcan_rncan/vector/geobase_al_ta/shp_eng/AL_TA_CA_SHP_eng.zip",
+    "retrieved": "2026-11-26T03:47:55+00:00",
+    "sha256": "96fe24edd4d3283d45d479e20f6bf2fc68119ba62d537bc6ac751bb0ef51ffe8",
+    "bytes": 57310835
+   },
+   {
+    "file": "Premiere_Nation_First_Nation_SHP.zip",
+    "url": "https://data.sac-isc.gc.ca/geomatics/rest/directories/arcgisoutput/DonneesOuvertes_OpenData/Premiere_Nation_First_Nation/Premiere_Nation_First_Nation_SHP.zip",
+    "retrieved": "2026-11-26T03:47:56+00:00",
+    "sha256": "60fc8f7e13c5ab957356a404b52ae0c83577d763a2cca94ecf58e019efea5478",
+    "bytes": 21928
+   }
+  ]
+ },
+ {
+  "id": "ca_landcover",
+  "title": "2020 Land Cover of Canada (NALCMS legend)",
+  "publisher": "Natural Resources Canada / Canada Centre for Remote Sensing (NALCMS)",
+  "homepage": "https://open.canada.ca/data/en/dataset/ee1580ab-a23d-4f86-a09b-79763677eb47",
+  "license": "Open Government Licence – Canada",
+  "description": "30 m land cover of Canada (2020), resampled by the NRCan datacube web coverage service (nearest neighbour) to a 2 km grid in Canada Atlas Lambert (EPSG:3979). NALCMS classes are mapped to the map's land-cover groups (needleleaf/taiga → conifer, polar shrub tundra → scrub, polar grass tundra → grassland, lichen barrens → barren); this mapping is an approximation. Each hex's biome and land-cover shares come from about 500 pixels sampled inside it. NALCMS has no separate pasture class.",
+  "used_for": [
+   "Hex land cover (biomes)",
+   "Forest / cropland / developed shares"
+  ],
+  "vintage": "Land Cover of Canada 2020, resampled to 2 km",
+  "files": [
+   {
+    "file": "landcover_2020_3979_2km.png",
+    "url": "https://datacube.services.geo.ca/ows/landcover?service=WCS&version=1.1.1&request=GetCoverage&identifier=landcover-2020&BoundingBox=-2600000,-900000,3100000,4600000,urn:ogc:def:crs:EPSG::3979&GridBaseCRS=urn:ogc:def:crs:EPSG::3979&GridOffsets=2000,-2000&format=image/png",
+    "retrieved": "2026-11-26T03:34:44+00:00",
+    "sha256": "2fd796edab29f7c25a02c91b7f705205e8eacd373bd9f48639f27757c751d8a4",
+    "bytes": 929617
+   }
+  ]
+ },
+ {
+  "id": "ca_lfs_cma",
+  "title": "Labour Force Survey: employment by industry and unemployment rate by CMA (14-10-0468, 14-10-0459)",
+  "publisher": "Statistics Canada",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410046801",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Annual average employment by broad industry for the census metropolitan areas covered by the Labour Force Survey (by place of residence), and the latest monthly unemployment rate (three-month moving average, seasonally adjusted). Survey estimates with sampling error; small industries in small metros may be suppressed.",
+  "used_for": [
+   "Metro employment by industry",
+   "Unemployment rate in city panels"
+  ],
+  "vintage": "StatCan LFS 14-10-0468 (2025 annual), 14-10-0459 (2026-10)",
+  "files": [
+   {
+    "file": "14100459-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100459-eng.zip",
+    "retrieved": "2026-11-26T03:28:48+00:00",
+    "sha256": "b506e2298c5bf774de7fde1b06790820f82bae92b397e2cc1c4f8da61e04d69e",
+    "bytes": 3932996
+   },
+   {
+    "file": "14100468-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/14100468-eng.zip",
+    "retrieved": "2026-11-26T03:28:48+00:00",
+    "sha256": "20b7a73e401b527fa328023745c0a506863c4835c6bda25d0be801a7db97c14b",
+    "bytes": 668450
+   }
+  ]
+ },
+ {
+  "id": "ca_life_expectancy",
+  "title": "Life expectancy and premature/avoidable mortality by health region (StatCan 13-10-0988, 13-10-0931)",
+  "publisher": "Statistics Canada (Canadian Vital Statistics, Death Database; population estimates)",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1310098801",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Life expectancy at birth and at age 65 (three-year averages, 2006/2008 to 2022/2024) and premature, potentially avoidable, preventable and treatable mortality (age-standardized deaths per 100,000, three-year averages) for Canada, the provinces and territories and the 2023 health regions. Life expectancy is a period estimate with 95% confidence intervals; small regions have wide intervals and some territorial values are not published. Health regions are provincial health administration areas; matching them to census divisions on the map is approximate.",
+  "used_for": [
+   "Longevity lens (health region, approximated to census divisions)",
+   "Health advisor charts"
+  ],
+  "vintage": "Life expectancy 2022/2024 (13-10-0988); mortality 2021/2023 (13-10-0931); 2023 HR boundaries",
+  "files": [
+   {
+    "file": "13100931-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/13100931-eng.zip",
+    "retrieved": "2026-11-26T11:56:21+00:00",
+    "sha256": "91bd429f29896f7ee57a7402b1b53e6accdc1520df76521f2115f332598c1ff5",
+    "bytes": 839680
+   },
+   {
+    "file": "13100988-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/13100988-eng.zip",
+    "retrieved": "2026-11-26T11:56:21+00:00",
+    "sha256": "cabb0689dabdbc76f55767a5b6622638f88598f0c059211d188d831aa3ec74e7",
+    "bytes": 538367
+   }
+  ]
+ },
+ {
+  "id": "ca_low_income",
+  "title": "Low-income status (LIM-AT) by census division and subdivision, Census 2021 (StatCan 98-10-0103)",
+  "publisher": "Statistics Canada (Census of Population 2021)",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810010301",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Share of people living below the low-income measure after tax (LIM-AT), from the 2021 Census, for every province, census division and census subdivision, for income years 2020 and 2015 (the 2015 figures come from the 2016 Census, re-tabulated by StatCan on 2021 boundaries). LIM-AT is a relative measure: a household is in low income if its size-adjusted after-tax income is under half the national median. 2020 incomes were boosted by temporary pandemic benefits (CERB etc.), so 2020 rates are unusually low. Counts are randomly rounded by Statistics Canada and small areas may be suppressed.",
+  "used_for": [
+   "Poverty lens (CD)",
+   "Municipality low-income stat (CSD)"
+  ],
+  "vintage": "Census 2021 (income years 2020 and 2015), table 98-10-0103, 2021 geography",
+  "files": [
+   {
+    "file": "98100103-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100103-eng.zip",
+    "retrieved": "2026-11-26T11:54:22+00:00",
+    "sha256": "1cfca755710de78af62ee2fdb04e2ad073aa167ecbb861fcc66df436717caa1b",
+    "bytes": 4489215
+   }
+  ]
+ },
+ {
+  "id": "ca_military",
+  "title": "Canadian Armed Forces bases and wings; Defence spending and personnel by province",
+  "publisher": "Department of National Defence (CAF Footprint, Minister's welcome package); base coordinates from Wikidata",
+  "homepage": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/proactive-disclosure/welcome-package-minister-national-defence/canadian-armed-forces/introduction-canadian-armed-forces/department-national-defence-canadian-armed-forces-footprint.html",
+  "license": "Open Government Licence – Canada (DND page, Canada.ca terms); Wikidata coordinates CC0",
+  "description": "About 32 main Regular Force bases, wings and northern forward operating locations (Navy, Army, Air Force) as listed by DND, each placed at its Wikidata coordinate (HMCS Cabot, which has none, is put at St. John's: an approximation). Per province and territory: National Defence spending (personnel, operations and maintenance, capital, grants and contributions; millions of dollars) and military personnel, as published on the DND footprint page dated 2025-10-20. DND does not state the fiscal year (probably 2023-24). No base boundaries, areas or per-base headcounts are public; Reserve armouries and Ranger patrols (3,000+ communities) are not included.",
+  "used_for": [
+   "Military layer: bases on the map",
+   "Military advisor: personnel and defence spending by province"
+  ],
+  "vintage": "DND CAF Footprint page (2025-10-20; fiscal year not stated, likely 2023-24)",
+  "files": [
+   {
+    "file": "footprint.html",
+    "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/proactive-disclosure/welcome-package-minister-national-defence/canadian-armed-forces/introduction-canadian-armed-forces/department-national-defence-canadian-armed-forces-footprint.html",
+    "retrieved": "2026-11-26T04:17:50+00:00",
+    "sha256": "e3f5ae24f4ae480fe11a557a39df1c4d40a9f099f93bcc2acbf6c5819b53d493",
+    "bytes": 33398
+   },
+   {
+    "file": "repo:pipeline/sources/data/ca_bases.csv",
+    "url": "https://www.wikidata.org/",
+    "retrieved": "2026-11-25",
+    "sha256": "2e8b096d542f150c00a8187dde16174f09519b3166f47e6043afb39d14206d60",
+    "bytes": 2959
+   },
+   {
+    "file": "repo:pipeline/sources/data/ca_dnd_footprint.csv",
+    "url": "https://www.canada.ca/en/department-national-defence/corporate/reports-publications/proactive-disclosure/welcome-package-minister-national-defence/canadian-armed-forces/introduction-canadian-armed-forces/department-national-defence-canadian-armed-forces-footprint.html",
+    "retrieved": "2025-10-20",
+    "sha256": "f0c56ee611d06fe57d123590dcb1dd6020cd858e5ba9d4c627706408864a9505",
+    "bytes": 432
+   },
+   {
+    "file": "wikidata_coords.json",
+    "url": "https://query.wikidata.org/sparql?format=json&query=SELECT%20%3Fitem%20%3Fcoord%20WHERE%20%7B%20VALUES%20%3Fitem%20%7B%20wd%3AQ1836424%20wd%3AQ1023450%20wd%3AQ652085%20wd%3AQ1836901%20wd%3AQ1023455%20wd%3AQ1032108%20wd%3AQ1837933%20wd%3AQ1023452%20wd%3AQ1836849%20wd%3AQ1032128%20wd%3AQ1032107%20wd%3AQ1032129%20wd%3AQ922628%20wd%3AQ5010460%20wd%3AQ1032133%20wd%3AQ386030%20wd%3AQ22530711%20wd%3AQ1023457%20wd%3AQ1032113%20wd%3AQ1023449%20wd%3AQ1023453%20wd%3AQ1032134%20wd%3AQ1032127%20wd%3AQ1032124%20wd%3AQ1836818%20wd%3AQ60749102%20wd%3AQ3016543%20wd%3AQ2724008%20wd%3AQ5010821%20wd%3AQ2415100%20wd%3AQ14875818%20%7D%20%3Fitem%20wdt%3AP625%20%3Fcoord%20%7D",
+    "retrieved": "2026-11-26T04:17:47+00:00",
+    "sha256": "35c0d0367f8700e0c0ad9e4ecf79942d865bd69255baed0a2d47767c5757f90c",
+    "bytes": 9165
+   }
+  ]
+ },
+ {
+  "id": "ca_mines",
+  "title": "Principal mineral areas, producing mines, and oil and gas fields in Canada (Map 900A, 75th edition)",
+  "publisher": "Natural Resources Canada, Lands and Minerals Sector",
+  "homepage": "https://open.canada.ca/data/en/dataset/000183ed-8864-42f0-ae43-c4313a860720",
+  "license": "Open Government Licence – Canada",
+  "description": "Points for Canada's producing metal mines, non-metal (industrial mineral) mines, coal mines, oil sands operations (mines and in-situ projects) and principal oil and gas fields, with operator, commodity and province, as at the 2025 edition of Map 900A. Only principal producing sites are mapped (roughly 180 mines), and no tonnage or employment is given.",
+  "used_for": [
+   "Resources layer: mines, coal, oil sands and oil/gas fields"
+  ],
+  "vintage": "NRCan Map 900A, 75th edition (2025)",
+  "files": [
+   {
+    "file": "coal.geojson",
+    "url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/900A_and_top_100_en/MapServer/5/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "retrieved": "2026-11-26T03:36:09+00:00",
+    "sha256": "3e53519c685bd31e1e222f0cac9f9a3874cf7232f7c70df6140d546bc9263863",
+    "bytes": 5763
+   },
+   {
+    "file": "metal.geojson",
+    "url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/900A_and_top_100_en/MapServer/3/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "retrieved": "2026-11-26T03:36:09+00:00",
+    "sha256": "5ae27daab542019f6047e5cef7e88d05f0d7c4f5e3a8e459b3990e3fb7804e98",
+    "bytes": 44341
+   },
+   {
+    "file": "nonmetal.geojson",
+    "url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/900A_and_top_100_en/MapServer/4/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "retrieved": "2026-11-26T03:36:09+00:00",
+    "sha256": "cf25575764b46ba61832b3d83b456c3444c620da73fd95bcfd6ced953c515145",
+    "bytes": 43787
+   },
+   {
+    "file": "oil_gas_fields.geojson",
+    "url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/900A_and_top_100_en/MapServer/13/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "retrieved": "2026-11-26T03:36:10+00:00",
+    "sha256": "71ded20c2a2ebdec5da85f50693752150abd97a9cdffe0214ba62c6d6c5a8a7a",
+    "bytes": 79707
+   },
+   {
+    "file": "oil_sands.geojson",
+    "url": "https://maps-cartes.services.geo.ca/server_serveur/rest/services/NRCan/900A_and_top_100_en/MapServer/6/query?where=1%3D1&outFields=*&outSR=4326&f=geojson",
+    "retrieved": "2026-11-26T03:36:09+00:00",
+    "sha256": "6688ff3110f054171b8792773604ce4fa4662227db79c66b44ec75d699d2cd13",
+    "bytes": 3802
+   }
+  ]
+ },
+ {
+  "id": "ca_oil_gas_plays",
+  "title": "Oil sands areas (Alberta) and major oil and gas plays (approximate outlines)",
+  "publisher": "Government of Alberta / Alberta Energy Regulator (oil sands areas); play outlines hand-drawn for canciv after Canada Energy Regulator, BC Energy Regulator, AER and NRCan public maps",
+  "homepage": "https://geospatial.alberta.ca/titan/rest/services/energy/oil_sands_areas/FeatureServer/0",
+  "license": "Open Government Licence – Alberta (oil sands areas); hand-drawn outlines are original work, CC0",
+  "description": "Official boundaries of Alberta's three oil sands areas (Athabasca, Cold Lake, Peace River), plus ESTIMATED outlines of six major plays (Montney, Duvernay, Bakken in Saskatchewan, Cardium, Horn River, Utica in Quebec). The six play outlines are coarse approximations (accurate to roughly 50 km) traced by hand from published regulator maps because no open national play-boundary dataset exists; they are suitable only for a 25 km hex map. The Utica play is not producing (Quebec has banned new oil and gas development).",
+  "used_for": [
+   "Resources layer: oil sands and shale/tight plays"
+  ],
+  "vintage": "Alberta oil sands areas (current) + canciv hand-drawn play outlines (2026)",
+  "files": [
+   {
+    "file": "oil_sands_areas.geojson",
+    "url": "https://geospatial.alberta.ca/titan/rest/services/energy/oil_sands_areas/FeatureServer/0/query?where=1%3D1&outFields=*&outSR=4326&geometryPrecision=4&f=geojson",
+    "retrieved": "2026-11-26T03:36:13+00:00",
+    "sha256": "fc46a02b023895023fc215a3c55aa42e146d244303b15dd555a038625b951200",
+    "bytes": 114864
+   }
+  ]
+ },
+ {
+  "id": "ca_parks",
+  "title": "Parks Canada: national park boundaries and attendance by place (last 3 fiscal years)",
+  "publisher": "Parks Canada Agency",
+  "homepage": "https://open.canada.ca/data/en/dataset/59fb63af-67ae-4495-9c05-d121360aaeb4",
+  "license": "Open Government Licence – Canada",
+  "description": "Boundaries of the places Parks Canada administers as areas (national parks, park reserves, national marine conservation areas, Rideau Canal and Trent–Severn Waterway; ~100 m precision, simplified to ~500 m), joined by name to Parks Canada's attendance counts per place for the three latest fiscal years (April–March). Attendance counts 'person-visits' with each place's own method (gate counts, vehicle counters × multipliers), so it is comparable only within like place types. 'UR' (unable to report) and 'TC' (temporarily closed) years are left out of the 3-year average. Mount Revelstoke and Glacier are reported together; their combined count is split by park area (an estimate). Parks missing from the layer (Gulf Islands, Rouge) get a hand-entered approximate centre point (estimate).",
+  "used_for": [
+   "Wonders: national parks and historic sites ranked by 3-year average attendance",
+   "Protected land under the largest parks"
+  ],
+  "vintage": "Parks Canada places layer (live) + Parks Canada attendance FY2023-24–FY2025-26",
+  "files": [
+   {
+    "file": "attendance_2023-24.csv",
+    "url": "https://open.canada.ca/data/dataset/f3288c4d-a273-440e-8693-268ce876fec1/resource/7f58c813-9a00-4223-b142-ef9aa9099681/download/parks-canada-attendance-2023_24.csv",
+    "retrieved": "2026-11-26T03:42:20+00:00",
+    "sha256": "c86e4738265b4e8273a01ea97439caa7f76651817ec7c98230614e3da338018a",
+    "bytes": 5824
+   },
+   {
+    "file": "attendance_2024-25.csv",
+    "url": "https://open.canada.ca/data/dataset/59fb63af-67ae-4495-9c05-d121360aaeb4/resource/35f76db5-3080-4b99-a343-884c221c9487/download/parks-canada-attendance-2024_25.csv",
+    "retrieved": "2026-11-26T03:42:20+00:00",
+    "sha256": "7923a5a6b3e89805eed35b9499cbb93e48702f568761e4dd71d3f7eaec3cff21",
+    "bytes": 5841
+   },
+   {
+    "file": "attendance_2025-26.csv",
+    "url": "https://open.canada.ca/data/dataset/1e2bd6b2-d6c7-415b-8c95-f5f6b2459759/resource/73609a87-77f6-4a69-bd96-b8e3f3451aa7/download/parks-canada-attendance-2025_26.csv",
+    "retrieved": "2026-11-26T03:42:20+00:00",
+    "sha256": "5f23b2ade66e81d5cb21f10e5b107ce044d0e0a0a1aa69715fcdb15352bf038e",
+    "bytes": 5833
+   },
+   {
+    "file": "boundaries.geojson",
+    "url": "https://services2.arcgis.com/wCOMu5IS7YdSyPNx/arcgis/rest/services/vw_Places_Public_lieux_public_APCA/FeatureServer/0/query?where=1%3D1&outFields=BAID,PLACE_TYPE_E,DESC_EN,DESC_FR&geometryPrecision=3&outSR=4326&f=geojson",
+    "retrieved": "2026-11-26T03:42:19+00:00",
+    "sha256": "28ae0c4ae7df9cdd96afff47c347ffae6a5bac429d9d4a694a88c0a05a4f0e1b",
+    "bytes": 35555440
+   }
+  ]
+ },
+ {
+  "id": "ca_popest",
+  "title": "Population estimates, July 1 and quarterly (17-10-0148, 17-10-0152, 17-10-0005, 17-10-0009)",
+  "publisher": "Statistics Canada, Demographic Estimates Program",
+  "homepage": "https://www150.statcan.gc.ca/n1/en/subjects/population_and_demography/population_estimates",
+  "license": "Statistics Canada Open Licence",
+  "description": "Estimated population on July 1 of each year for Canada, every province and territory, every census division and every census metropolitan area / agglomeration (2021 boundaries), plus the quarterly national and provincial estimates. These are estimates, revised each year; the most recent years are preliminary. Used for population growth since the 2021 Census.",
+  "used_for": [
+   "Population (current estimate)",
+   "Population growth"
+  ],
+  "vintage": "StatCan population estimates, July 1 2016-2025 (2021 boundaries; provinces, CDs and CMAs all from the same subprovincial release, 17-10-0148/0152)",
+  "files": [
+   {
+    "file": "17100005-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100005-eng.zip",
+    "retrieved": "2026-11-26T03:32:16+00:00",
+    "sha256": "fe0199629d63a98b410d8a2a9300a1a94fe7f575d55f7dd99f27d49993ad45b9",
+    "bytes": 3880235
+   },
+   {
+    "file": "17100009-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100009-eng.zip",
+    "retrieved": "2026-11-26T03:32:16+00:00",
+    "sha256": "b50bf05150e42edf3771ceb1d6868581fb6747b5886e0d1450b8b3437958bd0b",
+    "bytes": 30842
+   },
+   {
+    "file": "17100148-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100148-eng.zip",
+    "retrieved": "2026-11-26T03:32:13+00:00",
+    "sha256": "7b007a0ff50bb1bad6a041093c3c71502c095f2516d20c961d9c26ed55b327d5",
+    "bytes": 22688780
+   },
+   {
+    "file": "17100152-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100152-eng.zip",
+    "retrieved": "2026-11-26T03:32:15+00:00",
+    "sha256": "f573d451575acf77f0073af35e5bc6c3e9f5dfa268e3768fe03728e258432d91",
+    "bytes": 32290210
+   }
+  ]
+ },
+ {
+  "id": "ca_popest_csd",
+  "title": "Population estimates, July 1, by census subdivision, 2021 boundaries (17-10-0155)",
+  "publisher": "Statistics Canada, Demographic Estimates Program",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710015501",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Estimated population on July 1 of each year for every census subdivision (municipality) on 2021 boundaries. Estimates, revised each year; the latest years are preliminary.",
+  "used_for": [
+   "Municipality population (latest estimate)"
+  ],
+  "vintage": "Population estimates July 1, 2016–2025, CSD 2021 boundaries (17-10-0155)",
+  "files": [
+   {
+    "file": "17100155-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100155-eng.zip",
+    "retrieved": "2026-11-26T12:07:00+00:00",
+    "sha256": "b9375641eadd9843086b7536e3853efd262a7f397d48b5872b9ce3d4afca5dbf",
+    "bytes": 2807984
+   }
+  ]
+ },
+ {
+  "id": "ca_ports",
+  "title": "Cargo tonnage handled by the 17 Canada Port Authorities (Transport Canada Table M17)",
+  "publisher": "Transport Canada (Transportation in Canada, Statistical Addendum Table M17)",
+  "homepage": "https://tdih-cdit.tc.canada.ca/en/addendum-tables-2024/M17",
+  "license": "Open Government Licence – Canada",
+  "description": "Total cargo (domestic and international, all commodity types) handled at each of the 17 Canada Port Authorities, in millions of tonnes. Transport Canada's data site could not be reached when this was built, so the figures were transcribed by hand from the published M17 tables (2022 for every port; 2023–2024 preliminary for the nine largest) and the port positions are hand-placed harbour points (approximate). Private and industrial ports outside the port-authority system are not included.",
+  "used_for": [
+   "Ports on the map (harbour icons sized by tonnage)"
+  ],
+  "vintage": "Transport Canada M17 (hand transcription of published tables)",
+  "files": [
+   {
+    "file": "repo:pipeline/sources/data/ca_ports.csv",
+    "url": "https://tdih-cdit.tc.canada.ca/en/addendum-tables-2024/M17",
+    "retrieved": "2026-11-25",
+    "sha256": "3e3269a0a236192ff6c47a5f7ef8112971b47143510742d5023bbd6b65de8f0d",
+    "bytes": 2307
+   }
+  ]
+ },
+ {
+  "id": "ca_power_plants",
+  "title": "Power plants in Canada (NACEI: all plants 100 MW or more, renewable plants 1 MW or more), August 2017",
+  "publisher": "Natural Resources Canada, North American Cooperation on Energy Information (NACEI, with U.S. EIA and Mexico SENER)",
+  "homepage": "https://open.canada.ca/data/en/dataset/a6ec2e1a-15e9-44e7-a6dd-bd7d8ebd2fde",
+  "license": "Open Government Licence – Canada",
+  "description": "One point per generating station with total capacity and capacity by fuel (coal, natural gas, oil, hydro incl. pumped storage, nuclear, wind, solar, biomass, tidal). The data is frozen at August 2017: it misses newer wind and solar farms (especially in Alberta and Saskatchewan) and still lists coal units that have since retired or converted to gas (Alberta ended coal power in 2024). Plants below 100 MW appear only if renewable. Generator counts and in-service years are not published.",
+  "used_for": [
+   "Resources layer: power plants by fuel",
+   "Energy advisor: generating capacity by province"
+  ],
+  "vintage": "NACEI power plants, August 2017",
+  "files": [
+   {
+    "file": "plants_ge100mw.geojson",
+    "url": "https://geoappext.nrcan.gc.ca/arcgis/rest/services/NACEI/energy_infrastructure_of_north_america_en/MapServer/15/query?where=Country%3D%27Canada%27&outFields=*&outSR=4326&f=geojson",
+    "retrieved": "2026-11-26T03:36:08+00:00",
+    "sha256": "90ad843aa5e160d95c1550c5fadd769d6058d1ef977da1d674f64208beccda21",
+    "bytes": 164916
+   },
+   {
+    "file": "renew_ge1mw.geojson",
+    "url": "https://geoappext.nrcan.gc.ca/arcgis/rest/services/NACEI/energy_infrastructure_of_north_america_en/MapServer/28/query?where=Country%3D%27Canada%27&outFields=*&outSR=4326&f=geojson",
+    "retrieved": "2026-11-26T03:36:09+00:00",
+    "sha256": "f9b6bc8d28b1f619a29b1acfdfbe4dbcb18a42333f7063369ec1351bdd18ebc3",
+    "bytes": 708614
+   }
+  ]
+ },
+ {
+  "id": "ca_projections",
+  "title": "Population projections by scenario, Canada, provinces and territories, 2025–2075 (StatCan 17-10-0057)",
+  "publisher": "Statistics Canada (Demographic projections)",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710005701",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Statistics Canada's official projected population on July 1 of each year from 2025 to 2075, for Canada and each province and territory, by age group and gender, under ten scenarios (low growth, six medium-growth variants, high growth, slow aging and fast aging). These are projections — what the population would be if the scenario's assumptions on fertility, mortality, immigration and interprovincial migration held — not predictions.",
+  "used_for": [
+   "Baseline for the policy simulator (province population paths)",
+   "Aging advisor chart"
+  ],
+  "vintage": "Population projections 2025–2075 (17-10-0057)",
+  "files": [
+   {
+    "file": "17100057-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100057-eng.zip",
+    "retrieved": "2026-11-26T11:56:23+00:00",
+    "sha256": "01b00e835038fe629a32c4db2858bc1bd5581bc228a7ee88d006baecb965dbab",
+    "bytes": 21214511
+   }
+  ]
+ },
+ {
+  "id": "ca_religion",
+  "title": "Religion by census division, 2021 Census (StatCan 98-10-0354)",
+  "publisher": "Statistics Canada",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=9810035401",
+  "license": "Statistics Canada Open Licence",
+  "description": "Population in private households by religion (25 categories, incl. 'No religion and secular perspectives'), all ages and genders, for every census division, province and Canada, 2021 Census (25% long-form sample, so counts are weighted estimates rounded to 5). Christian is the sum of its denominations, including 'Christian, n.o.s.'.",
+  "used_for": [
+   "Religion lens: largest tradition and share with no religion by census division"
+  ],
+  "vintage": "Census of Population 2021 (98-10-0354)",
+  "files": [
+   {
+    "file": "98100002-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100002-eng.zip",
+    "retrieved": "2026-11-26T11:37:37+00:00",
+    "sha256": "36ab6c8f3f6b82d70d9dea927cb5cf04f6fbf9b543a7ad543695e6ea70d22876",
+    "bytes": 551875
+   },
+   {
+    "file": "98100354-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/98100354-eng.zip",
+    "retrieved": "2026-11-26T03:45:37+00:00",
+    "sha256": "512f0943441beaf9875a79168fe9905346f64146c1cc9a3b938eb379e76633ba",
+    "bytes": 2088469
+   }
+  ]
+ },
+ {
+  "id": "ca_roads_rail",
+  "title": "Atlas of Canada 1:1,000,000 roads and railways",
+  "publisher": "Natural Resources Canada (Atlas of Canada)",
+  "homepage": "https://open.canada.ca/data/en/dataset/0d6bd2ee-6e05-4ec0-87ed-0e27eadfb0a6",
+  "license": "Open Government Licence – Canada",
+  "description": "The national road and railway network as drawn for the 1:1 million Atlas of Canada (2017): freeways, the Trans-Canada and National Highway System, principal and secondary highways, major roads and winter roads; railway mainlines, feeders and spurs. Lines are generalised to about 300 m, which is fine at the 25 km hexagon scale. It is a cartographic network, not a complete one: many local roads are left out.",
+  "used_for": [
+   "Roads and railways on the map",
+   "Trade route costs"
+  ],
+  "vintage": "Atlas of Canada 1:1M transportation (NRCan, 2017)",
+  "files": [
+   {
+    "file": "AC_1M_Railways.shp.zip",
+    "url": "https://ftp.geogratis.gc.ca/pub/nrcan_rncan/vector/framework_cadre/Atlas_of_Canada_1M/transportation/AC_1M_Railways.shp.zip",
+    "retrieved": "2026-11-26T03:36:53+00:00",
+    "sha256": "14e33d317f1fa608dfa2accc220c55961327eab0825a50e6f52760a90c3a67d2",
+    "bytes": 992991
+   },
+   {
+    "file": "AC_1M_Roads.shp.zip",
+    "url": "https://ftp.geogratis.gc.ca/pub/nrcan_rncan/vector/framework_cadre/Atlas_of_Canada_1M/transportation/AC_1M_Roads.shp.zip",
+    "retrieved": "2026-11-26T03:36:50+00:00",
+    "sha256": "39cc1a48904fae024b1105da345bd2e9d759a732509576e2b3ee915a8bc878a5",
+    "bytes": 7746982
+   }
+  ]
+ },
+ {
+  "id": "ca_sim_history",
+  "title": "Components of population growth (17-10-0008) and GDP history (36-10-0222), Canada and P/T",
+  "publisher": "Statistics Canada",
+  "homepage": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710000801",
+  "license": "Statistics Canada Open Licence (https://www.statcan.gc.ca/en/reference/licence)",
+  "description": "Yearly births, deaths, immigration, emigration, temporary residents and moves between provinces (July→June), and yearly GDP (current and chained 2017 dollars) for Canada and each province and territory. Used only to test the Play-mode simulator against history.",
+  "used_for": [
+   "Play mode backtest (population, GDP, fiscal)"
+  ],
+  "vintage": "17-10-0008 to 2025/2026; 36-10-0222 to 2025",
+  "files": [
+   {
+    "file": "17100008-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/17100008-eng.zip",
+    "retrieved": "2026-11-26T12:34:32+00:00",
+    "sha256": "85a3b6a331d4eecdc4d2bc3b2aa8a564a7ad0324dc3de23a832e23ad321e98e9",
+    "bytes": 58435
+   },
+   {
+    "file": "36100222-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/36100222-eng.zip",
+    "retrieved": "2026-11-26T12:34:33+00:00",
+    "sha256": "fc1af9b0de0ba21ba5de85beaba358f3ffad710a3361188887ec7497da66edf8",
+    "bytes": 2397522
+   }
+  ]
+ },
+ {
+  "id": "ca_universities",
+  "title": "Canadian universities: locations, Tri-agency research awards, U15 membership, provincial enrolment",
+  "publisher": "Wikidata; NSERC; SSHRC; CIHR; U15 Group of Canadian Research Universities; Statistics Canada (PSIS)",
+  "homepage": "https://open.canada.ca/data/en/dataset/c1b0f627-8c29-427c-ab73-33968ad9176e",
+  "license": "Wikidata CC0; award and StatCan data under the Open Government Licence – Canada / StatCan Open Licence",
+  "description": "University locations are Wikidata items (CC0) that are an instance of university in Canada with a coordinate (main campus point only). Research size is the open proxy for R&D: dollars paid by NSERC, SSHRC and CIHR to each institution in each agency's latest published fiscal year (the years differ by agency; CIHR pays some grants to affiliated hospitals and research institutes, which are not credited to the university, so medical-doctoral universities are understated). SSHRC's award file also carries the tri-agency programmes SSHRC administers (Research Support Fund, Canada Research Chairs, CFREF, CERC, NFRF, CBRF/BRIF); these are split out as a separate 'tri-agency programmes' figure rather than counted as SSHRC's own grants. Agency institution names are joined to Wikidata by normalised name plus a small hand crosswalk; unmatched payees are listed. The 'U15' flag is the published membership list of the U15 Group, used as the research-university rule. Enrolment is NOT per institution (not openly published): it is StatCan 37-10-0018 headcount by province (territories combined) and institution type for the latest academic year.",
+  "used_for": [
+   "Wonders: research universities (U15 rule; Tri-agency dollars as the open-data check)",
+   "Knowledge lens: university positions"
+  ],
+  "vintage": "Wikidata universities; NSERC FY2025, SSHRC FY2024 (+ tri-agency TIPS programmes, same file), CIHR 2025-26; PSIS 2024/2025",
+  "files": [
+   {
+    "file": "37100018-eng.zip",
+    "url": "https://www150.statcan.gc.ca/n1/tbl/csv/37100018-eng.zip",
+    "retrieved": "2026-11-26T03:44:40+00:00",
+    "sha256": "c6230559c237fb70557d4050f6f072a4f773ec0f798727ef39768bbe7bf9cd2f",
+    "bytes": 67174924
+   },
+   {
+    "file": "CIHR_2025-26.xlsx",
+    "url": "https://open.canada.ca/data/dataset/49edb1d7-5cb4-4fa7-897c-515d1aad5da3/resource/c7b21862-428e-4107-aa32-0b4a41d368cf/download/cihr_investments_investissements_irsc_202526.xlsx",
+    "retrieved": "2026-11-26T03:44:36+00:00",
+    "sha256": "7844602b4c3ab129c0bbd03623aee163b1880890b33b5fa1068fd36dac52771f",
+    "bytes": 12049168
+   },
+   {
+    "file": "NSERC_FY2025.csv",
+    "url": "https://www.nserc-crsng.gc.ca/opendata/NSERC_FY2025_Expenditures.csv",
+    "retrieved": "2026-11-26T03:44:33+00:00",
+    "sha256": "67379e9a8b6f79b3796312c5438cf81afe9dc0b676a64519bf9598a91e2610aa",
+    "bytes": 56565312
+   },
+   {
+    "file": "SSHRC_FY2024.csv",
+    "url": "https://www.sshrc-crsh.gc.ca/opendata/SSHRC_FY2024_Expenditures.csv",
+    "retrieved": "2026-11-26T03:44:35+00:00",
+    "sha256": "df31624ac19862da43695bfb641e7b7a0795c64ac31a450b2c4c04f3c4f5f82c",
+    "bytes": 6855451
+   },
+   {
+    "file": "universities_wikidata.json",
+    "url": "https://query.wikidata.org/sparql?query=%0ASELECT+%3Fu+%3FuLabel+%3FfrLabel+%3Fcoord+WHERE+%7B%0A++%3Fu+wdt%3AP31%2Fwdt%3AP279%2A+wd%3AQ3918+%3B+wdt%3AP17+wd%3AQ16+%3B+wdt%3AP625+%3Fcoord+.%0A++OPTIONAL+%7B+%3Fu+rdfs%3Alabel+%3FfrLabel+.+FILTER%28LANG%28%3FfrLabel%29+%3D+%22fr%22%29+%7D%0A++SERVICE+wikibase%3Alabel+%7B+bd%3AserviceParam+wikibase%3Alanguage+%22en%2Cfr%22.+%7D%0A%7D&format=json",
+    "retrieved": "2026-11-26T03:44:15+00:00",
+    "sha256": "125cf5de3cc52d8e6bb10a4ffef93ea4656648e94574598f0659e39d60b3e912",
+    "bytes": 134360
+   }
+  ]
+ },
+ {
+  "id": "ca_water_aoc",
+  "title": "Great Lakes Areas of Concern: restoration status and beneficial uses",
+  "publisher": "Environment and Climate Change Canada / Canada Water Agency (Canadian Environmental Sustainability Indicators); anchor points from the Canadian Geographical Names Database (NRCan)",
+  "homepage": "https://www.canada.ca/en/environment-climate-change/services/environmental-indicators/restoring-great-lakes-areas-concern.html",
+  "license": "Open Government Licence – Canada",
+  "description": "The 17 Areas of Concern on the Canadian side of the Great Lakes (12 Canadian, 5 shared with the United States on the connecting rivers) with their status as of 31 March 2025 (listed, in recovery, or restored and delisted) and every originally impaired beneficial use (e.g. fish consumption advisories, beach closings, degraded benthos) with the year it was restored. Each AOC is drawn at the official place name it is named after (a label point, not the AOC boundary).",
+  "used_for": [
+   "AOC markers on the Great Lakes shore",
+   "Lakes advisor: restoration progress"
+  ],
+  "vintage": "CESI 2025 (status as of 2025-03-31)",
+  "files": [
+   {
+    "file": "cgndb_FAAUJ.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FAAUJ.json",
+    "retrieved": "2026-11-26T12:04:12+00:00",
+    "sha256": "d3313125a9fa4ece440bbe36c9ed99daf9c6e42b3598ed33d8662359821cac9b",
+    "bytes": 3448
+   },
+   {
+    "file": "cgndb_FASGV.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FASGV.json",
+    "retrieved": "2026-11-26T12:04:12+00:00",
+    "sha256": "394bdbfc870d55fb09ad38d35312e97e990ca73755d4165d6f6b32e563269a9b",
+    "bytes": 3462
+   },
+   {
+    "file": "cgndb_FAWPS.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FAWPS.json",
+    "retrieved": "2026-11-26T12:04:12+00:00",
+    "sha256": "68a93120f9daf87fcabcac4f205e6d7bcb2878caddc7233e51c8cbbf29f31685",
+    "bytes": 3466
+   },
+   {
+    "file": "cgndb_FBLJX.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FBLJX.json",
+    "retrieved": "2026-11-26T12:04:13+00:00",
+    "sha256": "d4315c63e92cd56efafdf8d71788fd50302e63e291369570f4c26ad191ef1bb8",
+    "bytes": 3474
+   },
+   {
+    "file": "cgndb_FBQYJ.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FBQYJ.json",
+    "retrieved": "2026-11-26T12:04:12+00:00",
+    "sha256": "d3c0b0f8e5a4d46799b32c2197ff5d1110d64395e18513323d1fea3b7aed3b56",
+    "bytes": 3479
+   },
+   {
+    "file": "cgndb_FCCOT.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FCCOT.json",
+    "retrieved": "2026-11-26T12:04:13+00:00",
+    "sha256": "a65f7088f6b19bebdbe9cd2d7da851c7f3c60bc3f00e109c414f395490ed7bf4",
+    "bytes": 3459
+   },
+   {
+    "file": "cgndb_FCJEH.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FCJEH.json",
+    "retrieved": "2026-11-26T12:04:13+00:00",
+    "sha256": "9d5cd2ede6bcf31a7637667423464c09e7ea5cde2d74078e7c5f950ea981462c",
+    "bytes": 3532
+   },
+   {
+    "file": "cgndb_FCQVZ.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FCQVZ.json",
+    "retrieved": "2026-11-26T12:04:12+00:00",
+    "sha256": "efdfa2995428ea03d545dbdf02a54fdf5579961f40770ed1ac0e249fd1de99ca",
+    "bytes": 3442
+   },
+   {
+    "file": "cgndb_FCWFZ.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FCWFZ.json",
+    "retrieved": "2026-11-26T12:04:11+00:00",
+    "sha256": "fac24374d273c85e74505df2b0b0435df25e3adac2f3e50b09b9bea2af9ff199",
+    "bytes": 3497
+   },
+   {
+    "file": "cgndb_FDLHT.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FDLHT.json",
+    "retrieved": "2026-11-26T12:04:12+00:00",
+    "sha256": "322aaa0a16f4c79485a6ff2a2b6dc9426c4803a79d5d6c6a9c40b0b40a6d5eb8",
+    "bytes": 3468
+   },
+   {
+    "file": "cgndb_FDOSL.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FDOSL.json",
+    "retrieved": "2026-11-26T12:04:13+00:00",
+    "sha256": "790545164fe63e04a4d455f1aa81f93e713ecbd78272e2acb90988ff4e7899d3",
+    "bytes": 3496
+   },
+   {
+    "file": "cgndb_FDTBK.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FDTBK.json",
+    "retrieved": "2026-11-26T12:04:12+00:00",
+    "sha256": "55ae7f06f3e2044f3d26da2a4dd4c14cab5b546310b5c3580c3455ab5137206c",
+    "bytes": 3504
+   },
+   {
+    "file": "cgndb_FDXBU.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FDXBU.json",
+    "retrieved": "2026-11-26T12:04:12+00:00",
+    "sha256": "86266dc82cf8bc9f6777971b17c004191336051126836d3ef8ce965a3bb040dc",
+    "bytes": 3458
+   },
+   {
+    "file": "cgndb_FEAOR.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FEAOR.json",
+    "retrieved": "2026-11-26T12:04:12+00:00",
+    "sha256": "6ffd577b4fab38d98c7122cac915cb25437a267d298539ccf0ae4c067ff898aa",
+    "bytes": 3487
+   },
+   {
+    "file": "cgndb_FECEZ.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FECEZ.json",
+    "retrieved": "2026-11-26T12:04:12+00:00",
+    "sha256": "5ced0d9b7f7a7dc1616c2572cbebb966155d9af1bb59ca487d00f40cdf8d8d5f",
+    "bytes": 3475
+   },
+   {
+    "file": "cgndb_FEUZB.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FEUZB.json",
+    "retrieved": "2026-11-26T12:04:13+00:00",
+    "sha256": "986f12267fe7897ebf71e2c059408373898ee292e6016e09b9a2ffb221c8ffc0",
+    "bytes": 3460
+   },
+   {
+    "file": "cgndb_FEZYL.json",
+    "url": "https://geogratis.gc.ca/services/geoname/en/geonames/FEZYL.json",
+    "retrieved": "2026-11-26T12:04:13+00:00",
+    "sha256": "0140da4bcb5fc23c281d442af4755492ace669240bcc8fe8201f3d8a6ea3d6db",
+    "bytes": 3468
+   },
+   {
+    "file": "repo:pipeline/sources/data/ca_water_aoc_1_status_en.csv",
+    "url": "https://www.canada.ca/content/dam/eccc/documents/csv/cesindicators/restoring-the-great-lakes-areas-of-concern/2025/1_Status_EN.csv",
+    "retrieved": "2026-11-26",
+    "sha256": "8dbee0f1be721e7d20032bdec3c32996671dddbb29be2ad92d65f3724487c4ab",
+    "bytes": 1930
+   },
+   {
+    "file": "repo:pipeline/sources/data/ca_water_aoc_2_progress_en.csv",
+    "url": "https://www.canada.ca/content/dam/eccc/documents/csv/cesindicators/restoring-the-great-lakes-areas-of-concern/2025/2_Progress_EN.csv",
+    "retrieved": "2026-11-26",
+    "sha256": "eac5687ca4c7a894b5e04ff85ad46ef1718185bbef4a01998b5fa87694c15758",
+    "bytes": 11552
+   }
+  ]
+ },
+ {
+  "id": "ca_water_hab",
+  "title": "Lake Erie harmful algal bloom severity index, 2000 to present",
+  "publisher": "NOAA National Centers for Coastal Ocean Science (NCCOS) HAB Monitoring Program",
+  "homepage": "https://coastalscience.noaa.gov/science-areas/habs/hab-forecasts/lake-erie/",
+  "license": "US Government work, public domain (17 U.S.C. 105)",
+  "description": "Satellite-derived size of Lake Erie's late-summer cyanobacteria (Microcystis) bloom each year since 2000: the severity index (0.3 to 10+; 2011 = 10 by definition, values below 0.3 set to 0.3), peak bloom area in km2 and the date of the peak. Covers the western basin, mostly US waters but reaching the Ontario shore.",
+  "used_for": [
+   "Lakes advisor: Lake Erie algae timeline",
+   "Water-quality lens on Lake Erie"
+  ],
+  "vintage": "NCCOS curated 2000-2025",
+  "files": [
+   {
+    "file": "le_severity.xlsx",
+    "url": "https://nccospublicstor.blob.core.windows.net/hab-data/bulletins/lake-erie/2025/NOAA_NCCOS_2000to2025_Curated_LE_Annual_Severity.xlsx",
+    "retrieved": "2026-11-26T12:03:21+00:00",
+    "sha256": "e1ffefc8164b5778f0ed3bf4f44d10e162452e4f53ad814ef4ee8546871dc0b7",
+    "bytes": 13714
+   }
+  ]
+ },
+ {
+  "id": "ca_water_hudson_rivers",
+  "title": "Hudson Bay and James Bay rivers: monthly mean discharge",
+  "publisher": "Environment and Climate Change Canada, Water Survey of Canada (HYDAT, via MSC GeoMet OGC API)",
+  "homepage": "https://wateroffice.ec.gc.ca/",
+  "license": "Open Government Licence – Canada (ECCC Data Servers End-use Licence is OGL-based)",
+  "description": "Monthly mean river flow (cubic metres per second) at the lowest long-record gauge on 14 major rivers draining to Hudson Bay and James Bay (Nelson, Churchill, Hayes, Seal, Severn, Winisk, Attawapiskat, Albany, Moose, Thelon, Kazan, Grande rivière de la Baleine, La Grande, Nottaway). Annual means are averaged by canciv only for years with all 12 months. Nelson, Churchill and La Grande flows are regulated by hydro dams; several gauges are discontinued.",
+  "used_for": [
+   "Hudson Bay panel: river inflows",
+   "River tooltips"
+  ],
+  "vintage": "HYDAT via GeoMet (retrieved 2026-11)",
+  "files": [
+   {
+    "file": "mm_03AD001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=03AD001&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:17+00:00",
+    "sha256": "5a3ff78027d0678bb5a507070d684a536f7ca6aec13b35c6c4c05c82ad1ec725",
+    "bytes": 52312
+   },
+   {
+    "file": "mm_03DF001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=03DF001&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:17+00:00",
+    "sha256": "8a5f2de2354a30d07fa0054f33ec41676c21f535f8d4c82d4fd8dd0ec7ccb681",
+    "bytes": 44165
+   },
+   {
+    "file": "mm_03ED001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=03ED001&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:17+00:00",
+    "sha256": "8f6a2487e1838bce244815a34e3570aca84e0af33754a5fba7ebbd06412493bf",
+    "bytes": 118212
+   },
+   {
+    "file": "mm_04AB001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=04AB001&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:14+00:00",
+    "sha256": "49f9ac8942d12f3f1032ee2b7ae58bc1aee55e2c5753da3ce446fb2e378ac460",
+    "bytes": 111184
+   },
+   {
+    "file": "mm_04CC001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=04CC001&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:15+00:00",
+    "sha256": "fe56917984fb30f7dcca410c6449cde516fb7e68ba5b60694c84387efd7b77b3",
+    "bytes": 49049
+   },
+   {
+    "file": "mm_04DC001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=04DC001&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:15+00:00",
+    "sha256": "8ba258db65dff3153a028494329cf0fd26f2280054c70bdbdae4be8db3b22b7a",
+    "bytes": 129893
+   },
+   {
+    "file": "mm_04FC001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=04FC001&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:35+00:00",
+    "sha256": "6fe0c648b8b811d154c7443b51423ec69a3164ca40034d4880031697800c3d07",
+    "bytes": 128956
+   },
+   {
+    "file": "mm_04HA001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=04HA001&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:16+00:00",
+    "sha256": "983e9b6d410006fe421ebf159d092ef3c1f9f6785dcca2a66c4621dd4673c3f1",
+    "bytes": 132188
+   },
+   {
+    "file": "mm_04LG004.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=04LG004&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:16+00:00",
+    "sha256": "1ee1469ae0bc9aa4c9e02173a7e8592ef02533cd5ea1a16a093c80f349543755",
+    "bytes": 94005
+   },
+   {
+    "file": "mm_05UF007.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=05UF007&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:13+00:00",
+    "sha256": "02574441d6e535398e2d30a930fdd675c6f4472196a27f8ef3e2a88753bac09a",
+    "bytes": 84527
+   },
+   {
+    "file": "mm_06FD001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=06FD001&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:14+00:00",
+    "sha256": "db108235394b4472f2d164e7682f299a25e676341ced95e9a75e56d988454f16",
+    "bytes": 114662
+   },
+   {
+    "file": "mm_06GD001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=06GD001&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:15+00:00",
+    "sha256": "46739ff02e2a58bd8ddd026aea0c78f83eb8623cfb9a50cfdb5dd07bc83622c6",
+    "bytes": 158105
+   },
+   {
+    "file": "mm_06LC001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=06LC001&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:17+00:00",
+    "sha256": "a07a44047516561c8172b977c13548b9db44501a8f1e136c5fd9a23c1a1eca37",
+    "bytes": 126921
+   },
+   {
+    "file": "mm_06MA006.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-monthly-mean/items?STATION_NUMBER=06MA006&f=json&limit=10000&properties=DATE,MONTHLY_MEAN_DISCHARGE",
+    "retrieved": "2026-11-26T12:04:16+00:00",
+    "sha256": "4e9ab8379956adee803dee447a870546b42c2a0e541ef68c5d2eff35236b8722",
+    "bytes": 91410
+   },
+   {
+    "file": "st_03AD001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=03AD001&f=json",
+    "retrieved": "2026-11-26T12:04:17+00:00",
+    "sha256": "5d41e381c1a94398408220e802cb397eaa7ef10dd6b2c15d09cde5d0e7fe7996",
+    "bytes": 2877
+   },
+   {
+    "file": "st_03DF001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=03DF001&f=json",
+    "retrieved": "2026-11-26T12:04:17+00:00",
+    "sha256": "c5bd0fc4a81f91ac03db044c4550f4189f055e2b4d5ca9066375b9dbf16f738d",
+    "bytes": 2891
+   },
+   {
+    "file": "st_03ED001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=03ED001&f=json",
+    "retrieved": "2026-11-26T12:04:17+00:00",
+    "sha256": "166ea264c4db1292bf57d10f57a2872e67a89349e87ba3db76c824a40171aabd",
+    "bytes": 2979
+   },
+   {
+    "file": "st_04AB001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=04AB001&f=json",
+    "retrieved": "2026-11-26T12:04:14+00:00",
+    "sha256": "0f6c61589c8964a90fe6ad4ab85ee3f84c5f74ca12c0c4be4474f4c46a58ffaf",
+    "bytes": 3026
+   },
+   {
+    "file": "st_04CC001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=04CC001&f=json",
+    "retrieved": "2026-11-26T12:04:15+00:00",
+    "sha256": "2b22027bf6f6ee36dc498cb6e816a991da185d3201fc14c519d1a438222412eb",
+    "bytes": 3053
+   },
+   {
+    "file": "st_04DC001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=04DC001&f=json",
+    "retrieved": "2026-11-26T12:04:15+00:00",
+    "sha256": "9f64c45c6783c824dbab1d8890c538ea6960c79cc3606d54d1f2662264e97367",
+    "bytes": 3146
+   },
+   {
+    "file": "st_04FC001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=04FC001&f=json",
+    "retrieved": "2026-11-26T12:04:35+00:00",
+    "sha256": "b344d9d5c6d4c756d58e51f66b4d0995b33d7613c28d57c12c212e39af551069",
+    "bytes": 3102
+   },
+   {
+    "file": "st_04HA001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=04HA001&f=json",
+    "retrieved": "2026-11-26T12:04:16+00:00",
+    "sha256": "bbd07aff4c7a9d0fbc10306597e715044f22968eb18be1ce24784aaddbd20611",
+    "bytes": 3025
+   },
+   {
+    "file": "st_04LG004.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=04LG004&f=json",
+    "retrieved": "2026-11-26T12:04:16+00:00",
+    "sha256": "e4b677bd3e09a648f51f05ec8a6d0507ef26b4ecda11a847f62302676254bd11",
+    "bytes": 3032
+   },
+   {
+    "file": "st_05UF007.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=05UF007&f=json",
+    "retrieved": "2026-11-26T12:04:13+00:00",
+    "sha256": "0ffbe367cc2eb0031dac3fe4c95acc388a28ca95b96811e10ff69b8797bc9b06",
+    "bytes": 2840
+   },
+   {
+    "file": "st_06FD001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=06FD001&f=json",
+    "retrieved": "2026-11-26T12:04:14+00:00",
+    "sha256": "407c67410a752497929a033492f75a2c811071dc499b2dd8eec0b5f6a85ab723",
+    "bytes": 3097
+   },
+   {
+    "file": "st_06GD001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=06GD001&f=json",
+    "retrieved": "2026-11-26T12:04:14+00:00",
+    "sha256": "a6dd013f5cfa60f1e375d6fa002a0f8d04858d5086f83166ed5c07a173b24cc8",
+    "bytes": 3033
+   },
+   {
+    "file": "st_06LC001.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=06LC001&f=json",
+    "retrieved": "2026-11-26T12:04:16+00:00",
+    "sha256": "2fc3534453497b4d527d041affcbb23671b5dc7dede118507f8fcbf69a926364",
+    "bytes": 3033
+   },
+   {
+    "file": "st_06MA006.json",
+    "url": "https://api.weather.gc.ca/collections/hydrometric-stations/items?STATION_NUMBER=06MA006&f=json",
+    "retrieved": "2026-11-26T12:04:16+00:00",
+    "sha256": "572a261de2a6ba5436373f7385d3457be3f527c09ee0cd27474e3f47e5dae58c",
+    "bytes": 3130
+   }
+  ]
+ },
+ {
+  "id": "ca_water_ice",
+  "title": "Great Lakes annual maximum ice cover, 1973 to present",
+  "publisher": "NOAA Great Lakes Environmental Research Laboratory (Great Lakes Ice Cover Database; charts from the US National Ice Center and the Canadian Ice Service)",
+  "homepage": "https://www.glerl.noaa.gov/data/ice/",
+  "license": "US Government work, public domain (17 U.S.C. 105)",
+  "description": "Highest percentage of each lake's surface covered by ice in each winter since 1973, and the date it was reached, for Superior, Michigan, Huron, Erie, Ontario and the Great Lakes as a whole. The long-term mean and extremes are computed by canciv from the series.",
+  "used_for": [
+   "Ice-cover timeline",
+   "Lake tooltips: last winter's maximum ice vs average"
+  ],
+  "vintage": "GLERL GLICD winters 1973-2026",
+  "files": [
+   {
+    "file": "AMIC.txt",
+    "url": "https://www.glerl.noaa.gov/data/ice/glicd/AMIC.txt",
+    "retrieved": "2026-11-26T12:03:20+00:00",
+    "sha256": "ccf02aeec80582356c5c9572f2c0dc593b623a4ff61f367c1c4cddf3d2f43544",
+    "bytes": 2243
+   },
+   {
+    "file": "dates_AMIC.txt",
+    "url": "https://www.glerl.noaa.gov/data/ice/glicd/dates_AMIC.txt",
+    "retrieved": "2026-11-26T12:03:21+00:00",
+    "sha256": "6ba43954faea0a478b7b6633737d228390ec343c33088e47bf9cd602f6df67d8",
+    "bytes": 5011
+   }
+  ]
+ },
+ {
+  "id": "ca_water_levels",
+  "title": "Great Lakes lake-wide monthly mean water levels, 1918 to present",
+  "publisher": "NOAA Great Lakes Environmental Research Laboratory (Water Level Dashboard); coordinated lake-wide averages from the US Army Corps of Engineers and the Canadian Hydrographic Service",
+  "homepage": "https://www.glerl.noaa.gov/data/wlevels/dashboard/",
+  "license": "US Government work, public domain (17 U.S.C. 105); coordinated data jointly published with Fisheries and Oceans Canada / CHS",
+  "description": "Monthly lake-wide average water level (metres above International Great Lakes Datum 1985) for Superior, Michigan-Huron, St. Clair, Erie and Ontario from January 1918 to the latest published month, with GLERL's long-term monthly averages, monthly record highs/lows (1918 to last year) and chart datum. The record month/year and the overall mean are computed by canciv from the monthly series.",
+  "used_for": [
+   "Lakes advisor: water level timeline",
+   "Lake tooltips: current level vs long-term average"
+  ],
+  "vintage": "GLERL dashboard through 2026-11",
+  "files": [
+   {
+    "file": "data_lakewide_clair.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/lakewide/clair.txt",
+    "retrieved": "2026-11-26T12:03:17+00:00",
+    "sha256": "c05301c946ef58243a1b5dc594953ca0a2a10fa2396c665d5216ecc020e741b7",
+    "bytes": 10869
+   },
+   {
+    "file": "data_lakewide_clair_ann.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/lakewide/clair_ann.txt",
+    "retrieved": "2026-11-26T12:03:17+00:00",
+    "sha256": "f0d3fb9e5962a6e08c3cfa51cb7040c67e2f9b63ec1cd40dc48ddacd5dd4b6a1",
+    "bytes": 1296
+   },
+   {
+    "file": "data_lakewide_erie.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/lakewide/erie.txt",
+    "retrieved": "2026-11-26T12:03:18+00:00",
+    "sha256": "d2a679a65ec0c8ceca1fb47f10d1f5f701c6c88c5fd345aadeff1bb8f819fd12",
+    "bytes": 10864
+   },
+   {
+    "file": "data_lakewide_erie_ann.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/lakewide/erie_ann.txt",
+    "retrieved": "2026-11-26T12:03:18+00:00",
+    "sha256": "0a48058ac473dcebbe8a26ca94b9539dc0e95c19f4dae3a7f0acffbb95a465d7",
+    "bytes": 1296
+   },
+   {
+    "file": "data_lakewide_miHuron.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/lakewide/miHuron.txt",
+    "retrieved": "2026-11-26T12:03:16+00:00",
+    "sha256": "25b2c1e78a25402bc7a96ee21a4a9a23e4ba7e3841ad321974e6aefb094c0111",
+    "bytes": 10874
+   },
+   {
+    "file": "data_lakewide_miHuron_ann.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/lakewide/miHuron_ann.txt",
+    "retrieved": "2026-11-26T12:03:16+00:00",
+    "sha256": "12fa8b58ac82e0ed10506f63fbdc9285a911a33f9d3d929cb205d827a4a7903c",
+    "bytes": 1296
+   },
+   {
+    "file": "data_lakewide_ontario.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/lakewide/ontario.txt",
+    "retrieved": "2026-11-26T12:03:19+00:00",
+    "sha256": "cf33bbd655af4fe7f1de7ed9a959aaff8ffb8cfc063aa0a9ef7d218fa5029af5",
+    "bytes": 9558
+   },
+   {
+    "file": "data_lakewide_ontario_ann.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/lakewide/ontario_ann.txt",
+    "retrieved": "2026-11-26T12:03:19+00:00",
+    "sha256": "12c9f2bf55fab8aaa2a2e56ae74dd6b9caf9eb6a9dad78b10ec43ba2b482a049",
+    "bytes": 1188
+   },
+   {
+    "file": "data_lakewide_superior.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/lakewide/superior.txt",
+    "retrieved": "2026-11-26T12:03:14+00:00",
+    "sha256": "8fdf8c9664b3de68ff7c0e23195fa8f289763bc9081558717d5bd61fe783a7ad",
+    "bytes": 10067
+   },
+   {
+    "file": "data_lakewide_superior_ann.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/lakewide/superior_ann.txt",
+    "retrieved": "2026-11-26T12:03:15+00:00",
+    "sha256": "28ba7532251feef51d011ba706b698b688c7c050b6d815749d9da26af9685f8f",
+    "bytes": 1296
+   },
+   {
+    "file": "data_records_clair_lwd.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/clair_lwd.txt",
+    "retrieved": "2026-11-26T12:03:18+00:00",
+    "sha256": "354ed29d4b7ab4b013a7effc56b888d412cf058cca303cff07d94b5050978020",
+    "bytes": 12
+   },
+   {
+    "file": "data_records_clair_mean.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/clair_mean.txt",
+    "retrieved": "2026-11-26T12:03:17+00:00",
+    "sha256": "1386aa40818a860b72362443d002451623c8cb64b051d9ca5d937595bc1ff96b",
+    "bytes": 90
+   },
+   {
+    "file": "data_records_clair_range.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/clair_range.txt",
+    "retrieved": "2026-11-26T12:03:17+00:00",
+    "sha256": "2cba7bc33874fe14952f2482066c3bb6cb3c4459a96816afa2962e9b98182679",
+    "bytes": 176
+   },
+   {
+    "file": "data_records_erie_lwd.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/erie_lwd.txt",
+    "retrieved": "2026-11-26T12:03:19+00:00",
+    "sha256": "ef8c6711d7094a0330e9e207469d9d6bc309a8aa13ec56f5be35dd68e2ab0180",
+    "bytes": 12
+   },
+   {
+    "file": "data_records_erie_mean.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/erie_mean.txt",
+    "retrieved": "2026-11-26T12:03:18+00:00",
+    "sha256": "5783dce93fee6340615897422ab72cf3c12ddd8834e1260a15252ab2e975d4ee",
+    "bytes": 90
+   },
+   {
+    "file": "data_records_erie_range.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/erie_range.txt",
+    "retrieved": "2026-11-26T12:03:19+00:00",
+    "sha256": "9607c3a26901e7795b0b7e2d5e43a09ca1b79e7ae35a0813e1666f6d9fce887f",
+    "bytes": 176
+   },
+   {
+    "file": "data_records_miHuron_lwd.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/miHuron_lwd.txt",
+    "retrieved": "2026-11-26T12:03:17+00:00",
+    "sha256": "9c780c03e0063f0d34229c51a26288c5782080a7a7e26b6f63525787d2d14504",
+    "bytes": 12
+   },
+   {
+    "file": "data_records_miHuron_mean.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/miHuron_mean.txt",
+    "retrieved": "2026-11-26T12:03:16+00:00",
+    "sha256": "50b0cc5f0e7372d6dabf9e2a3dab771facf9eee26cfccacc45a66853b98009bd",
+    "bytes": 90
+   },
+   {
+    "file": "data_records_miHuron_range.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/miHuron_range.txt",
+    "retrieved": "2026-11-26T12:03:16+00:00",
+    "sha256": "398f602e4d4369d0e9f2ec37ef40be1fd81e96d3297a5039c7aff2abdc29fbb6",
+    "bytes": 176
+   },
+   {
+    "file": "data_records_ontario_lwd.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/ontario_lwd.txt",
+    "retrieved": "2026-11-26T12:03:20+00:00",
+    "sha256": "4b55f8e9e4770a40e502c4f6a83783d7f5bcb455343139ff6b0235776186e0b9",
+    "bytes": 11
+   },
+   {
+    "file": "data_records_ontario_mean.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/ontario_mean.txt",
+    "retrieved": "2026-11-26T12:03:20+00:00",
+    "sha256": "16f5afc3c171a9698099bac3cdf6405bd92331c64aeed29bf1ab27998a64e7a7",
+    "bytes": 78
+   },
+   {
+    "file": "data_records_ontario_range.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/ontario_range.txt",
+    "retrieved": "2026-11-26T12:03:20+00:00",
+    "sha256": "e4fd0ce3c8af8d2cdb0f945f155ced6139d7c993ceb19a4c8e160c5385858aea",
+    "bytes": 152
+   },
+   {
+    "file": "data_records_superior_lwd.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/superior_lwd.txt",
+    "retrieved": "2026-11-26T12:03:15+00:00",
+    "sha256": "155b70a0ec5c1fcb15aeaaa854c1f75405ba86ead086c2d4becb89375ae92f06",
+    "bytes": 13
+   },
+   {
+    "file": "data_records_superior_mean.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/superior_mean.txt",
+    "retrieved": "2026-11-26T12:03:15+00:00",
+    "sha256": "826364a9e08fb9c13aa8c1801cfbca3c1a0f924187775c26a6dbd4b1d479bc84",
+    "bytes": 101
+   },
+   {
+    "file": "data_records_superior_range.txt",
+    "url": "https://www.glerl.noaa.gov/data/wlevels/dashboard/data/records/superior_range.txt",
+    "retrieved": "2026-11-26T12:03:15+00:00",
+    "sha256": "73e23e019a572fe2547b7d3165cf3f8cd93a35ede82f696d32b17a8f1d6ea057",
+    "bytes": 176
+   }
+  ]
+ },
+ {
+  "id": "ca_water_seaway",
+  "title": "St. Lawrence Seaway cargo traffic by section, 2010 to 2024",
+  "publisher": "Transport Canada, Transportation Data and Information Hub (table M14; data from the St. Lawrence Seaway Management Corporation)",
+  "homepage": "https://tdih-cdit.tc.canada.ca/en/addendum-tables/2024/table-m14-st-lawrence-seaway-cargo-traffic-2010-2024",
+  "license": "Open Government Licence – Canada",
+  "description": "Cargo carried through the two sections of the St. Lawrence Seaway each year, in millions of tonnes: the Montreal–Lake Ontario section (the St. Lawrence locks) and the Welland Canal (bypassing Niagara Falls between Lakes Erie and Ontario).",
+  "used_for": [
+   "Lakes advisor: shipping through the Seaway",
+   "Seaway route tooltip"
+  ],
+  "vintage": "TDIH M14 2010-2024",
+  "files": [
+   {
+    "file": "m14.html",
+    "url": "https://tdih-cdit.tc.canada.ca/en/addendum-tables/2024/table-m14-st-lawrence-seaway-cargo-traffic-2010-2024",
+    "retrieved": "2026-11-26T12:04:18+00:00",
+    "sha256": "f73243b2af92d6b3a43dd6d9c165933666f7b0fe95b47320d559d299d950f6f2",
+    "bytes": 38054
+   }
+  ]
+ },
+ {
+  "id": "etopo",
+  "title": "ETOPO1 global relief model",
+  "publisher": "NOAA National Centers for Environmental Information (via ERDDAP)",
+  "homepage": "https://www.ncei.noaa.gov/products/etopo-global-relief-model",
+  "license": "Public domain (U.S. Government work)",
+  "description": "Land elevation and ocean depth, sampled every ~9 km. Each hex's relief (flat, hills, mountains, peaks) comes from the mean and roughness (standard deviation) of the land samples inside it.",
+  "used_for": [
+   "Relief (hills, mountains)",
+   "Hill-shading",
+   "Ocean depth"
+  ],
+  "vintage": "ETOPO1, 1 arc-minute, sampled every ~9 km",
+  "files": [
+   {
+    "file": "etopo_lat41_84_lon-142_-52_stride5.csv",
+    "url": "https://coastwatch.pfeg.noaa.gov/erddap/griddap/etopo180.csv?altitude%5B(41):5:(84)%5D%5B(-142):5:(-52)%5D",
+    "retrieved": "2026-11-26T03:36:01+00:00",
+    "sha256": "eb7118115bebe84a9af21b39d215fcd9ba583f25d96a213851a688c19c7a3370",
+    "bytes": 18797940
+   }
+  ]
+ },
+ {
+  "id": "natural_earth",
+  "title": "Natural Earth 1:50m (countries, lakes, rivers)",
+  "publisher": "Natural Earth",
+  "homepage": "https://www.naturalearthdata.com/",
+  "license": "Public domain",
+  "description": "Neighbouring countries (the United States incl. Alaska, Greenland, Saint Pierre and Miquelon; shown fogged), large lakes and major rivers. Files are pinned to the natural-earth-vector release v5.1.2.",
+  "used_for": [
+   "Foreign land (US, Alaska, Greenland)",
+   "Lakes",
+   "Rivers"
+  ],
+  "vintage": "Natural Earth v5.1.2 (1:50m)",
+  "files": [
+   {
+    "file": "v5.1.2/ne_50m_admin_0_countries.geojson",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson",
+    "retrieved": "2026-11-26T03:36:01+00:00",
+    "sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+    "bytes": 3083490
+   },
+   {
+    "file": "v5.1.2/ne_50m_lakes.geojson",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_lakes.geojson",
+    "retrieved": "2026-11-26T03:36:01+00:00",
+    "sha256": "d350b75978b26fe839b797c2c529b2fb8f47fb3983c03f4964e36d5df9378a52",
+    "bytes": 876018
+   },
+   {
+    "file": "v5.1.2/ne_50m_rivers_lake_centerlines.geojson",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_rivers_lake_centerlines.geojson",
+    "retrieved": "2026-11-26T03:36:01+00:00",
+    "sha256": "f286e0ce978fde999ca2d7a78c764be08542e19b63cded52b05c12d5173ccc51",
+    "bytes": 827318
+   }
+  ]
+ },
+ {
+  "id": "natural_earth_roads",
+  "title": "Natural Earth 1:10m roads and railroads",
+  "publisher": "Natural Earth",
+  "homepage": "https://www.naturalearthdata.com/",
+  "license": "Public domain",
+  "description": "Canadian highways (Trans-Canada and major provincial roads) and main railways, as 1:10m line work. Shown as map art (roads and rail between hex centres), not as statistics: the road alignment dates from Natural Earth's older releases, carries no traffic or owner data, and the rail layer holds about half of the real rail network. Files are pinned to the natural-earth-vector release v5.1.2.",
+  "used_for": [
+   "Major highways on the map",
+   "Railroads on the map"
+  ],
+  "vintage": "Natural Earth v5.1.2 (1:10m)",
+  "files": [
+   {
+    "file": "v5.1.2/ne_10m_railroads.geojson",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_railroads.geojson",
+    "retrieved": "2026-11-26T03:36:03+00:00",
+    "sha256": "a0962d7866060ae3e24df255f6d662389ac9ba7e0df40cf329c2281190b861e6",
+    "bytes": 39598080
+   },
+   {
+    "file": "v5.1.2/ne_10m_roads.geojson",
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_roads.geojson",
+    "retrieved": "2026-11-26T03:36:02+00:00",
+    "sha256": "66a0c7b438e92fd124822cc5921cfa11042f48c294ade5e0f03f2c6640fd0248",
+    "bytes": 50474096
+   }
+  ]
+ }
+]
