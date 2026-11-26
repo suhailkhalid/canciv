@@ -1,6 +1,6 @@
 # canciv: Canada as a strategy game, built from open data
 
-**Live: [icy-water-0ee972b0f.5.azurestaticapps.net](https://icy-water-0ee972b0f.5.azurestaticapps.net)**
+**Live: [suhailk.ca/passion/canciv](https://suhailk.ca/passion/canciv/)**
 
 ![Canada drawn as a 4X strategy map: painted hex terrain, provinces and city banners](docs/img/canciv.jpg)
 
