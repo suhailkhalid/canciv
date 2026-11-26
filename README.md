@@ -15,7 +15,7 @@ Canadian views. All credit for the original design goes to usaciv.
 
 **Trailer** (30 s, sound on 🔊; rendered in-browser with `web/dev/trailer.html`):
 
-https://github.com/user-attachments/assets/a9eae832-5c32-409c-aa7d-d36e6aa504b3
+https://github.com/user-attachments/assets/84875379-1330-4e10-8ada-2468ce9ba628
 
 <table>
   <tr>
